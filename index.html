@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz</title>
     <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/style.css?v=2">
     <script>
         const savedTheme = localStorage.getItem('theme') || 'light';
         if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
@@ -24,9 +24,9 @@
                 </select>
             </div>
             <div class="control-row" id="language-row" style="display: none;">
-                <button type="button" class="flag-scroll-btn left" aria-label="Scroll languages left">‹</button>
+                <button type="button" class="flag-scroll-btn left" aria-label="Scroll languages left"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.5 2.5 4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                 <div id="language-flags" role="group" aria-label="Question language"></div>
-                <button type="button" class="flag-scroll-btn right" aria-label="Scroll languages right">›</button>
+                <button type="button" class="flag-scroll-btn right" aria-label="Scroll languages right"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5 8 6 4.5 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             </div>
             <div class="control-row">
                 <select id="category-select" disabled>
@@ -115,7 +115,7 @@
         <div class="shortcut-item"><span class="key">Esc</span> Exit</div>
     </div>
     
-    <script type="module" src="src/app.js"></script>
+    <script type="module" src="src/app.js?v=2"></script>
     <script>
         if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
             window.goatcounter = {no_onload: true};

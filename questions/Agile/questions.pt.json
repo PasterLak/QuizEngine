@@ -1,0 +1,1941 @@
+{
+  "title": "Perguntas do questionário: Agile Software Development",
+  "language": "pt",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 91,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 3,
+      "question": "Qual foi o motivo da introdução do Agile Computing? (máx. uma frase)",
+      "points": 8,
+      "sourceImage": 1,
+      "answers": [
+        {
+          "text": "Os desafios colocados por projetos novos e exploratórios que envolvem grande incerteza, mudanças rápidas e resolução colaborativa de problemas.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 2,
+      "question": "Quais são os objetivos gerais da agilidade na gestão de projetos?",
+      "points": 2,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "Cumprir rigorosamente o plano inicial",
+          "correct": false
+        },
+        {
+          "text": "Responder à mudança",
+          "correct": true
+        },
+        {
+          "text": "Envolvimento extensivo do cliente",
+          "correct": true
+        },
+        {
+          "text": "Evitar a colaboração multifuncional",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 1,
+      "question": "Na gestão ágil de projetos, o que é medido como progresso?",
+      "points": 1,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "A conclusão das fases (conceção, codificação, testes)",
+          "correct": false
+        },
+        {
+          "text": "O facto de uma funcionalidade estar pronta para revisão e implementação pelos clientes",
+          "correct": true
+        },
+        {
+          "text": "O cumprimento dos marcos dentro do prazo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 3,
+      "question": "Explique o conceito de melhoria contínua na gestão ágil de projetos (máx. uma frase).",
+      "points": 8,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "Integrar o feedback do cliente de cada iteração nos ciclos seguintes para melhorar o produto ao longo do tempo. Centra-se na adaptação a requisitos em mudança e na melhoria das funcionalidades com base numa avaliação contínua.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 2,
+      "question": "Quais são as vantagens da gestão ágil de projetos em comparação com as abordagens tradicionais?",
+      "points": 2,
+      "sourceImage": 5,
+      "answers": [
+        {
+          "text": "Aumento do âmbito do projeto",
+          "correct": false
+        },
+        {
+          "text": "Acelerar a entrega",
+          "correct": true
+        },
+        {
+          "text": "Reduzir o risco",
+          "correct": true
+        },
+        {
+          "text": "Acrescentar mais complexidade",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-06",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 1,
+      "question": "Como é que a gestão ágil de projetos trata a gestão da mudança?",
+      "points": 1,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Através do Controlo Integrado de Alterações",
+          "correct": false
+        },
+        {
+          "text": "Através de processos separados de pedidos de alteração",
+          "correct": false
+        },
+        {
+          "text": "Integrando a mudança em ciclos curtos",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 2,
+      "question": "Quais são os valores principais do Manifesto Ágil?",
+      "points": 2,
+      "sourceImage": 7,
+      "answers": [
+        {
+          "text": "Indivíduos e interações",
+          "correct": true
+        },
+        {
+          "text": "Processos e ferramentas",
+          "correct": false
+        },
+        {
+          "text": "Documentação abrangente",
+          "correct": false
+        },
+        {
+          "text": "Responder à mudança",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-08",
+      "section": "A1",
+      "topic": "Fundamentos",
+      "questionType": 3,
+      "question": "Descreva o conceito da abordagem incremental na gestão ágil de projetos (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 8,
+      "answers": [
+        {
+          "text": "Consiste em desenvolver um produto em incrementos com base na prioridade das funcionalidades, o que permite entregar frequentemente componentes utilizáveis e facilita a adaptação a requisitos em mudança ao longo de todo o ciclo de vida do projeto.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "section": "A2",
+      "topic": "Princípios ágeis",
+      "questionType": 2,
+      "question": "De acordo com os princípios ágeis, qual é a principal medida de progresso no desenvolvimento de software?",
+      "points": 2,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "A conclusão das fases do projeto",
+          "correct": true
+        },
+        {
+          "text": "Os inquéritos de satisfação do cliente",
+          "correct": false
+        },
+        {
+          "text": "A entrega de software totalmente funcional",
+          "correct": true
+        },
+        {
+          "text": "O número de reuniões realizadas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A2-02",
+      "section": "A2",
+      "topic": "Princípios ágeis",
+      "questionType": 1,
+      "question": "Qual é um princípio fundamental do desenvolvimento ágil no que respeita à motivação da equipa?",
+      "points": 1,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Delegar todas as decisões a partir do líder do projeto",
+          "correct": false
+        },
+        {
+          "text": "Microgerir o trabalho de cada membro da equipa",
+          "correct": false
+        },
+        {
+          "text": "Incentivar os membros da equipa a tomarem decisões por si próprios",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-03",
+      "section": "A2",
+      "topic": "Princípios ágeis",
+      "questionType": 2,
+      "question": "Quais são os aspetos-chave da comunicação presencial no desenvolvimento ágil?",
+      "points": 2,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "É sempre realizada no contexto de uma reunião formal",
+          "correct": false
+        },
+        {
+          "text": "É essencial para uma partilha eficaz de informação entre os membros da equipa",
+          "correct": true
+        },
+        {
+          "text": "É o principal método de comunicação, independentemente das circunstâncias",
+          "correct": false
+        },
+        {
+          "text": "É utilizada em conjunto com outros meios de comunicação quando necessário",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-04",
+      "section": "A2",
+      "topic": "Princípios ágeis",
+      "questionType": 1,
+      "question": "O que é que a manutenção de um ritmo de desenvolvimento constante incentiva no ágil?",
+      "points": 1,
+      "sourceImage": 12,
+      "answers": [
+        {
+          "text": "Horários de trabalho irregulares",
+          "correct": false
+        },
+        {
+          "text": "Fazer horas extraordinárias para cumprir prazos",
+          "correct": false
+        },
+        {
+          "text": "Horários de trabalho consistentes e sustentáveis",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-05",
+      "section": "A2",
+      "topic": "Princípios ágeis",
+      "questionType": 3,
+      "question": "Explique o propósito da atenção contínua à excelência técnica no desenvolvimento ágil (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 13,
+      "answers": [
+        {
+          "text": "Garante que os produtos desenvolvidos cumprem elevados padrões de qualidade, incorporam boas práticas e continuam adaptáveis a requisitos em mudança.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-01",
+      "section": "A3",
+      "topic": "Da cascata ao ágil",
+      "questionType": 3,
+      "question": "Descreva as principais diferenças entre um modelo em cascata e um modelo ágil quanto à sua abordagem ao desenvolvimento de software (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 14,
+      "answers": [
+        {
+          "text": "O modelo em cascata segue uma abordagem linear e sequencial em que cada fase (requisitos, conceção, desenvolvimento, testes, implementação) é concluída antes de passar à seguinte, com pouca margem para rever ou adaptar as fases anteriores.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-02",
+      "section": "A3",
+      "topic": "Da cascata ao ágil",
+      "questionType": 1,
+      "question": "Qual é uma limitação-chave do modelo em cascata no que respeita ao feedback do cliente?",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "O feedback é obtido no início do processo",
+          "correct": false
+        },
+        {
+          "text": "O feedback é dado durante o desenvolvimento",
+          "correct": false
+        },
+        {
+          "text": "O feedback só é obtido após os testes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-03",
+      "section": "A3",
+      "topic": "Da cascata ao ágil",
+      "questionType": 1,
+      "question": "Em que é que um modelo incremental difere de um modelo em cascata tradicional?",
+      "points": 1,
+      "sourceImage": 16,
+      "answers": [
+        {
+          "text": "Conclui todas as fases de desenvolvimento numa sequência linear",
+          "correct": false
+        },
+        {
+          "text": "Prioriza as funcionalidades nas categorias obrigatório (must-have), recomendável (should-have) e desejável (nice-to-have)",
+          "correct": true
+        },
+        {
+          "text": "Disponibiliza software funcional apenas depois de concluídas todas as fases",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-01",
+      "section": "A4",
+      "topic": "Plano do projeto",
+      "questionType": 3,
+      "question": "Descreva o papel tradicional de um plano de projeto (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 17,
+      "answers": [
+        {
+          "text": "Documento abrangente que ajuda os gestores de projeto a executar e supervisionar as fases do projeto.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-02",
+      "section": "A4",
+      "topic": "Plano do projeto",
+      "questionType": 3,
+      "question": "Explique em que é que um plano de projeto ágil difere de um plano utilizado num modelo de desenvolvimento definido (máx. uma frase).",
+      "points": 8,
+      "sourceImage": 18,
+      "answers": [
+        {
+          "text": "Um plano de projeto ágil é encarado como um guia flexível que se adapta a requisitos em mudança.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-01",
+      "section": "A5",
+      "topic": "Triângulo ágil",
+      "questionType": 1,
+      "question": "O que é que o triângulo de ferro ágil prioriza como principal restrição fixa para o sucesso do projeto?",
+      "points": 1,
+      "sourceImage": 19,
+      "answers": [
+        {
+          "text": "Âmbito",
+          "correct": false
+        },
+        {
+          "text": "Custo",
+          "correct": false
+        },
+        {
+          "text": "Cronograma",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-02",
+      "section": "A5",
+      "topic": "Triângulo ágil",
+      "questionType": 2,
+      "question": "De acordo com o triângulo de ferro ágil, qual é o principal objetivo do sucesso do projeto?",
+      "points": 2,
+      "sourceImage": 20,
+      "answers": [
+        {
+          "text": "Adaptar-se a planos fixos",
+          "correct": true
+        },
+        {
+          "text": "Cumprir o âmbito e o custo predefinidos",
+          "correct": false
+        },
+        {
+          "text": "Entregar valor ao cliente",
+          "correct": true
+        },
+        {
+          "text": "Seguir um cronograma rigoroso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-03",
+      "section": "A5",
+      "topic": "Triângulo ágil",
+      "questionType": 3,
+      "question": "Descreva as principais diferenças entre o triângulo de ferro tradicional das restrições e o triângulo de ferro ágil (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 21,
+      "answers": [
+        {
+          "text": "O triângulo de ferro tradicional centra-se no âmbito, no custo e no cronograma predefinidos como restrições fixas para o sucesso do projeto, enquanto o triângulo de ferro ágil dá ênfase à capacidade de responder à mudança e de entregar valor ao cliente, com o âmbito e o custo como variáveis.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "section": "B1",
+      "topic": "Papéis nas equipas ágeis",
+      "questionType": 1,
+      "question": "Quem assume grande parte da responsabilidade de um gestor de projeto tradicional nos projetos ágeis?",
+      "points": 1,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "Analista de negócio",
+          "correct": false
+        },
+        {
+          "text": "Scrum Master",
+          "correct": false
+        },
+        {
+          "text": "Líder do projeto",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "section": "B1",
+      "topic": "Papéis nas equipas ágeis",
+      "questionType": 2,
+      "question": "Que responsabilidades tem normalmente um Scrum Master nos projetos ágeis?",
+      "points": 2,
+      "sourceImage": 23,
+      "answers": [
+        {
+          "text": "Delegar tarefas nos membros da equipa",
+          "correct": false
+        },
+        {
+          "text": "Acompanhar e monitorizar o progresso do projeto",
+          "correct": true
+        },
+        {
+          "text": "Gerir a coordenação entre equipas",
+          "correct": true
+        },
+        {
+          "text": "Orientar (coaching) as equipas para atingirem os seus objetivos",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "section": "B1",
+      "topic": "Papéis nas equipas ágeis",
+      "questionType": 3,
+      "question": "Descreva brevemente o papel de um gestor de produto (ou Product Owner) nos projetos ágeis (máx. duas frases).",
+      "points": 6,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "O papel de um gestor de produto (ou Product Owner) nos projetos ágeis é garantir que o produto entregue cumpre os requisitos do cliente.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "section": "B2",
+      "topic": "Papéis nas equipas ágeis",
+      "questionType": 2,
+      "question": "Qual é uma característica-chave da competência em forma de T nas equipas ágeis?",
+      "points": 2,
+      "sourceImage": 25,
+      "answers": [
+        {
+          "text": "Foco restrito numa área específica",
+          "correct": false
+        },
+        {
+          "text": "Falta de amplitude de conhecimentos",
+          "correct": false
+        },
+        {
+          "text": "Capacidade de colaborar com especialistas de outras áreas",
+          "correct": true
+        },
+        {
+          "text": "Profundidade de conhecimentos não apenas numa área",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "section": "B2",
+      "topic": "Papéis nas equipas ágeis",
+      "questionType": 3,
+      "question": "Indique as três variáveis utilizadas para calcular a rapidez segundo o conceito de velocidade da equipa nos projetos ágeis (máx. 6 palavras!).",
+      "points": 3,
+      "sourceImage": 26,
+      "answers": [
+        {
+          "text": "Lead time, tempo de ciclo, tempo de resposta",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "section": "C2",
+      "topic": "Gestão de riscos",
+      "questionType": 2,
+      "question": "Em que é que o planeamento da resposta aos riscos nos projetos ágeis difere do dos projetos tradicionais?",
+      "points": 2,
+      "sourceImage": 27,
+      "answers": [
+        {
+          "text": "É realizado apenas pelos gestores de projeto",
+          "correct": false
+        },
+        {
+          "text": "Acontece no início de cada fase do projeto",
+          "correct": false
+        },
+        {
+          "text": "Envolve toda a equipa e ocorre com mais frequência",
+          "correct": true
+        },
+        {
+          "text": "É menos intensivo do que nos projetos tradicionais",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-02",
+      "section": "C2",
+      "topic": "Gestão de riscos",
+      "questionType": 3,
+      "question": "Descreva os componentes-chave de um «plano de exceção» na gestão ágil de riscos (máx. 20 palavras).",
+      "points": 8,
+      "sourceImage": 28,
+      "answers": [
+        {
+          "text": "Circunstâncias da exceção, causas da circunstância, limites de tolerância, soluções possíveis, soluções recomendadas, pedido de decisão às partes interessadas.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-01",
+      "section": "C4",
+      "topic": "Análise, monitorização e controlo de riscos",
+      "questionType": 1,
+      "question": "Como é normalmente realizada a análise de riscos nos projetos ágeis?",
+      "points": 1,
+      "sourceImage": 29,
+      "answers": [
+        {
+          "text": "Análise quantitativa de riscos",
+          "correct": false
+        },
+        {
+          "text": "Análise qualitativa de riscos",
+          "correct": true
+        },
+        {
+          "text": "Análise de riscos quantitativa e qualitativa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-02",
+      "section": "C4",
+      "topic": "Análise, monitorização e controlo de riscos",
+      "questionType": 1,
+      "question": "O que é que um gráfico de burndown de riscos acompanha ao longo do tempo num projeto ágil?",
+      "points": 1,
+      "sourceImage": 30,
+      "answers": [
+        {
+          "text": "A gravidade dos diferentes riscos do projeto",
+          "correct": true
+        },
+        {
+          "text": "A velocidade da equipa",
+          "correct": false
+        },
+        {
+          "text": "As avaliações de satisfação do cliente",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-03",
+      "section": "C4",
+      "topic": "Análise, monitorização e controlo de riscos",
+      "questionType": 1,
+      "question": "Qual é o propósito de um spike no desenvolvimento ágil?",
+      "points": 1,
+      "sourceImage": 31,
+      "answers": [
+        {
+          "text": "Concluir uma user story",
+          "correct": false
+        },
+        {
+          "text": "Resolver rapidamente incertezas técnicas",
+          "correct": true
+        },
+        {
+          "text": "Documentar formalmente os riscos do projeto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-04",
+      "section": "C4",
+      "topic": "Análise, monitorização e controlo de riscos",
+      "questionType": 1,
+      "question": "Como são monitorizados os riscos nas equipas ágeis?",
+      "points": 1,
+      "sourceImage": 32,
+      "answers": [
+        {
+          "text": "São registados num registo formal de riscos",
+          "correct": false
+        },
+        {
+          "text": "São monitorizados através de radiadores de informação bem visíveis",
+          "correct": true
+        },
+        {
+          "text": "São discutidos apenas nas reuniões de revisão da iteração",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-05",
+      "section": "C4",
+      "topic": "Análise, monitorização e controlo de riscos",
+      "questionType": 3,
+      "question": "Explique o papel das zonas de aterragem (landing zones) na gestão ágil de riscos (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 33,
+      "answers": [
+        {
+          "text": "As zonas de aterragem definem um intervalo de funcionalidades e características aceitáveis do produto, acordado entre a equipa e o cliente durante o planeamento.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-06",
+      "section": "C4",
+      "topic": "Análise, monitorização e controlo de riscos",
+      "questionType": 3,
+      "question": "Como se chama um sprint curto, normalmente de duração fixa, no qual uma equipa examina um aspeto de uma solução ou cria um protótipo para demonstrar a viabilidade dessa solução? (máx. uma palavra)",
+      "points": 1,
+      "sourceImage": 34,
+      "answers": [
+        {
+          "text": "Spike",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-01",
+      "section": "D3",
+      "topic": "Gestão ágil da qualidade",
+      "questionType": 2,
+      "question": "Quem é responsável por verificar e melhorar continuamente a qualidade do produto num projeto ágil?",
+      "points": 2,
+      "sourceImage": 35,
+      "answers": [
+        {
+          "text": "Os programadores",
+          "correct": true
+        },
+        {
+          "text": "Apenas o pessoal de garantia da qualidade",
+          "correct": false
+        },
+        {
+          "text": "Todos os membros da equipa do projeto",
+          "correct": true
+        },
+        {
+          "text": "Os gestores de projeto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D3-02",
+      "section": "D3",
+      "topic": "Gestão ágil da qualidade",
+      "questionType": 2,
+      "question": "Qual é o propósito do controlo de qualidade no desenvolvimento ágil?",
+      "points": 2,
+      "sourceImage": 36,
+      "answers": [
+        {
+          "text": "Prevenir defeitos",
+          "correct": false
+        },
+        {
+          "text": "Identificar e resolver defeitos",
+          "correct": true
+        },
+        {
+          "text": "Executar testes de aceitação",
+          "correct": false
+        },
+        {
+          "text": "Escrever e executar testes unitários",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-03",
+      "section": "D3",
+      "topic": "Gestão ágil da qualidade",
+      "questionType": 2,
+      "question": "Para além da qualidade do produto, quais são as outras áreas principais em que a qualidade é importante nos projetos ágeis?",
+      "points": 2,
+      "sourceImage": 37,
+      "answers": [
+        {
+          "text": "Gestão do orçamento",
+          "correct": false
+        },
+        {
+          "text": "Comunicações",
+          "correct": true
+        },
+        {
+          "text": "Recursos humanos",
+          "correct": false
+        },
+        {
+          "text": "Conduta e conformidade",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-04",
+      "section": "D3",
+      "topic": "Gestão ágil da qualidade",
+      "questionType": 2,
+      "question": "O que é a dívida técnica no contexto dos projetos ágeis?",
+      "points": 2,
+      "sourceImage": 38,
+      "answers": [
+        {
+          "text": "Dívida financeira contraída pela equipa do projeto",
+          "correct": false
+        },
+        {
+          "text": "As consequências de recorrer a atalhos técnicos durante o desenvolvimento",
+          "correct": true
+        },
+        {
+          "text": "Juros pagos pelos atrasos do projeto",
+          "correct": false
+        },
+        {
+          "text": "Defeitos de qualidade identificados durante os testes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-05",
+      "section": "D3",
+      "topic": "Gestão ágil da qualidade",
+      "questionType": 3,
+      "question": "Explique o conceito de «defeitos escapados» (escaped defects) na garantia da qualidade (máx. uma frase).",
+      "points": 8,
+      "sourceImage": 39,
+      "answers": [
+        {
+          "text": "Refere-se aos defeitos que escaparam aos processos de garantia da qualidade e foram identificados após o lançamento do produto ou em iterações posteriores.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "topic": "Contratos ágeis",
+      "questionType": 2,
+      "question": "Porque é que os contratos de preço fixo não são, em geral, considerados adequados para projetos ágeis?",
+      "points": 2,
+      "sourceImage": 40,
+      "answers": [
+        {
+          "text": "Permitem flexibilidade no âmbito",
+          "correct": false
+        },
+        {
+          "text": "Adaptam-se bem a requisitos em mudança",
+          "correct": false
+        },
+        {
+          "text": "Transferem o risco para a equipa do projeto",
+          "correct": true
+        },
+        {
+          "text": "Não respondem suficientemente aos requisitos do cliente",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-02",
+      "section": "E1",
+      "topic": "Contratos ágeis",
+      "questionType": 2,
+      "question": "Que tipos de contrato funcionam segundo o princípio de pagamento por utilização nos projetos ágeis?",
+      "points": 2,
+      "sourceImage": 41,
+      "answers": [
+        {
+          "text": "Contrato de preço fixo",
+          "correct": false
+        },
+        {
+          "text": "Contrato de custos reembolsáveis",
+          "correct": true
+        },
+        {
+          "text": "Contrato de prestação de serviços",
+          "correct": false
+        },
+        {
+          "text": "Contrato por tempo e materiais",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-01",
+      "section": "F1",
+      "topic": "Conceções erradas sobre a agilidade",
+      "questionType": 2,
+      "question": "Que mitos sobre a gestão ágil de projetos são conceções erradas comuns?",
+      "points": 2,
+      "sourceImage": 42,
+      "answers": [
+        {
+          "text": "A gestão ágil de projetos não pode funcionar com outros modelos de processo ou orientados por planos",
+          "correct": true
+        },
+        {
+          "text": "A gestão ágil de projetos não requer documentação",
+          "correct": false
+        },
+        {
+          "text": "A gestão ágil de projetos é exclusiva do desenvolvimento de software",
+          "correct": true
+        },
+        {
+          "text": "Os projetos ágeis não requerem planeamento",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-02",
+      "section": "F1",
+      "topic": "Conceções erradas sobre a agilidade",
+      "questionType": 2,
+      "question": "Que conceções erradas existem sobre a documentação na gestão ágil de projetos?",
+      "points": 2,
+      "sourceImage": 43,
+      "answers": [
+        {
+          "text": "Os projetos ágeis requerem documentação abrangente",
+          "correct": false
+        },
+        {
+          "text": "As equipas ágeis não criam qualquer documentação",
+          "correct": true
+        },
+        {
+          "text": "Os projetos ágeis envolvem documentos de planeamento em excesso",
+          "correct": false
+        },
+        {
+          "text": "Os projetos ágeis requerem estruturas analíticas do trabalho (EAT) detalhadas",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-03",
+      "section": "F1",
+      "topic": "Conceções erradas sobre a agilidade",
+      "questionType": 2,
+      "question": "Como devem as organizações abordar a transição da gestão de projetos tradicional para a ágil?",
+      "points": 2,
+      "sourceImage": 44,
+      "answers": [
+        {
+          "text": "Abandonar imediatamente todas as práticas tradicionais",
+          "correct": false
+        },
+        {
+          "text": "Combinar gradualmente princípios ágeis e tradicionais",
+          "correct": true
+        },
+        {
+          "text": "Aderir exclusivamente às práticas ágeis",
+          "correct": false
+        },
+        {
+          "text": "Implementar práticas ágeis sem qualquer planeamento",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F2-01",
+      "section": "F2",
+      "topic": "Conceções erradas sobre a agilidade",
+      "questionType": 3,
+      "question": "Resuma os pontos-chave da Integração de Modelos de Maturidade de Capacidades (CMMI) (máx. 15 palavras).",
+      "points": 8,
+      "sourceImage": 45,
+      "answers": [
+        {
+          "text": "A CMMI proporciona disciplina através de atividades, objetivos e práticas definidos para a melhoria de processos.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-01",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 3,
+      "question": "A que se refere o termo «criticidade do projeto»? (máx. uma frase)",
+      "points": 8,
+      "sourceImage": 46,
+      "answers": [
+        {
+          "text": "A criticidade do projeto refere-se à gravidade do impacto que o fracasso de um projeto poderia ter nas partes interessadas, como os clientes.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-02",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 1,
+      "question": "Que tipo de estrutura organizacional é mais propícia à implementação de uma metodologia ágil?",
+      "points": 1,
+      "sourceImage": 47,
+      "answers": [
+        {
+          "text": "Cooperativa",
+          "correct": true
+        },
+        {
+          "text": "Híbrida entre hierárquica e cooperativa",
+          "correct": false
+        },
+        {
+          "text": "Baseada em projetos",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-03",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 1,
+      "question": "A que se refere o termo «criticidade do projeto»?",
+      "points": 1,
+      "sourceImage": 48,
+      "answers": [
+        {
+          "text": "À dimensão e complexidade de um projeto",
+          "correct": false
+        },
+        {
+          "text": "À gravidade do impacto que o fracasso de um projeto poderia ter",
+          "correct": true
+        },
+        {
+          "text": "Ao nível de envolvimento das partes interessadas num projeto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-04",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 2,
+      "question": "Que características tornam um projeto mais adequado a uma metodologia ágil?",
+      "points": 2,
+      "sourceImage": 49,
+      "answers": [
+        {
+          "text": "Baixo nível de incerteza interna",
+          "correct": false
+        },
+        {
+          "text": "Ausência de um âmbito bem definido",
+          "correct": true
+        },
+        {
+          "text": "Requer feedback contínuo do cliente",
+          "correct": true
+        },
+        {
+          "text": "Não requer revisões e ajustes frequentes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-05",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 2,
+      "question": "Quais são alguns impactos possíveis da utilização de uma metodologia ágil num projeto?",
+      "points": 2,
+      "sourceImage": 50,
+      "answers": [
+        {
+          "text": "Ciclos de desenvolvimento pouco definidos",
+          "correct": false
+        },
+        {
+          "text": "Melhoria da qualidade e da eficiência",
+          "correct": true
+        },
+        {
+          "text": "Evitar comunicação desnecessária",
+          "correct": false
+        },
+        {
+          "text": "Maior satisfação do cliente",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-06",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 3,
+      "question": "Porque é que o envolvimento contínuo do cliente é crucial nas metodologias ágeis? (máx. uma frase)",
+      "points": 8,
+      "sourceImage": 51,
+      "answers": [
+        {
+          "text": "Garante que os requisitos podem evoluir à medida que o trabalho avança e que o produto final satisfaz eficazmente as necessidades do cliente.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-07",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 2,
+      "question": "Quando é que uma abordagem ágil é especialmente adequada para um projeto?",
+      "points": 2,
+      "sourceImage": 52,
+      "answers": [
+        {
+          "text": "Quando um projeto tem um âmbito bem definido",
+          "correct": false
+        },
+        {
+          "text": "Quando um projeto envolve um elevado nível de incerteza interna",
+          "correct": true
+        },
+        {
+          "text": "Quando um projeto beneficia do feedback do cliente",
+          "correct": true
+        },
+        {
+          "text": "Quando um projeto tem um calendário rígido e fixo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-08",
+      "section": "F3",
+      "topic": "Transição para a agilidade",
+      "questionType": 2,
+      "question": "Que características estruturais e culturais tornam provavelmente mais fácil a transição de uma organização para uma metodologia ágil?",
+      "points": 2,
+      "sourceImage": 53,
+      "answers": [
+        {
+          "text": "Os colaboradores trabalham em equipas pequenas e estão habituados a decidir a melhor forma de realizar as suas tarefas",
+          "correct": true
+        },
+        {
+          "text": "Os colaboradores têm papéis claros e recebem instruções de trabalho detalhadas",
+          "correct": false
+        },
+        {
+          "text": "Os colaboradores não competem entre si para obter os melhores resultados",
+          "correct": true
+        },
+        {
+          "text": "Os colaboradores recebem apenas a informação de que precisam para fazer o seu trabalho",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-01",
+      "section": "G1",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Quem, na equipa Scrum, é responsável por fornecer uma visão clara do produto a desenvolver? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Product Owner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-02",
+      "section": "G1",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Quem, na equipa Scrum, é responsável por garantir que o produto entregue no âmbito de um projeto cumpre os requisitos do cliente? Este papel é frequentemente assumido por um cliente local ou por um representante do cliente.",
+      "points": 1,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "Programador principal",
+          "correct": false
+        },
+        {
+          "text": "Gestor de projeto",
+          "correct": false
+        },
+        {
+          "text": "Product Owner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-03",
+      "section": "G1",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "O que espera de um Scrum Master?",
+      "points": 2,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "Garante que as novas funcionalidades do produto são explicadas ao cliente de forma clara e cativante",
+          "correct": false
+        },
+        {
+          "text": "Explica aos clientes as necessidades e restrições da equipa do projeto",
+          "correct": false
+        },
+        {
+          "text": "É responsável por acompanhar e monitorizar o progresso do projeto",
+          "correct": true
+        },
+        {
+          "text": "Ajuda os membros da equipa a atingir os objetivos do projeto e garante que o projeto avança na direção certa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-01",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Como se chama a reunião em que os membros da equipa discutem o que foi feito nas últimas 24 horas, o que acontecerá nas próximas 24 horas e os obstáculos que tenham surgido?",
+      "points": 1,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Standup do Sprint",
+          "correct": false
+        },
+        {
+          "text": "Reunião diária de standby",
+          "correct": false
+        },
+        {
+          "text": "Daily Scrum",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-02",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Como se chama, em Scrum, a reunião que se realiza em projetos de grande dimensão com várias equipas para coordenar o trabalho das equipas? (máx. 3 palavras)",
+      "points": 2,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "Scrum of Scrums",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-03",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Como se chama a atividade de Scrum em que a equipa define as tarefas e os objetivos da próxima iteração? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "Sprint Planning (planeamento do Sprint)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-04",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Numa equipa Scrum, o Mike é responsável por garantir que o produto entregue no âmbito de um projeto cumpre os requisitos do cliente. Que papéis/responsabilidades tem o Mike na equipa Scrum?",
+      "points": 2,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "É o Product Owner",
+          "correct": true
+        },
+        {
+          "text": "É responsável por acompanhar e monitorizar o progresso do projeto",
+          "correct": false
+        },
+        {
+          "text": "É o principal autor das user stories",
+          "correct": true
+        },
+        {
+          "text": "Organiza os gráficos de burndown",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G4-05",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Nas equipas Scrum, existe normalmente uma pessoa que ajuda os membros da equipa a atingir os objetivos do projeto e garante que o projeto avança na direção certa. Que papel tem normalmente esta pessoa nas equipas Scrum?",
+      "points": 1,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "Scrum Master",
+          "correct": true
+        },
+        {
+          "text": "Líder do projeto",
+          "correct": false
+        },
+        {
+          "text": "Gestor de projeto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G4-06",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Como se chama a reunião no final de cada sprint em que a equipa Scrum, juntamente com o Scrum Master, o Product Owner e os programadores, avalia os resultados do sprint? (máx. 3 palavras)",
+      "points": 3,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Reunião de Sprint Review (revisão do Sprint)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-07",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Quem, na equipa Scrum, mede o desempenho de um projeto em termos de retorno do investimento (ROI)? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Product Owner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-08",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Como se chama o papel que o Scrum Master adota para facilitar a colaboração, apoiar o melhor pensamento e trabalho de todos, incentivar a participação, a compreensão e a responsabilidade partilhada da equipa, e alterar ou eliminar impedimentos organizacionais? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Líder servidor",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-09",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Quais são as características da equipa Scrum ideal?",
+      "points": 2,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Autossuficiente",
+          "correct": false
+        },
+        {
+          "text": "Com competências cruzadas",
+          "correct": false
+        },
+        {
+          "text": "Auto-organizada",
+          "correct": true
+        },
+        {
+          "text": "Multifuncional",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-10",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Após cada reunião de Sprint Review, o Scrum Master realiza uma reunião com a equipa de desenvolvimento para discutir como correu o sprint e como poderia ter sido melhorado. Como se chama esta reunião? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "Retrospetiva do Sprint",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-11",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Que instrumentos utiliza uma equipa Scrum para acompanhar o seu progresso?",
+      "points": 2,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "Burndowns de pontos de história",
+          "correct": false
+        },
+        {
+          "text": "Gráficos de burnup",
+          "correct": true
+        },
+        {
+          "text": "Gráficos progressivos",
+          "correct": false
+        },
+        {
+          "text": "Gráficos de burndown",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-12",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Para além dos gráficos, pode utilizar várias métricas para acompanhar e reportar o progresso de um projeto Scrum. Qual das seguintes é uma métrica válida utilizada em Scrum?",
+      "points": 1,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Linhas de código",
+          "correct": false
+        },
+        {
+          "text": "Violação de normas",
+          "correct": true
+        },
+        {
+          "text": "Pontos Scrum",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G4-13",
+      "section": "G4",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 3,
+      "question": "Indique as cinco fases do ciclo de gestão ágil de projetos pela ordem correta.",
+      "points": 5,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "Visão (envisioning), especulação, exploração, adaptação, encerramento",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-01",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 2,
+      "question": "Identifique as diferenças entre a fase ágil de Adaptação e a fase tradicional de Controlo.",
+      "points": 2,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "A Adaptação envolve a reavaliação dos entregáveis do projeto, enquanto o Controlo envolve trabalhar de acordo com um plano de projeto predefinido",
+          "correct": true
+        },
+        {
+          "text": "A Adaptação começa quando o produto cumpre todas as especificações do cliente, enquanto o Controlo envolve o planeamento de cada fase de um projeto",
+          "correct": false
+        },
+        {
+          "text": "A Adaptação envolve a coordenação do trabalho do projeto, enquanto o Controlo envolve a reavaliação dos entregáveis",
+          "correct": true
+        },
+        {
+          "text": "A Adaptação começa quando os objetivos do projeto são determinados, enquanto o Controlo começa quando é elaborado um plano de projeto detalhado",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-02",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 1,
+      "question": "Qual é o foco principal durante a fase de visão (envisioning) de um projeto ágil?",
+      "points": 1,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "Elaborar um plano de projeto detalhado",
+          "correct": false
+        },
+        {
+          "text": "Determinar e refinar a visão e o âmbito do projeto",
+          "correct": true
+        },
+        {
+          "text": "Gerir as interações da equipa com as partes interessadas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-03",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 2,
+      "question": "Em que é que a fase de encerramento nos projetos ágeis difere da gestão de projetos tradicional?",
+      "points": 2,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "Envolve a conclusão de todo o trabalho do projeto e o registo das lições aprendidas",
+          "correct": false
+        },
+        {
+          "text": "Só começa após várias iterações com entregáveis entregues ao cliente",
+          "correct": true
+        },
+        {
+          "text": "Centra-se principalmente na entrega dos entregáveis finais ao patrocinador do projeto",
+          "correct": true
+        },
+        {
+          "text": "Normalmente não está incluída nas metodologias de projetos ágeis",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-04",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 2,
+      "question": "Quais são algumas diferenças-chave entre as fases da gestão de projetos ágil e tradicional?",
+      "points": 2,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "Os projetos ágeis dão ênfase ao envolvimento contínuo do cliente e à revisão iterativa",
+          "correct": true
+        },
+        {
+          "text": "Os projetos tradicionais têm frequentemente um âmbito de projeto fixo e detalhado desde o início",
+          "correct": true
+        },
+        {
+          "text": "As equipas ágeis são auto-organizadas e requerem um envolvimento extensivo do cliente",
+          "correct": false
+        },
+        {
+          "text": "Os projetos tradicionais centram-se mais na execução de acordo com um plano predefinido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-05",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 3,
+      "question": "Que fase de um projeto ágil envolve conceber, construir e testar funcionalidades em incrementos úteis para o cliente? (máx. 1 palavra)",
+      "points": 2,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "Exploração",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-06",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 1,
+      "question": "Que atividades são normalmente realizadas durante a fase de especulação nos projetos ágeis?",
+      "points": 1,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Construir e testar funcionalidades",
+          "correct": false
+        },
+        {
+          "text": "Elaborar planos aproximados do projeto e das versões (releases)",
+          "correct": true
+        },
+        {
+          "text": "Adaptar as funcionalidades do produto com base no feedback",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-07",
+      "section": "H1",
+      "topic": "Fases dos projetos ágeis",
+      "questionType": 3,
+      "question": "Na fase de adaptação de um projeto ágil, quais são as principais responsabilidades do líder do projeto?",
+      "points": 6,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "Fazer ajustes com base no feedback e na dinâmica da equipa.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-01",
+      "section": "I9",
+      "topic": "XP",
+      "questionType": 3,
+      "question": "Indique três princípios importantes defendidos pelo XP (máx. 10 palavras).",
+      "points": 6,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Programação em pares, ritmo sustentável, testes automatizados contínuos.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-02",
+      "section": "I9",
+      "topic": "Métodos ágeis",
+      "questionType": 3,
+      "question": "Que metodologia preconiza não mais de 40 horas de trabalho por semana para manter um ritmo de trabalho sustentável? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "XP / Extreme Programming",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-03",
+      "section": "I9",
+      "topic": "Desenvolvimento Adaptativo de Software (ASD)",
+      "questionType": 1,
+      "question": "A metodologia de Desenvolvimento Adaptativo de Software (ASD) é composta por quais das seguintes fases?",
+      "points": 1,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "Analisar, Construir, Controlar",
+          "correct": false
+        },
+        {
+          "text": "Especular, Colaborar, Aprender",
+          "correct": true
+        },
+        {
+          "text": "Planear, Executar, Verificar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I9-04",
+      "section": "I9",
+      "topic": "Crystal",
+      "questionType": 3,
+      "question": "Como se chama, na metodologia Crystal, um projeto que inclui até cerca de seis membros, dos quais se espera que trabalhem todos no mesmo local? (máx. 2 palavras)",
+      "points": 2,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Crystal Clear",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-05",
+      "section": "I9",
+      "topic": "Método de Desenvolvimento de Sistemas Dinâmicos (DSDM)",
+      "questionType": 1,
+      "question": "Que etapa faz parte do ciclo de vida de um projeto do Método de Desenvolvimento de Sistemas Dinâmicos (DSDM)?",
+      "points": 1,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "Planeamento inicial",
+          "correct": false
+        },
+        {
+          "text": "Estudo de negócio",
+          "correct": true
+        },
+        {
+          "text": "Revisão pós-implementação",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I9-06",
+      "section": "I9",
+      "topic": "Métodos ágeis",
+      "questionType": 1,
+      "question": "Que metodologia preconiza não mais de 40 horas de trabalho por semana para manter um ritmo de trabalho sustentável?",
+      "points": 1,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "Scrum",
+          "correct": false
+        },
+        {
+          "text": "XP",
+          "correct": true
+        },
+        {
+          "text": "FDD",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I9-07",
+      "section": "I9",
+      "topic": "Desenvolvimento Adaptativo de Software (ASD)",
+      "questionType": 3,
+      "question": "Como se chama a fase do ASD que inclui o feedback dos utilizadores finais que experimentaram o software desenvolvido? (máx. 1 palavra)",
+      "points": 1,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Aprender",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-08",
+      "section": "I9",
+      "topic": "Crystal",
+      "questionType": 3,
+      "question": "Quais são os papéis específicos definidos numa equipa de projeto Crystal Clear?",
+      "points": 6,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Patrocinador, designer sénior, programador.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-09",
+      "section": "I9",
+      "topic": "Desenvolvimento Lean",
+      "questionType": 1,
+      "question": "Qual é um princípio fundamental do desenvolvimento de software Lean?",
+      "points": 1,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "Incentivar ciclos de desenvolvimento longos",
+          "correct": false
+        },
+        {
+          "text": "Dar ênfase a documentação desnecessária",
+          "correct": false
+        },
+        {
+          "text": "Centrar-se na integridade do sistema",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-10",
+      "section": "I9",
+      "topic": "Desenvolvimento Lean",
+      "questionType": 1,
+      "question": "De acordo com o desenvolvimento Lean, como se traduz na prática o princípio de entregar software rapidamente?",
+      "points": 1,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "Antecipando as necessidades futuras do cliente",
+          "correct": false
+        },
+        {
+          "text": "Identificando e mantendo os estrangulamentos no processo",
+          "correct": false
+        },
+        {
+          "text": "Planeando versões de software mais pequenas após períodos mais curtos",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-11",
+      "section": "I9",
+      "topic": "Desenvolvimento Lean",
+      "questionType": 3,
+      "question": "Explique brevemente o princípio da eliminação do desperdício no desenvolvimento Lean (máx. uma frase).",
+      "points": 6,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Eliminar atividades, documentação e funcionalidades do produto desnecessárias que não acrescentam valor direto ao produto final.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-12",
+      "section": "I9",
+      "topic": "XP",
+      "questionType": 3,
+      "question": "O que se entende por «ritmo sustentável» no contexto do XP? (máx. uma frase)",
+      "points": 6,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "A prática de os membros da equipa não trabalharem mais de 40 horas por semana para garantir uma entrega de software consistente e fiável.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-13",
+      "section": "I9",
+      "topic": "Desenvolvimento Orientado a Funcionalidades (FDD)",
+      "questionType": 1,
+      "question": "Qual é uma característica distintiva do Desenvolvimento Orientado a Funcionalidades (FDD)?",
+      "points": 1,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Não é estruturado, mas é altamente adaptável",
+          "correct": false
+        },
+        {
+          "text": "Dá mais ênfase à perspetiva de negócio do que à técnica",
+          "correct": false
+        },
+        {
+          "text": "Fornece um modelo prescritivo gerido ao nível de cada funcionalidade",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-14",
+      "section": "I9",
+      "topic": "Processo Unificado (UP)",
+      "questionType": 1,
+      "question": "Durante que fase do Processo Unificado (UP) o projeto avança com iterações centradas no desenvolvimento de pequenas partes de software aptas para produção?",
+      "points": 1,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "Início",
+          "correct": false
+        },
+        {
+          "text": "Elaboração",
+          "correct": false
+        },
+        {
+          "text": "Construção",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "Z1-01",
+      "section": "Z1",
+      "topic": "Extra",
+      "questionType": 1,
+      "question": "O que é a refatoração?",
+      "points": 4,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Mantém o código limpo, bem estruturado e de fácil manutenção",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

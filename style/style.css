@@ -194,32 +194,44 @@ select {
     mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
 }
 
-.flag-scroll-btn {
+/* Id selector so the global button rule (width 100%, padding, white text) can never win. */
+#language-row .flag-scroll-btn {
     display: none;
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    width: 28px;
-    height: 28px;
+    width: 24px;
+    min-width: 24px;
+    height: 24px;
     padding: 0;
+    margin: 0;
     border-radius: 50%;
     border: 1px solid var(--border-color);
     background: var(--bg-input);
     color: var(--text-main);
-    font-size: 18px;
-    line-height: 1;
     box-shadow: var(--shadow-sm);
+    cursor: pointer;
     z-index: 1;
+    align-items: center;
+    justify-content: center;
 }
 
-.flag-scroll-btn.left { left: 0; }
-.flag-scroll-btn.right { right: 0; }
+#language-row .flag-scroll-btn svg {
+    display: block;
+    width: 12px;
+    height: 12px;
+}
+
+#language-row .flag-scroll-btn:hover {
+    background: var(--hover-bg);
+}
+
+#language-row .flag-scroll-btn.left { left: 0; }
+#language-row .flag-scroll-btn.right { right: 0; }
 
 #language-row.more-left .flag-scroll-btn.left,
 #language-row.more-right .flag-scroll-btn.right {
     display: inline-flex;
-    align-items: center;
-    justify-content: center;
 }
 
 .flag-btn {
