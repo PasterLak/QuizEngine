@@ -144,7 +144,7 @@ document.getElementById('category-select')?.addEventListener('change', (event) =
     updateQuestionCountDisplay();
 });
 
-const LANGUAGE_NAMES = { en: 'English', de: 'Deutsch', pl: 'Polski', pt: 'Português', 'pt-BR': 'Português (Brasil)', es: 'Español', fr: 'Français', it: 'Italiano', gr: 'Ελληνικά', bg: 'Български', ru: 'Русский' };
+const LANGUAGE_NAMES = { en: 'English', de: 'Deutsch', pl: 'Polski', pt: 'Português', 'pt-BR': 'Português (Brasil)', es: 'Español', fr: 'Français', it: 'Italiano', gr: 'Ελληνικά', bg: 'Български', ru: 'Русский', uk: 'Українська' };
 
 // Flags as inline SVG (30x20): Windows renders flag emoji as plain letters.
 const h3 = (a, b, c) => `<rect width="30" height="20" fill="${a}"/><rect y="6.67" width="30" height="6.67" fill="${b}"/><rect y="13.33" width="30" height="6.67" fill="${c}"/>`;
@@ -154,6 +154,7 @@ const FLAG_SVGS = {
     de: h3('#000', '#DD0000', '#FFCE00'),
     bg: h3('#fff', '#00966E', '#D62612'),
     ru: h3('#fff', '#0039A6', '#D52B1E'),
+    uk: '<rect width="30" height="20" fill="#0057B7"/><rect y="10" width="30" height="10" fill="#FFD700"/>',
     pl: '<rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#DC143C"/>',
     es: '<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>',
     pt: '<rect width="30" height="20" fill="#FF0000"/><rect width="12" height="20" fill="#006600"/><circle cx="12" cy="10" r="4" fill="#FFCC00"/><circle cx="12" cy="10" r="2.4" fill="#FF0000"/>',
@@ -207,8 +208,43 @@ function renderLanguageFlags(subject) {
         box.appendChild(btn);
     });
     row.style.display = '';
+    // Bring the selected flag into view once the row has its layout.
+    requestAnimationFrame(() => {
+        const selectedBtn = box.querySelector('.flag-btn.selected');
+        if (selectedBtn) {
+            const left = selectedBtn.offsetLeft - box.offsetLeft - (box.clientWidth - selectedBtn.offsetWidth) / 2;
+            box.scrollTo({ left: Math.max(0, left), behavior: 'instant' });
+        }
+        updateFlagScrollHints();
+    });
     return selectedLanguage;
 }
+
+// Show fades and arrow buttons on the sides of the flag row that still have flags to scroll to.
+function updateFlagScrollHints() {
+    const row = document.getElementById('language-row');
+    const box = document.getElementById('language-flags');
+    const max = box.scrollWidth - box.clientWidth;
+    row.classList.toggle('more-left', box.scrollLeft > 2);
+    row.classList.toggle('more-right', box.scrollLeft < max - 2);
+}
+
+document.getElementById('language-flags')?.addEventListener('scroll', updateFlagScrollHints, { passive: true });
+window.addEventListener('resize', updateFlagScrollHints);
+document.querySelectorAll('.flag-scroll-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        const box = document.getElementById('language-flags');
+        const step = Math.max(120, box.clientWidth * 0.6);
+        box.scrollBy({ left: btn.classList.contains('left') ? -step : step, behavior: 'smooth' });
+    });
+});
+// Vertical mouse wheel scrolls the flag row sideways.
+document.getElementById('language-flags')?.addEventListener('wheel', (e) => {
+    const box = e.currentTarget;
+    if (box.scrollWidth <= box.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    e.preventDefault();
+    box.scrollLeft += e.deltaY;
+}, { passive: false });
 
 function selectLanguage(subject, lang) {
     if (lang === selectedLanguage) return;

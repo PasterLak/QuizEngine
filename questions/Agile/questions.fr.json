@@ -1,0 +1,1941 @@
+{
+  "title": "Questions du quiz: Agile Software Development",
+  "language": "fr",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 91,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 3,
+      "question": "Pour quelle raison l'Agile Computing a-t-il été introduit ? (une phrase maximum)",
+      "points": 8,
+      "sourceImage": 1,
+      "answers": [
+        {
+          "text": "Les défis posés par des projets nouveaux et exploratoires, marqués par une forte incertitude, des changements rapides et une résolution collaborative des problèmes.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 2,
+      "question": "Quels sont les objectifs généraux de l'agilité en gestion de projet ?",
+      "points": 2,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "S'en tenir strictement au plan initial",
+          "correct": false
+        },
+        {
+          "text": "Réagir au changement",
+          "correct": true
+        },
+        {
+          "text": "Impliquer largement le client",
+          "correct": true
+        },
+        {
+          "text": "Éviter la collaboration transverse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 1,
+      "question": "En gestion de projet agile, qu'est-ce qui est mesuré comme avancement ?",
+      "points": 1,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "L'achèvement des phases (conception, codage, test)",
+          "correct": false
+        },
+        {
+          "text": "Le fait qu'une fonctionnalité soit prête à être revue et déployée par les clients",
+          "correct": true
+        },
+        {
+          "text": "Le respect des jalons dans les délais",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 3,
+      "question": "Expliquez le concept d'amélioration continue (continuous improvement) en gestion de projet agile. (une phrase maximum)",
+      "points": 8,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "Intégrer les retours du client de chaque itération dans les cycles suivants afin d'améliorer le produit au fil du temps. L'accent est mis sur l'adaptation à l'évolution des exigences et sur l'amélioration des fonctionnalités grâce à une évaluation continue.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 2,
+      "question": "Quels sont les avantages de la gestion de projet agile par rapport aux approches traditionnelles ?",
+      "points": 2,
+      "sourceImage": 5,
+      "answers": [
+        {
+          "text": "Augmentation du périmètre du projet",
+          "correct": false
+        },
+        {
+          "text": "Accélération des livraisons",
+          "correct": true
+        },
+        {
+          "text": "Réduction des risques",
+          "correct": true
+        },
+        {
+          "text": "Ajout de complexité",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-06",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 1,
+      "question": "Comment la gestion de projet agile gère-t-elle le changement ?",
+      "points": 1,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Par une maîtrise intégrée des modifications (Integrated Change Control)",
+          "correct": false
+        },
+        {
+          "text": "Par des processus distincts de demande de modification",
+          "correct": false
+        },
+        {
+          "text": "En intégrant le changement dans des cycles courts",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 2,
+      "question": "Quelles sont les valeurs fondamentales du Manifeste agile (Agile Manifesto) ?",
+      "points": 2,
+      "sourceImage": 7,
+      "answers": [
+        {
+          "text": "Les individus et leurs interactions",
+          "correct": true
+        },
+        {
+          "text": "Les processus et les outils",
+          "correct": false
+        },
+        {
+          "text": "Une documentation exhaustive",
+          "correct": false
+        },
+        {
+          "text": "L'adaptation au changement",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-08",
+      "section": "A1",
+      "topic": "Fondamentaux",
+      "questionType": 3,
+      "question": "Décrivez le concept d'approche incrémentale en gestion de projet agile. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 8,
+      "answers": [
+        {
+          "text": "Elle consiste à développer un produit par incréments selon la priorité des fonctionnalités, ce qui permet de livrer fréquemment des composants utilisables et facilite l'adaptation à l'évolution des exigences tout au long du cycle de vie du projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "section": "A2",
+      "topic": "Principes agiles",
+      "questionType": 2,
+      "question": "Selon les principes agiles, quelle est la principale mesure de l'avancement dans le développement logiciel ?",
+      "points": 2,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "L'achèvement des phases du projet",
+          "correct": true
+        },
+        {
+          "text": "Les enquêtes de satisfaction client",
+          "correct": false
+        },
+        {
+          "text": "La livraison d'un logiciel pleinement opérationnel",
+          "correct": true
+        },
+        {
+          "text": "Le nombre de réunions tenues",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A2-02",
+      "section": "A2",
+      "topic": "Principes agiles",
+      "questionType": 1,
+      "question": "Quel est un principe fondamental du développement agile en matière de motivation de l'équipe ?",
+      "points": 1,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Déléguer toutes les décisions depuis le chef de projet",
+          "correct": false
+        },
+        {
+          "text": "Microgérer le travail de chaque membre de l'équipe",
+          "correct": false
+        },
+        {
+          "text": "Encourager les membres de l'équipe à prendre leurs propres décisions",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-03",
+      "section": "A2",
+      "topic": "Principes agiles",
+      "questionType": 2,
+      "question": "Quels sont les aspects clés de la communication en face à face dans le développement agile ?",
+      "points": 2,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "Elle se déroule toujours dans le cadre d'une réunion formelle",
+          "correct": false
+        },
+        {
+          "text": "Elle est essentielle pour un partage efficace de l'information entre les membres de l'équipe",
+          "correct": true
+        },
+        {
+          "text": "C'est le principal moyen de communication, quelles que soient les circonstances",
+          "correct": false
+        },
+        {
+          "text": "Elle est utilisée en complément d'autres moyens de communication si nécessaire",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-04",
+      "section": "A2",
+      "topic": "Principes agiles",
+      "questionType": 1,
+      "question": "Qu'encourage le maintien d'un rythme de développement constant en agile ?",
+      "points": 1,
+      "sourceImage": 12,
+      "answers": [
+        {
+          "text": "Des horaires de travail irréguliers",
+          "correct": false
+        },
+        {
+          "text": "Les heures supplémentaires pour tenir les délais",
+          "correct": false
+        },
+        {
+          "text": "Des horaires de travail réguliers et soutenables",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-05",
+      "section": "A2",
+      "topic": "Principes agiles",
+      "questionType": 3,
+      "question": "Expliquez la finalité d'une attention continue à l'excellence technique dans le développement agile. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 13,
+      "answers": [
+        {
+          "text": "Elle garantit que les produits développés répondent à des normes de qualité élevées, intègrent les bonnes pratiques et restent adaptables à l'évolution des exigences.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-01",
+      "section": "A3",
+      "topic": "Du modèle en cascade à l'agilité",
+      "questionType": 3,
+      "question": "Décrivez les principales différences entre un modèle en cascade (waterfall) et un modèle agile dans leur approche du développement logiciel. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 14,
+      "answers": [
+        {
+          "text": "Le modèle en cascade suit une approche linéaire et séquentielle dans laquelle chaque phase (exigences, conception, développement, test, déploiement) est achevée avant de passer à la suivante, avec peu de possibilités de revenir sur les phases précédentes ou de les adapter.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-02",
+      "section": "A3",
+      "topic": "Du modèle en cascade à l'agilité",
+      "questionType": 1,
+      "question": "Quelle est une limite majeure du modèle en cascade en ce qui concerne les retours du client ?",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "Les retours sont obtenus tôt dans le processus",
+          "correct": false
+        },
+        {
+          "text": "Les retours sont fournis pendant le développement",
+          "correct": false
+        },
+        {
+          "text": "Les retours ne sont obtenus qu'après les tests",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-03",
+      "section": "A3",
+      "topic": "Du modèle en cascade à l'agilité",
+      "questionType": 1,
+      "question": "En quoi un modèle incrémental diffère-t-il d'un modèle en cascade traditionnel ?",
+      "points": 1,
+      "sourceImage": 16,
+      "answers": [
+        {
+          "text": "Il réalise toutes les phases de développement selon une séquence linéaire",
+          "correct": false
+        },
+        {
+          "text": "Il classe les fonctionnalités par priorité en catégories « indispensable », « souhaitable » et « facultatif » (must-have, should-have, nice-to-have)",
+          "correct": true
+        },
+        {
+          "text": "Il ne livre un logiciel opérationnel qu'une fois toutes les phases achevées",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-01",
+      "section": "A4",
+      "topic": "Plan de projet",
+      "questionType": 3,
+      "question": "Décrivez le rôle traditionnel d'un plan de projet. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 17,
+      "answers": [
+        {
+          "text": "Document complet qui aide les chefs de projet à exécuter et à superviser les phases du projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-02",
+      "section": "A4",
+      "topic": "Plan de projet",
+      "questionType": 3,
+      "question": "Expliquez en quoi un plan de projet agile diffère d'un plan utilisé dans un modèle de développement défini. (une phrase maximum)",
+      "points": 8,
+      "sourceImage": 18,
+      "answers": [
+        {
+          "text": "Un plan de projet agile est considéré comme un guide flexible qui s'adapte à l'évolution des exigences.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-01",
+      "section": "A5",
+      "topic": "Triangle agile",
+      "questionType": 1,
+      "question": "Quelle contrainte fixe principale le triangle de fer agile (agile iron triangle) privilégie-t-il pour la réussite du projet ?",
+      "points": 1,
+      "sourceImage": 19,
+      "answers": [
+        {
+          "text": "Le périmètre",
+          "correct": false
+        },
+        {
+          "text": "Le coût",
+          "correct": false
+        },
+        {
+          "text": "Le calendrier",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-02",
+      "section": "A5",
+      "topic": "Triangle agile",
+      "questionType": 2,
+      "question": "Selon le triangle de fer agile, quel est l'objectif principal de la réussite d'un projet ?",
+      "points": 2,
+      "sourceImage": 20,
+      "answers": [
+        {
+          "text": "S'adapter à des plans figés",
+          "correct": true
+        },
+        {
+          "text": "Respecter un périmètre et un coût prédéfinis",
+          "correct": false
+        },
+        {
+          "text": "Apporter de la valeur au client",
+          "correct": true
+        },
+        {
+          "text": "Suivre un calendrier strict",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-03",
+      "section": "A5",
+      "topic": "Triangle agile",
+      "questionType": 3,
+      "question": "Décrivez les principales différences entre le triangle de fer traditionnel des contraintes et le triangle de fer agile. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 21,
+      "answers": [
+        {
+          "text": "Le triangle de fer traditionnel considère le périmètre, le coût et le calendrier prédéfinis comme des contraintes fixes pour la réussite du projet, tandis que le triangle de fer agile met l'accent sur la capacité à réagir au changement et à apporter de la valeur au client, le périmètre et le coût étant variables.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "section": "B1",
+      "topic": "Rôles dans les équipes agiles",
+      "questionType": 1,
+      "question": "Qui assume une grande partie des responsabilités d'un chef de projet traditionnel dans les projets agiles ?",
+      "points": 1,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "L'analyste métier",
+          "correct": false
+        },
+        {
+          "text": "Le Scrum Master",
+          "correct": false
+        },
+        {
+          "text": "Le responsable de projet",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "section": "B1",
+      "topic": "Rôles dans les équipes agiles",
+      "questionType": 2,
+      "question": "Quelles responsabilités un Scrum Master assume-t-il généralement dans les projets agiles ?",
+      "points": 2,
+      "sourceImage": 23,
+      "answers": [
+        {
+          "text": "Répartir les tâches entre les membres de l'équipe",
+          "correct": false
+        },
+        {
+          "text": "Suivre et contrôler l'avancement du projet",
+          "correct": true
+        },
+        {
+          "text": "Gérer la coordination entre les équipes",
+          "correct": true
+        },
+        {
+          "text": "Accompagner (coacher) les équipes pour qu'elles atteignent leurs objectifs",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "section": "B1",
+      "topic": "Rôles dans les équipes agiles",
+      "questionType": 3,
+      "question": "Décrivez brièvement le rôle d'un chef de produit (product manager) ou Product Owner dans les projets agiles. (deux phrases maximum)",
+      "points": 6,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "Le rôle d'un chef de produit (ou Product Owner) dans les projets agiles est de veiller à ce que le produit livré réponde aux exigences du client.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "section": "B2",
+      "topic": "Rôles dans les équipes agiles",
+      "questionType": 2,
+      "question": "Quelle est une caractéristique clé des compétences en T (T-shaped) dans les équipes agiles ?",
+      "points": 2,
+      "sourceImage": 25,
+      "answers": [
+        {
+          "text": "Une focalisation étroite sur un domaine précis",
+          "correct": false
+        },
+        {
+          "text": "Un manque d'étendue des connaissances",
+          "correct": false
+        },
+        {
+          "text": "La capacité à collaborer avec des spécialistes d'autres domaines",
+          "correct": true
+        },
+        {
+          "text": "Des connaissances approfondies dans plus d'un seul domaine",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "section": "B2",
+      "topic": "Rôles dans les équipes agiles",
+      "questionType": 3,
+      "question": "Citez les trois variables utilisées pour calculer la vitesse selon le concept de vélocité de l'équipe (team velocity) dans les projets agiles. (6 mots maximum !)",
+      "points": 3,
+      "sourceImage": 26,
+      "answers": [
+        {
+          "text": "Délai de livraison (lead time), temps de cycle (cycle time), temps de réponse (response time)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "section": "C2",
+      "topic": "Gestion des risques",
+      "questionType": 2,
+      "question": "En quoi la planification de la réponse aux risques diffère-t-elle dans les projets agiles par rapport aux projets traditionnels ?",
+      "points": 2,
+      "sourceImage": 27,
+      "answers": [
+        {
+          "text": "Elle est menée uniquement par les chefs de projet",
+          "correct": false
+        },
+        {
+          "text": "Elle a lieu au début de chaque phase du projet",
+          "correct": false
+        },
+        {
+          "text": "Elle implique toute l'équipe et a lieu plus fréquemment",
+          "correct": true
+        },
+        {
+          "text": "Elle est moins intensive que dans les projets traditionnels",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-02",
+      "section": "C2",
+      "topic": "Gestion des risques",
+      "questionType": 3,
+      "question": "Décrivez les éléments clés d'un « plan d'exception » (exception plan) dans la gestion agile des risques. (20 mots maximum)",
+      "points": 8,
+      "sourceImage": 28,
+      "answers": [
+        {
+          "text": "Circonstances de l'exception, causes de ces circonstances, limites de tolérance, solutions possibles, solutions recommandées, demande de décision aux parties prenantes.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-01",
+      "section": "C4",
+      "topic": "Analyse, surveillance et maîtrise des risques",
+      "questionType": 1,
+      "question": "Comment l'analyse des risques est-elle généralement réalisée dans les projets agiles ?",
+      "points": 1,
+      "sourceImage": 29,
+      "answers": [
+        {
+          "text": "Analyse quantitative des risques",
+          "correct": false
+        },
+        {
+          "text": "Analyse qualitative des risques",
+          "correct": true
+        },
+        {
+          "text": "Analyse à la fois quantitative et qualitative des risques",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-02",
+      "section": "C4",
+      "topic": "Analyse, surveillance et maîtrise des risques",
+      "questionType": 1,
+      "question": "Que suit dans le temps un graphique d'avancement des risques (risk burndown chart) dans un projet agile ?",
+      "points": 1,
+      "sourceImage": 30,
+      "answers": [
+        {
+          "text": "La gravité des différents risques du projet",
+          "correct": true
+        },
+        {
+          "text": "La vélocité de l'équipe",
+          "correct": false
+        },
+        {
+          "text": "Les notes de satisfaction client",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-03",
+      "section": "C4",
+      "topic": "Analyse, surveillance et maîtrise des risques",
+      "questionType": 1,
+      "question": "Quelle est la finalité d'un spike dans le développement agile ?",
+      "points": 1,
+      "sourceImage": 31,
+      "answers": [
+        {
+          "text": "Terminer un récit utilisateur (user story)",
+          "correct": false
+        },
+        {
+          "text": "Lever rapidement des incertitudes techniques",
+          "correct": true
+        },
+        {
+          "text": "Documenter formellement les risques du projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-04",
+      "section": "C4",
+      "topic": "Analyse, surveillance et maîtrise des risques",
+      "questionType": 1,
+      "question": "Comment les risques sont-ils surveillés dans les équipes agiles ?",
+      "points": 1,
+      "sourceImage": 32,
+      "answers": [
+        {
+          "text": "Ils sont consignés dans un registre des risques formel",
+          "correct": false
+        },
+        {
+          "text": "Ils sont surveillés à l'aide de radiateurs d'information (information radiators) bien visibles",
+          "correct": true
+        },
+        {
+          "text": "Ils ne sont abordés que lors des revues d'itération",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-05",
+      "section": "C4",
+      "topic": "Analyse, surveillance et maîtrise des risques",
+      "questionType": 3,
+      "question": "Expliquez le rôle des zones d'atterrissage (landing zones) dans la gestion agile des risques. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 33,
+      "answers": [
+        {
+          "text": "Les zones d'atterrissage définissent une plage acceptable de fonctionnalités et de caractéristiques du produit, convenue entre l'équipe et le client lors de la planification.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-06",
+      "section": "C4",
+      "topic": "Analyse, surveillance et maîtrise des risques",
+      "questionType": 3,
+      "question": "Comment appelle-t-on un sprint court, généralement de durée fixe, au cours duquel une équipe étudie un aspect d'une solution ou réalise un prototype pour démontrer la faisabilité de cette solution ? (un mot maximum)",
+      "points": 1,
+      "sourceImage": 34,
+      "answers": [
+        {
+          "text": "Spike",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-01",
+      "section": "D3",
+      "topic": "Gestion agile de la qualité",
+      "questionType": 2,
+      "question": "Qui est chargé de vérifier et d'améliorer en continu la qualité du produit dans un projet agile ?",
+      "points": 2,
+      "sourceImage": 35,
+      "answers": [
+        {
+          "text": "Les développeurs",
+          "correct": true
+        },
+        {
+          "text": "Uniquement le personnel d'assurance qualité",
+          "correct": false
+        },
+        {
+          "text": "Tous les membres de l'équipe projet",
+          "correct": true
+        },
+        {
+          "text": "Les chefs de projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D3-02",
+      "section": "D3",
+      "topic": "Gestion agile de la qualité",
+      "questionType": 2,
+      "question": "Quelle est la finalité du contrôle qualité dans le développement agile ?",
+      "points": 2,
+      "sourceImage": 36,
+      "answers": [
+        {
+          "text": "Prévenir les défauts",
+          "correct": false
+        },
+        {
+          "text": "Identifier et corriger les défauts",
+          "correct": true
+        },
+        {
+          "text": "Exécuter les tests d'acceptation",
+          "correct": false
+        },
+        {
+          "text": "Écrire et exécuter les tests unitaires",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-03",
+      "section": "D3",
+      "topic": "Gestion agile de la qualité",
+      "questionType": 2,
+      "question": "Outre la qualité du produit, dans quels autres domaines principaux la qualité est-elle importante dans les projets agiles ?",
+      "points": 2,
+      "sourceImage": 37,
+      "answers": [
+        {
+          "text": "Gestion du budget",
+          "correct": false
+        },
+        {
+          "text": "Communication",
+          "correct": true
+        },
+        {
+          "text": "Ressources humaines",
+          "correct": false
+        },
+        {
+          "text": "Comportement et conformité",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-04",
+      "section": "D3",
+      "topic": "Gestion agile de la qualité",
+      "questionType": 2,
+      "question": "Qu'est-ce que la dette technique (technical debt) dans le contexte des projets agiles ?",
+      "points": 2,
+      "sourceImage": 38,
+      "answers": [
+        {
+          "text": "Une dette financière contractée par l'équipe projet",
+          "correct": false
+        },
+        {
+          "text": "Les conséquences de raccourcis techniques pris pendant le développement",
+          "correct": true
+        },
+        {
+          "text": "Les intérêts payés en raison des retards du projet",
+          "correct": false
+        },
+        {
+          "text": "Des défauts de qualité identifiés pendant les tests",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-05",
+      "section": "D3",
+      "topic": "Gestion agile de la qualité",
+      "questionType": 3,
+      "question": "Expliquez le concept de « défauts échappés » (escaped defects) en assurance qualité. (une phrase maximum)",
+      "points": 8,
+      "sourceImage": 39,
+      "answers": [
+        {
+          "text": "Il s'agit de défauts qui ont échappé aux processus d'assurance qualité et qui ont été identifiés après la mise en production du produit ou lors d'itérations ultérieures.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "topic": "Contrats agiles",
+      "questionType": 2,
+      "question": "Pourquoi les contrats au forfait (fixed-price) ne sont-ils généralement pas considérés comme adaptés aux projets agiles ?",
+      "points": 2,
+      "sourceImage": 40,
+      "answers": [
+        {
+          "text": "Ils offrent de la flexibilité sur le périmètre",
+          "correct": false
+        },
+        {
+          "text": "Ils s'accordent bien avec l'évolution des exigences",
+          "correct": false
+        },
+        {
+          "text": "Ils font porter le risque sur l'équipe projet",
+          "correct": true
+        },
+        {
+          "text": "Ils ne prennent pas suffisamment en compte les exigences du client",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-02",
+      "section": "E1",
+      "topic": "Contrats agiles",
+      "questionType": 2,
+      "question": "Quels types de contrats fonctionnent selon le principe du paiement à l'usage dans les projets agiles ?",
+      "points": 2,
+      "sourceImage": 41,
+      "answers": [
+        {
+          "text": "Contrat au forfait",
+          "correct": false
+        },
+        {
+          "text": "Contrat en remboursement des coûts (cost-reimbursable)",
+          "correct": true
+        },
+        {
+          "text": "Contrat de service",
+          "correct": false
+        },
+        {
+          "text": "Contrat en régie (time-and-materials)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-01",
+      "section": "F1",
+      "topic": "Idées reçues sur l'agilité",
+      "questionType": 2,
+      "question": "Quels mythes sur la gestion de projet agile reposent couramment sur des idées fausses ?",
+      "points": 2,
+      "sourceImage": 42,
+      "answers": [
+        {
+          "text": "La gestion de projet agile ne peut pas fonctionner avec d'autres modèles pilotés par le plan ou par les processus",
+          "correct": true
+        },
+        {
+          "text": "La gestion de projet agile ne nécessite aucune documentation",
+          "correct": false
+        },
+        {
+          "text": "La gestion de projet agile est propre au développement logiciel",
+          "correct": true
+        },
+        {
+          "text": "Les projets agiles ne nécessitent pas de planification",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-02",
+      "section": "F1",
+      "topic": "Idées reçues sur l'agilité",
+      "questionType": 2,
+      "question": "Quelles idées reçues existent au sujet de la documentation en gestion de projet agile ?",
+      "points": 2,
+      "sourceImage": 43,
+      "answers": [
+        {
+          "text": "Les projets agiles nécessitent une documentation exhaustive",
+          "correct": false
+        },
+        {
+          "text": "Les équipes agiles ne produisent aucune documentation",
+          "correct": true
+        },
+        {
+          "text": "Les projets agiles impliquent une quantité excessive de documents de planification",
+          "correct": false
+        },
+        {
+          "text": "Les projets agiles nécessitent des organigrammes des tâches (WBS) détaillés",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-03",
+      "section": "F1",
+      "topic": "Idées reçues sur l'agilité",
+      "questionType": 2,
+      "question": "Comment les organisations devraient-elles aborder la transition de la gestion de projet traditionnelle vers la gestion de projet agile ?",
+      "points": 2,
+      "sourceImage": 44,
+      "answers": [
+        {
+          "text": "Abandonner immédiatement toutes les pratiques traditionnelles",
+          "correct": false
+        },
+        {
+          "text": "Combiner progressivement les principes agiles et traditionnels",
+          "correct": true
+        },
+        {
+          "text": "S'en tenir exclusivement aux pratiques agiles",
+          "correct": false
+        },
+        {
+          "text": "Mettre en place les pratiques agiles sans aucune planification",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F2-01",
+      "section": "F2",
+      "topic": "Idées reçues sur l'agilité",
+      "questionType": 3,
+      "question": "Résumez les points clés du Capability Maturity Model Integration (CMMI). (15 mots maximum)",
+      "points": 8,
+      "sourceImage": 45,
+      "answers": [
+        {
+          "text": "Le CMMI apporte de la discipline grâce à des activités, objectifs et pratiques définis pour améliorer les processus.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-01",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 3,
+      "question": "À quoi renvoie la notion de « criticité du projet » (project criticality) ? (une phrase maximum)",
+      "points": 8,
+      "sourceImage": 46,
+      "answers": [
+        {
+          "text": "La criticité du projet désigne la gravité de l'impact qu'un échec du projet pourrait avoir sur les parties prenantes, comme les clients.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-02",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 1,
+      "question": "Quel type de structure organisationnelle est le plus propice à la mise en œuvre d'une méthode agile ?",
+      "points": 1,
+      "sourceImage": 47,
+      "answers": [
+        {
+          "text": "Coopérative",
+          "correct": true
+        },
+        {
+          "text": "Hybride entre hiérarchique et coopérative",
+          "correct": false
+        },
+        {
+          "text": "Orientée projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-03",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 1,
+      "question": "À quoi renvoie la notion de « criticité du projet » (project criticality) ?",
+      "points": 1,
+      "sourceImage": 48,
+      "answers": [
+        {
+          "text": "À la taille et à la complexité d'un projet",
+          "correct": false
+        },
+        {
+          "text": "À la gravité des conséquences qu'aurait l'échec d'un projet",
+          "correct": true
+        },
+        {
+          "text": "Au degré d'implication des parties prenantes dans un projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-04",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 2,
+      "question": "Quelles caractéristiques rendent un projet particulièrement adapté à une méthode agile ?",
+      "points": 2,
+      "sourceImage": 49,
+      "answers": [
+        {
+          "text": "Un faible niveau d'incertitude interne",
+          "correct": false
+        },
+        {
+          "text": "L'absence d'un périmètre clairement défini",
+          "correct": true
+        },
+        {
+          "text": "La nécessité d'un retour continu du client",
+          "correct": true
+        },
+        {
+          "text": "Il ne nécessite pas de revues et d'ajustements fréquents",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-05",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 2,
+      "question": "Quels effets l'utilisation d'une méthode agile peut-elle avoir sur un projet ?",
+      "points": 2,
+      "sourceImage": 50,
+      "answers": [
+        {
+          "text": "Des cycles de développement mal définis",
+          "correct": false
+        },
+        {
+          "text": "Une meilleure qualité et une plus grande efficacité",
+          "correct": true
+        },
+        {
+          "text": "L'absence de communication superflue",
+          "correct": false
+        },
+        {
+          "text": "Une plus grande satisfaction du client",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-06",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 3,
+      "question": "Pourquoi l'implication continue du client est-elle essentielle dans les méthodes agiles ? (une phrase maximum)",
+      "points": 8,
+      "sourceImage": 51,
+      "answers": [
+        {
+          "text": "Elle permet aux exigences d'évoluer au fil de l'avancement des travaux et garantit que le produit final répond efficacement aux besoins du client.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-07",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 2,
+      "question": "Dans quels cas une approche agile est-elle particulièrement adaptée à un projet ?",
+      "points": 2,
+      "sourceImage": 52,
+      "answers": [
+        {
+          "text": "Lorsque le projet a un périmètre clairement défini",
+          "correct": false
+        },
+        {
+          "text": "Lorsque le projet comporte un niveau élevé d'incertitude interne",
+          "correct": true
+        },
+        {
+          "text": "Lorsque le projet tire profit des retours du client",
+          "correct": true
+        },
+        {
+          "text": "Lorsque le projet suit un calendrier rigide et figé",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F3-08",
+      "section": "F3",
+      "topic": "Transition vers l'agilité",
+      "questionType": 2,
+      "question": "Quelles caractéristiques structurelles et culturelles sont susceptibles de faciliter la transition d'une organisation vers une méthode agile ?",
+      "points": 2,
+      "sourceImage": 53,
+      "answers": [
+        {
+          "text": "Les collaborateurs travaillent en petites équipes et ont l'habitude de décider eux-mêmes de la meilleure façon d'accomplir leurs tâches",
+          "correct": true
+        },
+        {
+          "text": "Les collaborateurs ont des rôles clairement définis et reçoivent des instructions de travail détaillées",
+          "correct": false
+        },
+        {
+          "text": "Les collaborateurs ne sont pas en concurrence les uns avec les autres pour obtenir les meilleurs résultats",
+          "correct": true
+        },
+        {
+          "text": "Les collaborateurs ne reçoivent que les informations strictement nécessaires à leur travail",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-01",
+      "section": "G1",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Qui, dans l'équipe Scrum, est chargé de donner une vision claire du produit à développer ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Product Owner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-02",
+      "section": "G1",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Qui, dans l'équipe Scrum, est chargé de veiller à ce que le produit livré dans le cadre d'un projet réponde aux exigences du client ? Ce rôle est souvent assumé par un client sur place ou par un représentant du client.",
+      "points": 1,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "Le développeur principal (lead programmer)",
+          "correct": false
+        },
+        {
+          "text": "Le chef de projet",
+          "correct": false
+        },
+        {
+          "text": "Le Product Owner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-03",
+      "section": "G1",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Qu'attendez-vous d'un Scrum Master ?",
+      "points": 2,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "Il ou elle veille à ce que les nouvelles fonctionnalités du produit soient présentées au client de manière claire et percutante",
+          "correct": false
+        },
+        {
+          "text": "Il ou elle explique aux clients les besoins et les contraintes de l'équipe projet",
+          "correct": false
+        },
+        {
+          "text": "Il ou elle est responsable du suivi et du contrôle de l'avancement du projet",
+          "correct": true
+        },
+        {
+          "text": "Il ou elle aide les membres de l'équipe à atteindre les objectifs du projet et veille à ce que le projet avance dans la bonne direction",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-01",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Comment s'appelle la réunion au cours de laquelle les membres de l'équipe font le point sur ce qui a été fait au cours des dernières 24 heures, sur ce qui sera fait au cours des 24 prochaines heures et sur les obstacles rencontrés ?",
+      "points": 1,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Sprint standup",
+          "correct": false
+        },
+        {
+          "text": "Daily standby meeting",
+          "correct": false
+        },
+        {
+          "text": "Daily Scrum (mêlée quotidienne)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-02",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Comment s'appelle, dans Scrum, la réunion organisée dans les grands projets impliquant plusieurs équipes afin de coordonner le travail de ces équipes ? (3 mots maximum)",
+      "points": 2,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "Scrum of Scrums",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-03",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Comment s'appelle l'activité Scrum au cours de laquelle l'équipe définit les tâches et les objectifs de l'itération à venir ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "Sprint Planning (planification du sprint)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-04",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Dans une équipe Scrum, Mike est chargé de veiller à ce que le produit livré dans le cadre d'un projet réponde aux exigences du client. Quels rôles et responsabilités Mike assume-t-il dans l'équipe Scrum ?",
+      "points": 2,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "Il est le Product Owner",
+          "correct": true
+        },
+        {
+          "text": "Il est responsable du suivi et du contrôle de l'avancement du projet",
+          "correct": false
+        },
+        {
+          "text": "Il est le principal rédacteur des récits utilisateur (user stories)",
+          "correct": true
+        },
+        {
+          "text": "Il gère les graphiques d'avancement (burndown charts)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G4-05",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Dans les équipes Scrum, il y a généralement une personne qui aide les membres de l'équipe à atteindre les objectifs du projet et qui veille à ce que le projet avance dans la bonne direction. Quel rôle cette personne occupe-t-elle généralement dans une équipe Scrum ?",
+      "points": 1,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "Scrum Master",
+          "correct": true
+        },
+        {
+          "text": "Responsable de projet",
+          "correct": false
+        },
+        {
+          "text": "Chef de projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G4-06",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Comment s'appelle la réunion organisée à la fin de chaque sprint, au cours de laquelle l'équipe Scrum – Scrum Master, Product Owner et développeurs – évalue les résultats du sprint ? (3 mots maximum)",
+      "points": 3,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Sprint Review (revue de sprint)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-07",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Qui, dans l'équipe Scrum, mesure la performance d'un projet en termes de retour sur investissement (ROI) ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Product Owner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-08",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Comment s'appelle le rôle qu'adopte le Scrum Master pour faciliter la collaboration, permettre à chacun de donner le meilleur de sa réflexion et de son travail, encourager la participation, la compréhension et la responsabilité partagée de l'équipe, et faire évoluer ou lever les obstacles organisationnels ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Leader serviteur (servant leader)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-09",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Quelles sont les caractéristiques d'une équipe Scrum idéale ?",
+      "points": 2,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Autosuffisante",
+          "correct": false
+        },
+        {
+          "text": "Transcompétente",
+          "correct": false
+        },
+        {
+          "text": "Auto-organisée",
+          "correct": true
+        },
+        {
+          "text": "Pluridisciplinaire (cross-functional)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-10",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 3,
+      "question": "Après chaque revue de sprint, le Scrum Master organise avec l'équipe de développement une réunion pour analyser le déroulement du sprint et ce qui aurait pu être amélioré. Comment s'appelle cette réunion ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "Rétrospective de sprint (Sprint Retrospective)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-11",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 2,
+      "question": "Quels instruments une équipe Scrum utilise-t-elle pour suivre son avancement ?",
+      "points": 2,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "Les burndowns en story points",
+          "correct": false
+        },
+        {
+          "text": "Les graphiques burnup (burnup charts)",
+          "correct": true
+        },
+        {
+          "text": "Les graphiques progressifs (progressive charts)",
+          "correct": false
+        },
+        {
+          "text": "Les graphiques burndown (burndown charts)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G4-12",
+      "section": "G4",
+      "topic": "Scrum",
+      "questionType": 1,
+      "question": "Outre les graphiques, diverses métriques permettent de suivre l'avancement d'un projet Scrum et d'en rendre compte. Laquelle des métriques suivantes est une métrique valable utilisée dans Scrum ?",
+      "points": 1,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Le nombre de lignes de code",
+          "correct": false
+        },
+        {
+          "text": "Les violations de normes",
+          "correct": true
+        },
+        {
+          "text": "Les points Scrum (Scrum points)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G4-13",
+      "section": "G4",
+      "topic": "Phases des projets agiles",
+      "questionType": 3,
+      "question": "Citez, dans le bon ordre, les cinq phases du cycle de gestion de projet agile.",
+      "points": 5,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "Envisionnement (Envisioning), spéculation (Speculating), exploration (Exploring), adaptation (Adapting), clôture (Closing)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-01",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 2,
+      "question": "Identifiez les différences entre la phase agile d'adaptation (Adapting) et la phase traditionnelle de contrôle (Controlling).",
+      "points": 2,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "L'adaptation implique de réévaluer les livrables du projet, tandis que le contrôle consiste à travailler selon un plan de projet défini à l'avance",
+          "correct": true
+        },
+        {
+          "text": "L'adaptation commence lorsque le produit satisfait à toutes les spécifications du client, tandis que le contrôle consiste à planifier chaque phase du projet",
+          "correct": false
+        },
+        {
+          "text": "L'adaptation implique de coordonner les travaux du projet, tandis que le contrôle implique de réévaluer les livrables",
+          "correct": true
+        },
+        {
+          "text": "L'adaptation commence lorsque les objectifs du projet sont fixés, tandis que le contrôle commence lorsqu'un plan de projet détaillé est établi",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-02",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 1,
+      "question": "Sur quoi porte principalement la phase d'envisionnement (Envisioning) d'un projet agile ?",
+      "points": 1,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "L'élaboration d'un plan de projet détaillé",
+          "correct": false
+        },
+        {
+          "text": "La définition et l'affinement de la vision et du périmètre du projet",
+          "correct": true
+        },
+        {
+          "text": "La gestion des interactions entre l'équipe et les parties prenantes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-03",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 2,
+      "question": "En quoi la phase de clôture (Closing) des projets agiles diffère-t-elle de celle de la gestion de projet traditionnelle ?",
+      "points": 2,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "Elle consiste à achever l'ensemble des travaux du projet et à consigner les enseignements tirés",
+          "correct": false
+        },
+        {
+          "text": "Elle ne commence qu'après plusieurs itérations dont les livrables ont été remis au client",
+          "correct": true
+        },
+        {
+          "text": "Elle porte principalement sur la remise des livrables finaux au commanditaire du projet",
+          "correct": true
+        },
+        {
+          "text": "Elle ne fait généralement pas partie des méthodes de projet agiles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-04",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 2,
+      "question": "Quelles sont les principales différences entre les phases de la gestion de projet agile et celles de la gestion de projet traditionnelle ?",
+      "points": 2,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "Les projets agiles mettent l'accent sur l'implication continue du client et sur des revues itératives",
+          "correct": true
+        },
+        {
+          "text": "Les projets traditionnels ont souvent, dès le départ, un périmètre fixe et détaillé",
+          "correct": true
+        },
+        {
+          "text": "Les équipes agiles sont auto-organisées et exigent une forte implication du client",
+          "correct": false
+        },
+        {
+          "text": "Les projets traditionnels mettent davantage l'accent sur l'exécution d'un plan défini à l'avance",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-05",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 3,
+      "question": "Quelle phase d'un projet agile consiste à concevoir, développer et tester des fonctionnalités par incréments utiles au client ? (1 mot maximum)",
+      "points": 2,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "Exploration (Exploring)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-06",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 1,
+      "question": "Quelles activités sont généralement menées pendant la phase de spéculation (Speculating) des projets agiles ?",
+      "points": 1,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Le développement et le test des fonctionnalités",
+          "correct": false
+        },
+        {
+          "text": "L'élaboration de plans de projet et de plans de release sommaires",
+          "correct": true
+        },
+        {
+          "text": "L'adaptation des fonctionnalités du produit en fonction des retours",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-07",
+      "section": "H1",
+      "topic": "Phases des projets agiles",
+      "questionType": 3,
+      "question": "Pendant la phase d'adaptation (Adapting) d'un projet agile, quelles sont les principales responsabilités du chef de projet ?",
+      "points": 6,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "Procéder à des ajustements en fonction des retours et de la dynamique de l'équipe.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-01",
+      "section": "I9",
+      "topic": "XP",
+      "questionType": 3,
+      "question": "Citez trois principes importants prônés par XP. (10 mots maximum)",
+      "points": 6,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Programmation en binôme, rythme soutenable, tests automatisés continus.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-02",
+      "section": "I9",
+      "topic": "Méthodes agiles",
+      "questionType": 3,
+      "question": "Quelle méthode préconise de ne pas dépasser 40 heures de travail par semaine afin de maintenir un rythme de travail soutenable ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "XP / Extreme Programming",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-03",
+      "section": "I9",
+      "topic": "Adaptive Software Development (ASD)",
+      "questionType": 1,
+      "question": "De quelles phases se compose la méthode Adaptive Software Development (ASD) ?",
+      "points": 1,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "Analyser, construire, contrôler",
+          "correct": false
+        },
+        {
+          "text": "Spéculer, collaborer, apprendre",
+          "correct": true
+        },
+        {
+          "text": "Planifier, faire, vérifier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I9-04",
+      "section": "I9",
+      "topic": "Crystal",
+      "questionType": 3,
+      "question": "Comment appelle-t-on, dans la méthode Crystal, un projet qui compte jusqu'à six membres environ, tous censés travailler sur le même site ? (2 mots maximum)",
+      "points": 2,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Crystal Clear",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-05",
+      "section": "I9",
+      "topic": "Dynamic Systems Development Method (DSDM)",
+      "questionType": 1,
+      "question": "Quelle étape fait partie du cycle de vie d'un projet DSDM (Dynamic Systems Development Method) ?",
+      "points": 1,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "La planification initiale (Initial Planning)",
+          "correct": false
+        },
+        {
+          "text": "L'étude métier (Business Study)",
+          "correct": true
+        },
+        {
+          "text": "La revue post-implémentation (Post-Implementation Review)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I9-06",
+      "section": "I9",
+      "topic": "Méthodes agiles",
+      "questionType": 1,
+      "question": "Quelle méthode préconise de ne pas dépasser 40 heures de travail par semaine afin de maintenir un rythme de travail soutenable ?",
+      "points": 1,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "Scrum",
+          "correct": false
+        },
+        {
+          "text": "XP",
+          "correct": true
+        },
+        {
+          "text": "FDD",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I9-07",
+      "section": "I9",
+      "topic": "Adaptive Software Development (ASD)",
+      "questionType": 3,
+      "question": "Comment s'appelle la phase d'ASD qui intègre les retours des utilisateurs finaux ayant essayé le logiciel développé ? (1 mot maximum)",
+      "points": 1,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Apprendre (Learn)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-08",
+      "section": "I9",
+      "topic": "Crystal",
+      "questionType": 3,
+      "question": "Quels sont les rôles spécifiques définis dans l'équipe d'un projet Crystal Clear ?",
+      "points": 6,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Commanditaire (sponsor), concepteur senior, programmeur.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-09",
+      "section": "I9",
+      "topic": "Développement Lean",
+      "questionType": 1,
+      "question": "Quel est l'un des principes fondamentaux du développement logiciel Lean ?",
+      "points": 1,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "Favoriser les cycles de développement longs",
+          "correct": false
+        },
+        {
+          "text": "Mettre l'accent sur une documentation superflue",
+          "correct": false
+        },
+        {
+          "text": "Se concentrer sur l'intégrité du système",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-10",
+      "section": "I9",
+      "topic": "Développement Lean",
+      "questionType": 1,
+      "question": "Selon le développement Lean, comment le principe « livrer le logiciel rapidement » se traduit-il dans la pratique ?",
+      "points": 1,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "En anticipant les besoins futurs du client",
+          "correct": false
+        },
+        {
+          "text": "En identifiant et en conservant les goulets d'étranglement du processus",
+          "correct": false
+        },
+        {
+          "text": "En planifiant des releases plus petites du logiciel à intervalles plus courts",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-11",
+      "section": "I9",
+      "topic": "Développement Lean",
+      "questionType": 3,
+      "question": "Expliquez brièvement le principe d'élimination du gaspillage (eliminating waste) dans le développement Lean. (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Supprimer les activités, la documentation et les fonctionnalités superflues qui n'apportent pas de valeur directe au produit final.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-12",
+      "section": "I9",
+      "topic": "XP",
+      "questionType": 3,
+      "question": "Qu'entend-on par « rythme soutenable » (sustainable pace) dans le contexte d'XP ? (une phrase maximum)",
+      "points": 6,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "Pratique selon laquelle les membres de l'équipe ne travaillent pas plus de 40 heures par semaine, afin de garantir une livraison du logiciel régulière et fiable.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-13",
+      "section": "I9",
+      "topic": "Feature-Driven Development (FDD)",
+      "questionType": 1,
+      "question": "Quelle est une caractéristique distinctive du Feature-Driven Development (FDD) ?",
+      "points": 1,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Il est peu structuré, mais très adaptatif",
+          "correct": false
+        },
+        {
+          "text": "Il privilégie la perspective métier plutôt que la perspective technique",
+          "correct": false
+        },
+        {
+          "text": "Il propose un modèle prescriptif, piloté au niveau de chaque fonctionnalité",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I9-14",
+      "section": "I9",
+      "topic": "Unified Process (UP)",
+      "questionType": 1,
+      "question": "Au cours de quelle phase du Unified Process (UP) le projet progresse-t-il par itérations centrées sur le développement de petits éléments logiciels prêts pour la production ?",
+      "points": 1,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "Lancement (Inception)",
+          "correct": false
+        },
+        {
+          "text": "Élaboration (Elaboration)",
+          "correct": false
+        },
+        {
+          "text": "Construction",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "Z1-01",
+      "section": "Z1",
+      "topic": "Extra",
+      "questionType": 1,
+      "question": "Qu'est-ce que la refactorisation (refactoring) ?",
+      "points": 4,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Elle permet de garder un code propre, bien architecturé et maintenable",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

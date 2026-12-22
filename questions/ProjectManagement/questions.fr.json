@@ -1,0 +1,3732 @@
+{
+  "title": "Questions du quiz: Project Management",
+  "language": "fr",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 176,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Comment la norme de management de projet (The Standard for Project Management) caractérise-t-elle la gestion de projet ?",
+      "points": 1,
+      "sourceImage": 1,
+      "answers": [
+        {
+          "text": "Comme une compétence organisationnelle stratégique plutôt qu'une discipline purement opérationnelle",
+          "correct": true
+        },
+        {
+          "text": "Comme une discipline purement opérationnelle limitée à la planification des délais",
+          "correct": false
+        },
+        {
+          "text": "Comme une méthodologie réservée au secteur technologique",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "D'après le chapitre, que peuvent faire les solutions basées sur l'IA lorsqu'elles sont utilisées de manière responsable en gestion de projet ?",
+      "points": 2,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "Analyser de grandes quantités de données pour fournir des informations exploitables",
+          "correct": true
+        },
+        {
+          "text": "Prévoir les risques et recommander les lignes d'action optimales",
+          "correct": true
+        },
+        {
+          "text": "Supprimer tout besoin de supervision humaine",
+          "correct": false
+        },
+        {
+          "text": "Garantir la réussite du projet quelle que soit la qualité des données d'entrée",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Citez deux défis mondiaux mentionnés comme transformant le paysage de la gestion de projet.",
+      "points": 3,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "Le changement climatique, la raréfaction des ressources, l'instabilité géopolitique ou le creusement des inégalités (deux au choix).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Quels sont les deux éléments fournis par la norme qui la rendent applicable à tous les secteurs et à toutes les méthodologies ?",
+      "points": 4,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "Un langage commun et un cadre flexible (fondamental).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "section": "A2",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Définissez un « projet » (project) tel que décrit dans les termes clés du PMBOK, 8e édition.",
+      "points": 5,
+      "sourceImage": 5,
+      "answers": [
+        {
+          "text": "Une initiative temporaire, menée dans un contexte unique, dans le but de créer de la valeur.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-01",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelles sont les trois caractéristiques principales qui distinguent les projets ?",
+      "points": 1,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Temporaire, contexte unique et création de valeur",
+          "correct": true
+        },
+        {
+          "text": "Permanent, standardisé et axé sur les coûts",
+          "correct": false
+        },
+        {
+          "text": "Répétitif, continu et neutre en ressources",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-02",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les propositions suivantes, lesquelles sont des raisons pour lesquelles un projet prend fin ?",
+      "points": 2,
+      "sourceImage": 7,
+      "answers": [
+        {
+          "text": "Les objectifs du projet ont été atteints",
+          "correct": true
+        },
+        {
+          "text": "Les ressources sont épuisées ou indisponibles",
+          "correct": true
+        },
+        {
+          "text": "Le livrable continue de servir l'organisation",
+          "correct": false
+        },
+        {
+          "text": "Les activités deviennent répétitives et continues",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-03",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Quel terme désigne la production continue et répétitive de produits et de services qui transforme des intrants en extrants ?",
+      "points": 1,
+      "sourceImage": 8,
+      "answers": [
+        {
+          "text": "La gestion des opérations (operations management)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-04",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Qu'est-ce qu'un portefeuille (portfolio) ?",
+      "points": 1,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "Un ensemble de programmes, de projets et d'opérations gérés comme un tout afin de maximiser la valeur",
+          "correct": true
+        },
+        {
+          "text": "Une initiative temporaire unique, avec un début et une fin définis",
+          "correct": false
+        },
+        {
+          "text": "Un processus répétitif qui transforme des intrants en extrants",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-05",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles affirmations concernant les programmes sont correctes ?",
+      "points": 2,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Les programmes regroupent des projets liés, gérés de manière coordonnée pour obtenir des bénéfices impossibles à obtenir individuellement",
+          "correct": true
+        },
+        {
+          "text": "Les programmes impulsent un changement organisationnel important en alignant les projets sur la stratégie",
+          "correct": true
+        },
+        {
+          "text": "Les programmes sont des initiatives temporaires sans aucun lien avec les projets",
+          "correct": false
+        },
+        {
+          "text": "Les programmes se concentrent uniquement sur des tâches opérationnelles répétitives",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-06",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Qu'apporte la gouvernance organisationnelle pour atteindre les objectifs stratégiques et opérationnels ?",
+      "points": 4,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "Une orientation et un contrôle d'ensemble au moyen de politiques, de processus, de procédures et de décisions",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-07",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Comment les projets impulsent-ils le changement organisationnel ?",
+      "points": 1,
+      "sourceImage": 12,
+      "answers": [
+        {
+          "text": "En faisant passer l'organisation d'un état actuel à un état futur souhaité",
+          "correct": true
+        },
+        {
+          "text": "En maintenant indéfiniment des opérations continues et répétitives",
+          "correct": false
+        },
+        {
+          "text": "En supprimant le besoin de cadres de gouvernance",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-08",
+      "section": "A3",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Pourquoi faut-il impliquer les équipes opérationnelles dès le début de la planification du projet ?",
+      "points": 5,
+      "sourceImage": 13,
+      "answers": [
+        {
+          "text": "Cela influence fortement la réussite et la pérennité du projet à long terme",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-01",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Comment la valeur métier (business value) est-elle définie dans le contexte de la création de valeur ?",
+      "points": 4,
+      "sourceImage": 14,
+      "answers": [
+        {
+          "text": "Un bénéfice net quantifiable, tangible ou intangible, qui contribue à la santé et au bien-être de l'organisation.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-02",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Dans le système de création de valeur, quel élément sert de cadre central reliant la stratégie à l'exécution ?",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "La gestion de portefeuille",
+          "correct": true
+        },
+        {
+          "text": "Les opérations",
+          "correct": false
+        },
+        {
+          "text": "Le développement de produits",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-03",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les éléments suivants, lesquels sont des exemples d'éléments tangibles de la valeur métier ?",
+      "points": 2,
+      "sourceImage": 16,
+      "answers": [
+        {
+          "text": "Actifs monétaires",
+          "correct": true
+        },
+        {
+          "text": "Notoriété de la marque",
+          "correct": false
+        },
+        {
+          "text": "Part de marché",
+          "correct": true
+        },
+        {
+          "text": "Fonds commercial (goodwill)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-04",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles sont les deux dimensions nécessaires pour évaluer la réussite d'un projet ?",
+      "points": 2,
+      "sourceImage": 17,
+      "answers": [
+        {
+          "text": "La réussite du résultat du projet",
+          "correct": true
+        },
+        {
+          "text": "Les enquêtes de satisfaction des parties prenantes",
+          "correct": false
+        },
+        {
+          "text": "La réussite du processus de gestion de projet",
+          "correct": true
+        },
+        {
+          "text": "L'analyse comparative de la concurrence (benchmarking)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-05",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quel terme désigne les conséquences négatives ou les pertes que les résultats peuvent engendrer ?",
+      "points": 1,
+      "sourceImage": 18,
+      "answers": [
+        {
+          "text": "Déficits (deficits)",
+          "correct": false
+        },
+        {
+          "text": "Effets négatifs (disbenefits)",
+          "correct": true
+        },
+        {
+          "text": "Insuffisances (shortfalls)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-06",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Pourquoi l'Opéra de Sydney est-il considéré comme un échec en matière de gestion de projet malgré son succès ?",
+      "points": 6,
+      "sourceImage": 19,
+      "answers": [
+        {
+          "text": "Il a largement dépassé le budget et le calendrier : il a coûté 102 millions de dollars australiens sur 14 ans.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-07",
+      "section": "A4",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les propositions suivantes, lesquelles sont des moyens par lesquels les projets atteignent ou dépassent les seuils de valeur attendus ?",
+      "points": 2,
+      "sourceImage": 20,
+      "answers": [
+        {
+          "text": "Créer de nouveaux produits répondant aux besoins des clients",
+          "correct": true
+        },
+        {
+          "text": "Réduire toute implication des parties prenantes",
+          "correct": false
+        },
+        {
+          "text": "Permettre à l'organisation d'évoluer vers les états futurs souhaités",
+          "correct": true
+        },
+        {
+          "text": "Supprimer les références de base de performance",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-01",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelles sont les deux grandes catégories d'influences de l'environnement du projet ?",
+      "points": 1,
+      "sourceImage": 21,
+      "answers": [
+        {
+          "text": "Les facteurs environnementaux de l'entreprise (EEF) et les actifs organisationnels (OPA)",
+          "correct": true
+        },
+        {
+          "text": "Les parties prenantes internes et externes",
+          "correct": false
+        },
+        {
+          "text": "Les plans et les processus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-02",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les éléments suivants, lesquels sont classés comme des EEF internes à l'organisation ?",
+      "points": 2,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "Infrastructure",
+          "correct": true
+        },
+        {
+          "text": "Compétences des employés",
+          "correct": true
+        },
+        {
+          "text": "Restrictions juridiques",
+          "correct": false
+        },
+        {
+          "text": "Conditions du marché",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-03",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les éléments suivants, lesquels sont considérés comme des EEF externes à l'organisation ?",
+      "points": 2,
+      "sourceImage": 23,
+      "answers": [
+        {
+          "text": "Conditions du marché",
+          "correct": true
+        },
+        {
+          "text": "Normes gouvernementales/sectorielles",
+          "correct": true
+        },
+        {
+          "text": "Disponibilité des ressources",
+          "correct": false
+        },
+        {
+          "text": "Systèmes informatiques",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-04",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "D'où proviennent les actifs organisationnels (Organisational Process Assets, OPA) ?",
+      "points": 1,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "De l'intérieur de l'organisation",
+          "correct": true
+        },
+        {
+          "text": "De l'extérieur de l'entreprise",
+          "correct": false
+        },
+        {
+          "text": "D'organismes de réglementation externes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-05",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Qui établit généralement les actifs organisationnels en dehors du projet ?",
+      "points": 2,
+      "sourceImage": 25,
+      "answers": [
+        {
+          "text": "Le PMO ou des fonctions extérieures au projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-06",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les éléments suivants, lesquels sont des exemples d'actifs organisationnels ?",
+      "points": 2,
+      "sourceImage": 26,
+      "answers": [
+        {
+          "text": "Les procédures de maîtrise des modifications",
+          "correct": true
+        },
+        {
+          "text": "Les lignes directrices et critères d'adaptation (tailoring) des processus standard",
+          "correct": true
+        },
+        {
+          "text": "Les taux de change",
+          "correct": false
+        },
+        {
+          "text": "Les conditions météorologiques",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-07",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Dans une structure fonctionnelle (centralisée), à qui revient généralement l'autorité ?",
+      "points": 1,
+      "sourceImage": 27,
+      "answers": [
+        {
+          "text": "Aux responsables fonctionnels",
+          "correct": true
+        },
+        {
+          "text": "Au chef de projet",
+          "correct": false
+        },
+        {
+          "text": "À l'équipe de projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-08",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles structures organisationnelles confèrent au chef de projet une autorité élevée, voire quasi totale ?",
+      "points": 2,
+      "sourceImage": 28,
+      "answers": [
+        {
+          "text": "Orientée projet (composite, hybride)",
+          "correct": true
+        },
+        {
+          "text": "Matricielle forte (autorité modérée à élevée)",
+          "correct": true
+        },
+        {
+          "text": "Fonctionnelle (centralisée)",
+          "correct": false
+        },
+        {
+          "text": "Matricielle faible",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-09",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelle structure permet la prise de décision la plus rapide, mais peut manquer d'expertise spécialisée ?",
+      "points": 1,
+      "sourceImage": 29,
+      "answers": [
+        {
+          "text": "Organique ou simple",
+          "correct": true
+        },
+        {
+          "text": "Matricielle",
+          "correct": false
+        },
+        {
+          "text": "Fonctionnelle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-10",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Dans une structure matricielle faible, quel est le niveau d'autorité du chef de projet ?",
+      "points": 1,
+      "sourceImage": 30,
+      "answers": [
+        {
+          "text": "Faible.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-11",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles variables influencent fortement le choix de la structure organisationnelle optimale ?",
+      "points": 2,
+      "sourceImage": 31,
+      "answers": [
+        {
+          "text": "La taille de l'organisation",
+          "correct": true
+        },
+        {
+          "text": "La complexité du projet",
+          "correct": true
+        },
+        {
+          "text": "Les taux de change",
+          "correct": false
+        },
+        {
+          "text": "Les conditions météorologiques",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-12",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quel type de structure est de plus en plus répandu avec le télétravail et les équipes internationales ?",
+      "points": 1,
+      "sourceImage": 32,
+      "answers": [
+        {
+          "text": "Virtuelle/en réseau",
+          "correct": true
+        },
+        {
+          "text": "Fonctionnelle",
+          "correct": false
+        },
+        {
+          "text": "Multidivisionnelle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-13",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Citez une compétence que les chefs de projet doivent développer dans les structures fonctionnelles ou matricielles faibles.",
+      "points": 2,
+      "sourceImage": 33,
+      "answers": [
+        {
+          "text": "Les capacités d'influence et de négociation.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-14",
+      "section": "A5",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "D'après le texte, existe-t-il une structure organisationnelle idéale unique pour toutes les organisations ?",
+      "points": 3,
+      "sourceImage": 34,
+      "answers": [
+        {
+          "text": "Non ; les structures doivent être adaptées aux variables de l'organisation et aux besoins du projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A6-01",
+      "section": "A6",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Quelles sont les quatre phases du cycle de vie d'un produit, de son lancement à son retrait ?",
+      "points": 4,
+      "sourceImage": 35,
+      "answers": [
+        {
+          "text": "Lancement, croissance, maturité et retrait.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A6-02",
+      "section": "A6",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles affirmations décrivent correctement les rôles qui font le lien entre gestion de projet et gestion de produit ?",
+      "points": 2,
+      "sourceImage": 36,
+      "answers": [
+        {
+          "text": "Les product owners tiennent à jour et priorisent les backlogs produit afin de livrer des fonctionnalités à forte valeur",
+          "correct": true
+        },
+        {
+          "text": "Les analystes métier recueillent et documentent les exigences afin d'aligner le périmètre sur les besoins de l'entreprise",
+          "correct": true
+        },
+        {
+          "text": "Les product owners répartissent les ressources entre les gammes de produits dans les limites du portefeuille",
+          "correct": false
+        },
+        {
+          "text": "Les analystes métier rédigent la charte de chaque projet pour la gouvernance du portefeuille",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A6-03",
+      "section": "A6",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Qu'apporte principalement la gestion de produit (product management) à un produit ?",
+      "points": 1,
+      "sourceImage": 37,
+      "answers": [
+        {
+          "text": "La vision et la stratégie du produit",
+          "correct": true
+        },
+        {
+          "text": "La gestion opérationnelle des dépendances et des ressources",
+          "correct": false
+        },
+        {
+          "text": "La documentation des exigences détaillées",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-01",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "D'après le chapitre, qu'est-ce qui détermine les fonctions dans la réalisation d'un projet, plutôt que des intitulés de poste figés ?",
+      "points": 1,
+      "sourceImage": 38,
+      "answers": [
+        {
+          "text": "Les caractéristiques du travail du projet lui-même",
+          "correct": true
+        },
+        {
+          "text": "Les intitulés de poste officiels et la hiérarchie",
+          "correct": false
+        },
+        {
+          "text": "Les grilles salariales de l'organisation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-02",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les rôles suivants, lesquels sont des exemples de rôles assurant la fonction « Supervision et coordination » (Oversight & Coordination) ?",
+      "points": 2,
+      "sourceImage": 39,
+      "answers": [
+        {
+          "text": "Les chefs de projet",
+          "correct": true
+        },
+        {
+          "text": "Les Scrum Masters",
+          "correct": true
+        },
+        {
+          "text": "Les utilisateurs finaux",
+          "correct": false
+        },
+        {
+          "text": "Les autorités de réglementation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-03",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Combien de fonctions doivent être assurées efficacement et conjointement pour que les projets réussissent ?",
+      "points": 1,
+      "sourceImage": 40,
+      "answers": [
+        {
+          "text": "Sept",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-04",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quel mode de coordination repose sur l'auto-organisation des membres de l'équipe, comme dans les approches agiles ?",
+      "points": 1,
+      "sourceImage": 41,
+      "answers": [
+        {
+          "text": "La coordination centralisée",
+          "correct": false
+        },
+        {
+          "text": "La coordination décentralisée",
+          "correct": true
+        },
+        {
+          "text": "La coordination prédictive",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-05",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quels rôles assurent le leadership décisionnel au-delà de l'autorité et du pouvoir de l'équipe de gestion de projet ?",
+      "points": 2,
+      "sourceImage": 42,
+      "answers": [
+        {
+          "text": "Le commanditaire (sponsor) du projet",
+          "correct": true
+        },
+        {
+          "text": "Le client ou le product owner",
+          "correct": true
+        },
+        {
+          "text": "Les membres de l'équipe de projet",
+          "correct": false
+        },
+        {
+          "text": "Les utilisateurs finaux",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-06",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Qui est désigné par l'organisation réalisatrice pour diriger l'équipe chargée d'atteindre les objectifs du projet ?",
+      "points": 2,
+      "sourceImage": 43,
+      "answers": [
+        {
+          "text": "Le chef de projet (project manager)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-07",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "La fonction « Fournir les ressources » (Provide Resources) obtient et alloue lesquels des éléments suivants ?",
+      "points": 1,
+      "sourceImage": 44,
+      "answers": [
+        {
+          "text": "Le financement, les ressources physiques, le personnel et l'autorité",
+          "correct": true
+        },
+        {
+          "text": "Les boucles de rétroaction et le consensus",
+          "correct": false
+        },
+        {
+          "text": "Uniquement une vision technique spécialisée",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-08",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "D'après le chapitre, quelles compétences les membres de l'équipe de gestion de projet doivent-ils posséder ?",
+      "points": 2,
+      "sourceImage": 45,
+      "answers": [
+        {
+          "text": "L'intelligence émotionnelle et la résolution de conflits",
+          "correct": true
+        },
+        {
+          "text": "La pensée stratégique et la prise en compte du contexte organisationnel",
+          "correct": true
+        },
+        {
+          "text": "L'évitement de l'engagement des parties prenantes",
+          "correct": false
+        },
+        {
+          "text": "L'attachement rigide aux intitulés de poste",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-09",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Citez deux objectifs d'un dialogue continu avec les utilisateurs finaux et les parties prenantes.",
+      "points": 4,
+      "sourceImage": 46,
+      "answers": [
+        {
+          "text": "Recueillir et intégrer les retours, et assurer un alignement mutuel tout en renforçant la crédibilité.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-10",
+      "section": "A7",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Qu'apporte la fonction « Mettre en œuvre l'expertise » (Apply Expertise) à un projet ?",
+      "points": 5,
+      "sourceImage": 47,
+      "answers": [
+        {
+          "text": "Des connaissances, une vision et des compétences spécialisées, qui permettent d'identifier les incertitudes et les angles morts afin d'accélérer l'avancement.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-01",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Combien de principes de management de projet le PMBOK, 8e édition, définit-il ?",
+      "points": 1,
+      "sourceImage": 48,
+      "answers": [
+        {
+          "text": "Six",
+          "correct": true
+        },
+        {
+          "text": "Douze",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-02",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Les principes du PMBOK, 8e édition, sont issus de l'affinement de combien de principes des éditions précédentes ?",
+      "points": 1,
+      "sourceImage": 49,
+      "answers": [
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Douze",
+          "correct": true
+        },
+        {
+          "text": "Dix-huit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-03",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "D'après le chapitre, quelles sont les trois dimensions intégrées qui composent l'état d'esprit de la gestion de projet (project management mindset) ?",
+      "points": 2,
+      "sourceImage": 50,
+      "answers": [
+        {
+          "text": "Proactif",
+          "correct": true
+        },
+        {
+          "text": "Axé sur la valeur",
+          "correct": true
+        },
+        {
+          "text": "Hiérarchique",
+          "correct": false
+        },
+        {
+          "text": "Prescriptif",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-04",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Quel terme est parfois utilisé pour décrire l'état d'esprit de la gestion de projet, essentiel pour mettre en œuvre la stratégie et impulser le changement ?",
+      "points": 1,
+      "sourceImage": 51,
+      "answers": [
+        {
+          "text": "L'état d'esprit de croissance (growth mindset)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-05",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quels sont les deux principes intégrés dans la dimension « proactif » de l'état d'esprit ?",
+      "points": 2,
+      "sourceImage": 52,
+      "answers": [
+        {
+          "text": "Adopter une vision holistique",
+          "correct": true
+        },
+        {
+          "text": "Intégrer la qualité dans les processus et les livrables",
+          "correct": true
+        },
+        {
+          "text": "Se concentrer sur la valeur",
+          "correct": false
+        },
+        {
+          "text": "Être un leader responsable",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-06",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelle dimension met l'accent sur la responsabilité du leader et sur le développement d'une culture d'équipe à haute performance ?",
+      "points": 1,
+      "sourceImage": 53,
+      "answers": [
+        {
+          "text": "Proactif (proactive)",
+          "correct": false
+        },
+        {
+          "text": "Appropriation (ownership)",
+          "correct": true
+        },
+        {
+          "text": "Axé sur la valeur (value-driven)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-07",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quels sont les deux principes intégrés dans la dimension « axé sur la valeur » ?",
+      "points": 2,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Se concentrer sur la valeur",
+          "correct": true
+        },
+        {
+          "text": "Intégrer la durabilité dans tous les domaines du projet",
+          "correct": true
+        },
+        {
+          "text": "Instaurer une culture d'autonomisation",
+          "correct": false
+        },
+        {
+          "text": "Adopter une vision holistique",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-08",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Quels sont les trois éléments qui composent le « triple bilan » (triple bottom line) évoqué dans la dimension « axé sur la valeur » ?",
+      "points": 3,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "Les personnes, le profit et la planète (people, profit, planet)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-09",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Selon le principe « Se concentrer sur la valeur » (Focus on Value), quel est l'indicateur ultime de réussite et le moteur du projet ?",
+      "points": 1,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "La qualité",
+          "correct": false
+        },
+        {
+          "text": "La valeur",
+          "correct": true
+        },
+        {
+          "text": "Le calendrier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-10",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Selon le principe « Se concentrer sur la valeur », comment la valeur peut-elle être exprimée ?",
+      "points": 2,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Financièrement, par le retour sur investissement (ROI)",
+          "correct": true
+        },
+        {
+          "text": "Qualitativement, par des témoignages ou des bénéfices pour la société",
+          "correct": true
+        },
+        {
+          "text": "Uniquement par le nombre de livrables",
+          "correct": false
+        },
+        {
+          "text": "Uniquement par le respect du calendrier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-11",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Complétez le principe relatif à la qualité : « Intégrez la qualité dès la conception, ne vous contentez pas de l'______. » (en anglais : « Build quality in, don't ______ it in. »)",
+      "points": 1,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "inspecter (inspect)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-12",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles sont les deux caractéristiques clés d'un leader responsable ?",
+      "points": 2,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "L'intégrité",
+          "correct": true
+        },
+        {
+          "text": "L'humilité",
+          "correct": true
+        },
+        {
+          "text": "Le goût du secret",
+          "correct": false
+        },
+        {
+          "text": "La rigidité",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-13",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Le principe « Intégrer la durabilité » consiste à répondre aux besoins actuels sans compromettre la capacité de quel groupe à répondre à ses propres besoins ?",
+      "points": 1,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "Les générations futures",
+          "correct": true
+        },
+        {
+          "text": "Les actionnaires actuels",
+          "correct": false
+        },
+        {
+          "text": "Les commanditaires du projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-14",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quels sont les deux piliers du triple bilan (Triple Bottom Line) en matière de durabilité ?",
+      "points": 2,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "L'équité sociale (personnes)",
+          "correct": true
+        },
+        {
+          "text": "La protection de l'environnement (planète)",
+          "correct": true
+        },
+        {
+          "text": "Le progrès technologique",
+          "correct": false
+        },
+        {
+          "text": "La domination du marché",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-15",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "À quel niveau les principes de durabilité concernent-ils les activités quotidiennes, comme le choix des matériaux et la gestion des déchets ?",
+      "points": 1,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Niveau tactique",
+          "correct": true
+        },
+        {
+          "text": "Niveau opérationnel",
+          "correct": false
+        },
+        {
+          "text": "Niveau stratégique",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-16",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "À quelle phase du projet les objectifs de durabilité doivent-ils être intégrés à la charte du projet et à l'étude de rentabilité (business case) ?",
+      "points": 1,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Au démarrage (initiation)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-17",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quels sont les deux risques qui apparaissent lorsque la durabilité n'est pas correctement intégrée au projet ?",
+      "points": 2,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Faire passer les coûts avant la protection de l'environnement",
+          "correct": true
+        },
+        {
+          "text": "Ne pas tenir compte des impacts sur les communautés",
+          "correct": true
+        },
+        {
+          "text": "Un engagement excessif des parties prenantes",
+          "correct": false
+        },
+        {
+          "text": "Une documentation excessive des leçons apprises",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-18",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Sur combien de domaines de performance de la gestion de projet le principe « Intégrer la durabilité » a-t-il un impact ?",
+      "points": 1,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Cinq",
+          "correct": false
+        },
+        {
+          "text": "Sept",
+          "correct": true
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-19",
+      "section": "A8",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Citez deux des cinq domaines qui interviennent dans l'instauration d'une culture d'autonomisation (empowered culture).",
+      "points": 2,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "La diversité et les accords d'équipe (également : définition des processus, compétences interpersonnelles, connaissance de l'organisation)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-01",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Qu'est-ce que le cycle de vie d'un projet (project life cycle) ?",
+      "points": 4,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "Une série de phases qui retracent l'évolution d'un projet, de son lancement jusqu'à son retrait ou sa clôture.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-02",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Qu'est-ce qui a lieu aux limites entre les phases pour examiner l'avancement et prendre des décisions de type go/no-go ?",
+      "points": 1,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Les revues de fin de phase (phase gates)",
+          "correct": true
+        },
+        {
+          "text": "Les références de base (baselines)",
+          "correct": false
+        },
+        {
+          "text": "Les livrables (deliverables)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-03",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles sont les caractéristiques des approches prédictives (pilotées par le plan, plan-driven) ?",
+      "points": 2,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "Une planification détaillée en amont et des livrables figés",
+          "correct": true
+        },
+        {
+          "text": "Adaptées à des exigences stables et bien comprises",
+          "correct": true
+        },
+        {
+          "text": "Des cycles itératifs, à durée fixe (timeboxés), avec des retours réguliers",
+          "correct": false
+        },
+        {
+          "text": "Des exigences qui évoluent grâce aux retours continus des parties prenantes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-04",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelle approche de développement est la mieux adaptée à des exigences incertaines ou changeantes ?",
+      "points": 1,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "Prédictive",
+          "correct": false
+        },
+        {
+          "text": "Adaptative",
+          "correct": true
+        },
+        {
+          "text": "Pilotée par les références de base",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-05",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles affirmations concernant les approches hybrides sont correctes ?",
+      "points": 2,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "Elles combinent des éléments des méthodes adaptatives et prédictives",
+          "correct": true
+        },
+        {
+          "text": "Elles offrent de la flexibilité tout en conservant le contrôle sur les aspects prévisibles",
+          "correct": true
+        },
+        {
+          "text": "Elles doivent utiliser exclusivement des itérations agiles du début à la fin",
+          "correct": false
+        },
+        {
+          "text": "Elles suppriment complètement le besoin de revues de fin de phase",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-06",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Citez les trois principales approches de développement.",
+      "points": 3,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "Prédictive, adaptative et hybride.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-07",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "D'après le texte, à quel moment le risque et l'incertitude sont-ils généralement les plus élevés ?",
+      "points": 1,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "Au début du projet ou de la phase",
+          "correct": true
+        },
+        {
+          "text": "À mi-parcours du projet",
+          "correct": false
+        },
+        {
+          "text": "À la fin du projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-08",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles sont les issues possibles d'une revue de fin de phase ?",
+      "points": 2,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "Passer à la phase suivante",
+          "correct": true
+        },
+        {
+          "text": "Mettre fin au projet ou à la phase",
+          "correct": true
+        },
+        {
+          "text": "Doubler automatiquement le budget",
+          "correct": false
+        },
+        {
+          "text": "Écarter toutes les parties prenantes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-09",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelle méthode de planification basée sur le flux est citée comme utilisée dans certaines approches adaptatives ?",
+      "points": 1,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Kanban",
+          "correct": true
+        },
+        {
+          "text": "Diagrammes de Gantt",
+          "correct": false
+        },
+        {
+          "text": "Méthode du chemin critique",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-10",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Qu'est-ce qui distingue une méthode d'une boîte à outils (tool kit) dans un contexte agile ?",
+      "points": 6,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "Une méthode est une manière de travailler structurée ; une boîte à outils est un ensemble d'outils et de techniques utilisés de façon flexible.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-11",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quels facteurs indiquent qu'une approche prédictive pourrait être optimale ?",
+      "points": 2,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Des exigences de sécurité strictes nécessitant une planification en amont",
+          "correct": true
+        },
+        {
+          "text": "Un contrôle réglementaire important et de forts besoins de documentation",
+          "correct": true
+        },
+        {
+          "text": "Un degré d'innovation élevé requis",
+          "correct": false
+        },
+        {
+          "text": "Un périmètre très instable",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-12",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Dans l'exemple du bâtiment intelligent, comment la construction de la structure du bâtiment est-elle gérée ?",
+      "points": 1,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "De manière prédictive, avec des spécifications, des calendriers et des budgets fixes",
+          "correct": true
+        },
+        {
+          "text": "De manière adaptative, avec des retours itératifs",
+          "correct": false
+        },
+        {
+          "text": "Par déploiement continu",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-13",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Dans les approches adaptatives, comment l'influence des parties prenantes sur le périmètre évolue-t-elle au cours du projet ?",
+      "points": 5,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "Les parties prenantes participent activement tout au long du projet ; leur influence est maximale au début et diminue à mesure que le projet avance.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-14",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Combien de niveaux d'approches hybrides la boîte à outils PMI Disciplined Agile décrit-elle ?",
+      "points": 1,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-15",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Quelles cadences de livraison reconnues sont mentionnées dans le texte ?",
+      "points": 2,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "La livraison périodique selon un calendrier fixe",
+          "correct": true
+        },
+        {
+          "text": "La livraison continue d'incréments prêts pour la production",
+          "correct": true
+        },
+        {
+          "text": "La livraison aléatoire sans calendrier",
+          "correct": false
+        },
+        {
+          "text": "La livraison inversée",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-16",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quelle taille d'équipe certains cadres adaptatifs recommandent-ils ?",
+      "points": 1,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "Un à deux membres",
+          "correct": false
+        },
+        {
+          "text": "Trois à neuf membres",
+          "correct": true
+        },
+        {
+          "text": "Dix à vingt membres",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-17",
+      "section": "A9",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Pourquoi aucune approche de développement n'est-elle considérée comme universellement supérieure ?",
+      "points": 7,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Parce que les praticiens doivent adapter l'approche au contexte du projet, en trouvant le bon équilibre entre flexibilité et contrôle pour maximiser la valeur.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A10-01",
+      "section": "A10",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Combien de domaines d'intervention de la gestion de projet (Project Management Focus Areas) le PMBOK, 8e édition, présente-t-il ?",
+      "points": 1,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Cinq",
+          "correct": true
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Sept",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-02",
+      "section": "A10",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 2,
+      "question": "Parmi les propositions suivantes, lesquelles sont des activités clés du domaine d'intervention « Démarrage » (Initiating) ?",
+      "points": 2,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "L'autorisation du projet",
+          "correct": true
+        },
+        {
+          "text": "L'identification initiale des parties prenantes",
+          "correct": true
+        },
+        {
+          "text": "L'élaboration de l'échéancier",
+          "correct": false
+        },
+        {
+          "text": "La consignation des leçons apprises",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-03",
+      "section": "A10",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 1,
+      "question": "Quel domaine d'intervention comprend l'obtention de l'acceptation formelle des livrables et l'archivage des informations du projet ?",
+      "points": 1,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "Exécution",
+          "correct": false
+        },
+        {
+          "text": "Clôture",
+          "correct": true
+        },
+        {
+          "text": "Planification",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-04",
+      "section": "A10",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "Que sont les documents métier (business documents) par rapport à un projet ?",
+      "points": 4,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Des documents provenant de l'extérieur du projet et utilisés comme intrants, comme l'étude de rentabilité (business case) et le plan de gestion des bénéfices.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A11-01",
+      "section": "A11",
+      "chapter": "A: La norme de management de projet",
+      "topic": "La norme de management de projet",
+      "questionType": 3,
+      "question": "D'après le chapitre, quels sont les deux aspects à évaluer pour déterminer la réussite d'un projet ?",
+      "points": 4,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "L'efficacité du résultat et l'efficience du processus de gestion.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "section": "B1",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Combien de domaines de performance (performance domains) et combien de processus au total le PMBOK, 8e édition, présente-t-il ?",
+      "points": 2,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Sept domaines de performance et 40 processus.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "section": "B1",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Selon le chapitre, quelles sont les deux affirmations exactes concernant les domaines de performance ?",
+      "points": 2,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "Les sept domaines se déroulent simultanément tout au long du cycle de vie du projet",
+          "correct": true
+        },
+        {
+          "text": "Les domaines sont achevés dans un ordre fixe avant de passer au suivant",
+          "correct": false
+        },
+        {
+          "text": "Chaque domaine est interdépendant des autres",
+          "correct": true
+        },
+        {
+          "text": "Chaque domaine fonctionne comme un silo isolé",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "section": "B1",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Quels sont les seuls domaines qui comportent un processus de démarrage (Initiating) ?",
+      "points": 1,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Gouvernance et Parties prenantes",
+          "correct": true
+        },
+        {
+          "text": "Contenu et Échéancier",
+          "correct": false
+        },
+        {
+          "text": "Finances et Risques",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "section": "B2",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Pourquoi le domaine Gouvernance (Governance) est-il traité en premier et de la manière la plus approfondie parmi les sept domaines de performance ?",
+      "points": 1,
+      "sourceImage": 92,
+      "answers": [
+        {
+          "text": "Parce que c'est le domaine le plus intégrateur, qui touche tous les autres domaines de performance",
+          "correct": true
+        },
+        {
+          "text": "Parce que c'est le domaine le plus facile à mettre en œuvre dans la pratique",
+          "correct": false
+        },
+        {
+          "text": "Parce qu'il ne s'applique qu'aux projets prédictifs",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "section": "B2",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Quels sont les deux modèles situés aux extrémités du spectre de gouvernance décrit dans le chapitre ?",
+      "points": 2,
+      "sourceImage": 93,
+      "answers": [
+        {
+          "text": "Le modèle de gouvernance structurée, plus fréquent dans les projets prédictifs",
+          "correct": true
+        },
+        {
+          "text": "Le modèle d'autogouvernance, plus fréquent dans les projets adaptatifs",
+          "correct": true
+        },
+        {
+          "text": "Le modèle d'escalade hybride, utilisé uniquement dans les secteurs réglementés",
+          "correct": false
+        },
+        {
+          "text": "Le modèle de contrôle des investissements, utilisé pour toutes les équipes adaptatives",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-03",
+      "section": "B2",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Selon le texte, quelles sont les trois composantes essentielles sur lesquelles repose une gouvernance efficace, quel que soit le modèle ?",
+      "points": 2,
+      "sourceImage": 94,
+      "answers": [
+        {
+          "text": "Des indicateurs cibles alignés sur les objectifs stratégiques",
+          "correct": true
+        },
+        {
+          "text": "Des mécanismes d'alerte, généralement des indicateurs avancés",
+          "correct": true
+        },
+        {
+          "text": "Des comités d'audit externes obligatoires",
+          "correct": false
+        },
+        {
+          "text": "Des indicateurs d'entrée fixes, comme le taux d'utilisation des ressources",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-04",
+      "section": "B2",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Qu'est-ce qui distingue les indicateurs avancés (leading indicators) des indicateurs a posteriori (lagging indicators) ?",
+      "points": 1,
+      "sourceImage": 95,
+      "answers": [
+        {
+          "text": "Les indicateurs avancés signalent les tendances émergentes avant qu'elles ne se concrétisent pleinement, ce qui permet de prévenir les problèmes plutôt que de simplement les constater",
+          "correct": true
+        },
+        {
+          "text": "Les indicateurs avancés ne rendent compte que des livrables achevés, après coup",
+          "correct": false
+        },
+        {
+          "text": "Les indicateurs a posteriori prédisent toujours les risques de performance futurs avant que des écarts n'apparaissent",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-05",
+      "section": "B2",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Quel est l'objectif fondamental de tout projet que la gouvernance a pour mission de protéger ?",
+      "points": 3,
+      "sourceImage": 96,
+      "answers": [
+        {
+          "text": "Créer une valeur positive qui justifie l'investissement et les efforts consentis.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-06",
+      "section": "B2",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "En quoi le processus « Évaluer et mettre en œuvre les modifications » (Assess and Implement Changes) diffère-t-il entre l'approche prédictive et l'approche adaptative ?",
+      "points": 6,
+      "sourceImage": 97,
+      "answers": [
+        {
+          "text": "L'approche prédictive recourt à une maîtrise formelle des modifications ; l'approche adaptative recourt à la repriorisation du backlog et à la planification des itérations.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B3-01",
+      "section": "B3",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "À quelle question le domaine Contenu (Scope) répond-il fondamentalement au sujet d'un projet ?",
+      "points": 4,
+      "sourceImage": 98,
+      "answers": [
+        {
+          "text": "Construisons-nous la bonne chose, et uniquement la bonne chose ?",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B3-02",
+      "section": "B3",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Dans les projets prédictifs, quels documents constituent ensemble la référence de base du contenu (scope baseline) ?",
+      "points": 1,
+      "sourceImage": 99,
+      "answers": [
+        {
+          "text": "Le WBS, l'énoncé du contenu et le dictionnaire du WBS",
+          "correct": true
+        },
+        {
+          "text": "Le business case, le backlog et le plan qualité",
+          "correct": false
+        },
+        {
+          "text": "Le VBS, les user stories et la Definition of Done",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B3-03",
+      "section": "B3",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Quelles affirmations décrivent correctement le domaine de performance Contenu ?",
+      "points": 2,
+      "sourceImage": 100,
+      "answers": [
+        {
+          "text": "Le domaine garantit que le projet comprend tout le travail requis, et uniquement ce travail",
+          "correct": true
+        },
+        {
+          "text": "Le domaine est responsable de la qualité du projet, c'est-à-dire que les livrables satisfont aux critères d'acceptation",
+          "correct": true
+        },
+        {
+          "text": "Il vaut mieux obtenir la qualité par l'inspection des livrables une fois achevés plutôt que de l'intégrer dès la conception",
+          "correct": false
+        },
+        {
+          "text": "Le contenu et la qualité sont traités comme des questions totalement distinctes et sans lien entre elles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B3-04",
+      "section": "B3",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Dans les environnements adaptatifs, comment la référence de base du contenu est-elle généralement gérée ?",
+      "points": 1,
+      "sourceImage": 101,
+      "answers": [
+        {
+          "text": "Elle est fixée au début de chaque itération et ajustée de manière dynamique par un product owner",
+          "correct": true
+        },
+        {
+          "text": "Elle est figée au lancement du projet et ne peut être modifiée que par une maîtrise formelle des modifications",
+          "correct": false
+        },
+        {
+          "text": "Elle n'est jamais définie, car les projets adaptatifs n'ont pas de référence de base",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-01",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Selon la conclusion du chapitre, quel est le livrable du domaine Échéancier (Schedule) ?",
+      "points": 2,
+      "sourceImage": 102,
+      "answers": [
+        {
+          "text": "L'alignement — une compréhension crédible et tenue à jour du calendrier, sur laquelle les parties prenantes peuvent s'appuyer pour agir.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-02",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Quel processus est chargé de surveiller l'état d'avancement du projet afin de mettre à jour l'échéancier et de gérer les modifications de la référence de base de l'échéancier ?",
+      "points": 1,
+      "sourceImage": 103,
+      "answers": [
+        {
+          "text": "Planifier la gestion de l'échéancier (Plan Schedule Management)",
+          "correct": false
+        },
+        {
+          "text": "Élaborer l'échéancier (Develop Schedule)",
+          "correct": false
+        },
+        {
+          "text": "Surveiller et maîtriser l'échéancier (Monitor and Control Schedule)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-03",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Lesquelles des étapes suivantes font partie des quatre étapes du processus « Élaborer l'échéancier » ?",
+      "points": 2,
+      "sourceImage": 104,
+      "answers": [
+        {
+          "text": "Définir les activités",
+          "correct": true
+        },
+        {
+          "text": "Déterminer l'enchaînement",
+          "correct": true
+        },
+        {
+          "text": "Libérer les réserves",
+          "correct": false
+        },
+        {
+          "text": "Approuver le budget",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-04",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Dans une approche adaptative, que mesure la vélocité (velocity) ?",
+      "points": 1,
+      "sourceImage": 105,
+      "answers": [
+        {
+          "text": "Le budget total du projet consommé par mois",
+          "correct": false
+        },
+        {
+          "text": "Le rythme auquel les livrables sont produits, validés et acceptés par itération",
+          "correct": true
+        },
+        {
+          "text": "Le nombre de demandes de modification approuvées par sprint",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-05",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Quelles affirmations sur l'estimation de l'effort et de la durée sont étayées par le texte ?",
+      "points": 2,
+      "sourceImage": 106,
+      "answers": [
+        {
+          "text": "Doubler les ressources réduit rarement la durée de moitié et peut même l'allonger",
+          "correct": true
+        },
+        {
+          "text": "Certains travaux prennent un temps fixe, quelles que soient les ressources",
+          "correct": true
+        },
+        {
+          "text": "Les estimations doivent toujours venir de la direction plutôt que des personnes qui réalisent le travail",
+          "correct": false
+        },
+        {
+          "text": "Les estimations sont figées une fois établies et ne font jamais l'objet d'une élaboration progressive",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-06",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Citez le principe de planification lean qui limite les files d'attente en ne commençant un travail que lorsque la capacité le permet.",
+      "points": 2,
+      "sourceImage": 107,
+      "answers": [
+        {
+          "text": "Le travail en flux tiré (pull-planning).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-07",
+      "section": "B4",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Selon le texte, quel est l'effet d'un niveau de confiance élevé des parties prenantes sur la planification de l'échéancier ?",
+      "points": 1,
+      "sourceImage": 108,
+      "answers": [
+        {
+          "text": "Il permet une planification plus souple",
+          "correct": true
+        },
+        {
+          "text": "Il exige une planification plus formelle et plus détaillée",
+          "correct": false
+        },
+        {
+          "text": "Il n'a aucun effet sur l'approche de planification",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-01",
+      "section": "B5",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Pourquoi la 8e édition a-t-elle renommé le domaine « Coûts » en « Finances » (Finance) ?",
+      "points": 5,
+      "sourceImage": 109,
+      "answers": [
+        {
+          "text": "Pour mettre l'accent sur la logique financière globale du projet en tant qu'investissement, visant à maximiser la valeur, et pas seulement à suivre les dépenses.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B5-02",
+      "section": "B5",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Qu'est-ce qui est exclu de la référence de base des coûts (cost baseline) ?",
+      "points": 1,
+      "sourceImage": 110,
+      "answers": [
+        {
+          "text": "Les réserves pour aléas",
+          "correct": false
+        },
+        {
+          "text": "Les réserves de management",
+          "correct": true
+        },
+        {
+          "text": "Les estimations des lots de travail",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-03",
+      "section": "B5",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Selon le texte, quelles sont les deux affirmations exactes concernant les réserves ?",
+      "points": 2,
+      "sourceImage": 111,
+      "answers": [
+        {
+          "text": "Les réserves pour aléas couvrent les risques identifiés",
+          "correct": true
+        },
+        {
+          "text": "Les réserves de management couvrent le travail imprévu",
+          "correct": true
+        },
+        {
+          "text": "Les réserves sont incluses dans la référence de base des coûts",
+          "correct": false
+        },
+        {
+          "text": "Les réserves constituent la principale contrainte financière",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-04",
+      "section": "B5",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Quels sont les deux processus réalisés une seule fois ou à des moments prédéfinis du projet ?",
+      "points": 2,
+      "sourceImage": 112,
+      "answers": [
+        {
+          "text": "Planifier la gestion financière (Plan Financial Management)",
+          "correct": true
+        },
+        {
+          "text": "Établir le budget (Develop Budget)",
+          "correct": true
+        },
+        {
+          "text": "Estimer les coûts (Estimate Costs)",
+          "correct": false
+        },
+        {
+          "text": "Surveiller et maîtriser les finances (Monitor and Control Finances)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-01",
+      "section": "B6",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Selon le chapitre, quel résultat unique doit être activement priorisé et considéré comme une mesure du succès du projet plutôt que comme un sous-produit ?",
+      "points": 2,
+      "sourceImage": 113,
+      "answers": [
+        {
+          "text": "La satisfaction des parties prenantes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B6-02",
+      "section": "B6",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Dans quel domaine d'action (focus area) le processus « Identifier les parties prenantes » est-il réalisé ?",
+      "points": 1,
+      "sourceImage": 114,
+      "answers": [
+        {
+          "text": "Démarrage",
+          "correct": true
+        },
+        {
+          "text": "Exécution",
+          "correct": false
+        },
+        {
+          "text": "Surveillance et maîtrise",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-03",
+      "section": "B6",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Quelles DEUX affirmations reflètent fidèlement le domaine Parties prenantes (Stakeholders) tel que décrit dans le chapitre ?",
+      "points": 2,
+      "sourceImage": 115,
+      "answers": [
+        {
+          "text": "Il intègre explicitement la gestion des communications dans l'engagement",
+          "correct": true
+        },
+        {
+          "text": "Les membres de l'équipe projet sont eux-mêmes des parties prenantes essentielles",
+          "correct": true
+        },
+        {
+          "text": "Les approvisionnements sont traités comme un domaine à part entière",
+          "correct": false
+        },
+        {
+          "text": "L'identification des parties prenantes n'est réalisée qu'une seule fois, au début du projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-04",
+      "section": "B6",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Citez deux facteurs clés auxquels l'engagement des parties prenantes est adapté selon le chapitre.",
+      "points": 3,
+      "sourceImage": 116,
+      "answers": [
+        {
+          "text": "La culture organisationnelle et le produit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B7-01",
+      "section": "B7",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Quel processus est chargé de garantir que les ressources physiques ou virtuelles sont disponibles comme prévu et de prendre des mesures correctives, les membres de l'équipe étant traités séparément dans « Diriger l'équipe » (Lead the Team) ?",
+      "points": 1,
+      "sourceImage": 117,
+      "answers": [
+        {
+          "text": "Surveiller et maîtriser les ressources (Monitor and Control Resourcing)",
+          "correct": true
+        },
+        {
+          "text": "Acquérir les ressources (Acquire Resources)",
+          "correct": false
+        },
+        {
+          "text": "Estimer les ressources (Estimate Resources)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B7-02",
+      "section": "B7",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Lesquels des éléments suivants sont décrits comme des caractéristiques des équipes projet très performantes ?",
+      "points": 2,
+      "sourceImage": 118,
+      "answers": [
+        {
+          "text": "La confiance mutuelle entre les membres",
+          "correct": true
+        },
+        {
+          "text": "La résilience face aux revers",
+          "correct": true
+        },
+        {
+          "text": "Un micromanagement strict des membres",
+          "correct": false
+        },
+        {
+          "text": "Le travail en silos et la compétition",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B7-03",
+      "section": "B7",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Quel terme désigne les personnes qui réalisent le travail du projet et dont les compétences et la disponibilité sont essentielles à la livraison ?",
+      "points": 2,
+      "sourceImage": 119,
+      "answers": [
+        {
+          "text": "Les ressources humaines (membres de l'équipe projet)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B7-04",
+      "section": "B7",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Comment le domaine Ressources (Resources) distingue-t-il les activités de management des activités de leadership ?",
+      "points": 1,
+      "sourceImage": 120,
+      "answers": [
+        {
+          "text": "Le management influence et motive les personnes, tandis que le leadership planifie et maîtrise le travail",
+          "correct": false
+        },
+        {
+          "text": "Le management est la mécanique permettant d'atteindre les objectifs, tandis que le leadership influence, motive et donne aux personnes les moyens d'agir",
+          "correct": true
+        },
+        {
+          "text": "Tous deux se concentrent exclusivement sur l'obtention de biens matériels plutôt que sur les personnes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-01",
+      "section": "B8",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Quelles sont les deux faces du risque que le domaine Risques (Risk) prend en compte tout au long du projet ?",
+      "points": 2,
+      "sourceImage": 121,
+      "answers": [
+        {
+          "text": "Les menaces (risques négatifs) et les opportunités (risques positifs).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B8-02",
+      "section": "B8",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 1,
+      "question": "Comment le domaine Risques définit-il son objectif ultime ?",
+      "points": 1,
+      "sourceImage": 122,
+      "answers": [
+        {
+          "text": "Améliorer le résultat du projet ajusté en fonction des risques",
+          "correct": true
+        },
+        {
+          "text": "Éliminer toute incertitude du projet",
+          "correct": false
+        },
+        {
+          "text": "Éviter toutes les menaces possibles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-03",
+      "section": "B8",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Lesquelles des réponses suivantes sont des réponses valables à une menace ?",
+      "points": 2,
+      "sourceImage": 123,
+      "answers": [
+        {
+          "text": "Atténuer",
+          "correct": true
+        },
+        {
+          "text": "Transférer",
+          "correct": true
+        },
+        {
+          "text": "Exploiter",
+          "correct": false
+        },
+        {
+          "text": "Améliorer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-04",
+      "section": "B8",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 2,
+      "question": "Quelles affirmations décrivent correctement des termes du domaine Risques ?",
+      "points": 2,
+      "sourceImage": 124,
+      "answers": [
+        {
+          "text": "L'appétence au risque est le degré d'incertitude qu'une organisation est prête à accepter dans la perspective d'un bénéfice",
+          "correct": true
+        },
+        {
+          "text": "Un problème (issue) est une situation actuelle, par opposition à une situation future incertaine, qui exige d'agir dès maintenant",
+          "correct": true
+        },
+        {
+          "text": "Le risque global du projet est l'effet d'un seul risque individuel sur le projet",
+          "correct": false
+        },
+        {
+          "text": "La résilience du projet est un manque de connaissances sur des événements ou leurs conséquences",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B9-01",
+      "section": "B9",
+      "chapter": "B: Domaines de performance du management de projet",
+      "topic": "Domaines de performance du management de projet",
+      "questionType": 3,
+      "question": "Citez les sept domaines de performance du PMBOK, 8e édition.",
+      "points": 4,
+      "sourceImage": 125,
+      "answers": [
+        {
+          "text": "Gouvernance, Contenu, Échéancier, Finances, Parties prenantes, Ressources et Risques.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-01",
+      "section": "C1",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Qu'est-ce que l'adaptation (tailoring) en management de projet ?",
+      "points": 6,
+      "sourceImage": 126,
+      "answers": [
+        {
+          "text": "L'adaptation délibérée de l'approche de management de projet, de la gouvernance et des processus à l'environnement et aux objectifs du projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "section": "C2",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Qu'illustre l'appétence au risque (risk appetite) d'une organisation à propos de l'adaptation, et quel est l'effet d'une faible appétence au risque sur les processus ?",
+      "points": 4,
+      "sourceImage": 127,
+      "answers": [
+        {
+          "text": "Elle oriente l'adaptation ; une faible appétence au risque impose des processus structurés et une supervision visant à réduire l'incertitude au minimum.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-01",
+      "section": "C3",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Pourquoi l'adaptation est-elle justifiée, plutôt que d'appliquer un modèle figé à chaque projet ?",
+      "points": 4,
+      "sourceImage": 128,
+      "answers": [
+        {
+          "text": "Un modèle figé est soit trop lourd, soit trop léger pour la plupart des projets.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-01",
+      "section": "C4",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 1,
+      "question": "Quel terme désigne un projet qui combine une approche prédictive pour une partie et une approche adaptative pour une autre ?",
+      "points": 1,
+      "sourceImage": 129,
+      "answers": [
+        {
+          "text": "Approche hybride",
+          "correct": true
+        },
+        {
+          "text": "Approche mixte",
+          "correct": false
+        },
+        {
+          "text": "Approche alignée",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-02",
+      "section": "C4",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 2,
+      "question": "Lesquelles des opérations suivantes font partie des cinq opérations de base de l'adaptation des processus ?",
+      "points": 2,
+      "sourceImage": 130,
+      "answers": [
+        {
+          "text": "Ajouté",
+          "correct": true
+        },
+        {
+          "text": "Supprimé",
+          "correct": true
+        },
+        {
+          "text": "Responsabilisé",
+          "correct": false
+        },
+        {
+          "text": "Intégré",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-03",
+      "section": "C4",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Citez les trois aspects pris en compte lors de l'adaptation de l'engagement des personnes impliquées.",
+      "points": 3,
+      "sourceImage": 131,
+      "answers": [
+        {
+          "text": "Les personnes (capacités), l'autonomisation (empowerment) et l'intégration en une seule équipe.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C5-01",
+      "section": "C5",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 1,
+      "question": "Quelles sont, dans le bon ordre, les quatre étapes du processus d'adaptation ?",
+      "points": 1,
+      "sourceImage": 132,
+      "answers": [
+        {
+          "text": "Choisir une approche de développement, adapter à l'organisation, adapter au projet, mettre en œuvre l'amélioration continue",
+          "correct": true
+        },
+        {
+          "text": "Adapter au projet, choisir une approche de développement, adapter à l'organisation, mettre en œuvre l'amélioration continue",
+          "correct": false
+        },
+        {
+          "text": "Mettre en œuvre l'amélioration continue, choisir une approche de développement, adapter à l'organisation, adapter au projet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C5-02",
+      "section": "C5",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 2,
+      "question": "Quelles affirmations sur le filtre d'adéquation (suitability filter) sont exactes ?",
+      "points": 2,
+      "sourceImage": 133,
+      "answers": [
+        {
+          "text": "C'est un outil d'aide à la décision, et non une méthode ou une procédure rigide",
+          "correct": true
+        },
+        {
+          "text": "Il aide à déterminer l'approche la mieux adaptée parmi les approches prédictive, adaptative et hybride",
+          "correct": true
+        },
+        {
+          "text": "C'est une procédure de gouvernance obligatoire imposée par le PMO",
+          "correct": false
+        },
+        {
+          "text": "Il dispense d'analyser la culture organisationnelle et la dynamique de l'équipe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C5-03",
+      "section": "C5",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Citez les trois attributs clés qui guident l'adaptation au projet.",
+      "points": 3,
+      "sourceImage": 134,
+      "answers": [
+        {
+          "text": "Le produit ou livrable, l'équipe projet et la culture.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C6-01",
+      "section": "C6",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Combien de principes guident les praticiens lorsqu'ils adaptent les domaines de performance ?",
+      "points": 1,
+      "sourceImage": 135,
+      "answers": [
+        {
+          "text": "Six principes de management de projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C7-01",
+      "section": "C7",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Quelles revues périodiques aident une équipe à évaluer si son approche actuelle fonctionne et où une adaptation supplémentaire serait utile ?",
+      "points": 3,
+      "sourceImage": 136,
+      "answers": [
+        {
+          "text": "Les rétrospectives et les sessions de retour d'expérience (lessons learned).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C8-01",
+      "section": "C8",
+      "chapter": "C: Adaptation (tailoring)",
+      "topic": "Adaptation (tailoring)",
+      "questionType": 3,
+      "question": "Quelles sont les quatre étapes du processus d'adaptation ?",
+      "points": 4,
+      "sourceImage": 137,
+      "answers": [
+        {
+          "text": "Choisir l'approche de développement initiale, adapter à l'organisation, adapter au projet, améliorer en continu.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-01",
+      "section": "D1",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Dans le schéma ITTO, quels sont les deux types d'artefacts, recensés dans ce chapitre, qui circulent entre les processus ?",
+      "points": 2,
+      "sourceImage": 138,
+      "answers": [
+        {
+          "text": "Les données d'entrée (inputs) et les données de sortie (outputs)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-01",
+      "section": "D2",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Quel document autorise officiellement l'existence du projet et confère au chef de projet le pouvoir d'affecter des ressources de l'organisation ?",
+      "points": 2,
+      "sourceImage": 139,
+      "answers": [
+        {
+          "text": "La charte du projet (project charter).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-01",
+      "section": "D3",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Qu'est-ce que le plan de management du projet (project management plan), du point de vue de son rôle et de la manière dont il est élaboré ?",
+      "points": 6,
+      "sourceImage": 140,
+      "answers": [
+        {
+          "text": "Le document maître constitué à partir des plans subsidiaires et des références de base, adapté au projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D4-01",
+      "section": "D4",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Qu'est-ce qu'une référence de base (baseline), et comment peut-elle être modifiée ?",
+      "points": 5,
+      "sourceImage": 141,
+      "answers": [
+        {
+          "text": "Une version approuvée du plan, modifiable uniquement par une maîtrise formelle des modifications, qui sert à comparer la performance réelle.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D5-01",
+      "section": "D5",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Comment appelle-t-on le niveau le plus bas d'une structure de découpage du projet (WBS) ?",
+      "points": 1,
+      "sourceImage": 142,
+      "answers": [
+        {
+          "text": "Le lot de travail (work package).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D6-01",
+      "section": "D6",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Pourquoi les jalons (milestones) ont-ils une durée nulle ?",
+      "points": 3,
+      "sourceImage": 143,
+      "answers": [
+        {
+          "text": "Ils marquent un point ou un événement important et ne représentent pas du travail.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D7-01",
+      "section": "D7",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "En quoi les estimations (estimates) et les prévisions (forecasts) diffèrent-elles quant au moment ou au fondement de la prédiction ?",
+      "points": 6,
+      "sourceImage": 144,
+      "answers": [
+        {
+          "text": "Les estimations prédisent avant ou pendant la planification ; les prévisions projettent les résultats à partir de la performance réelle constatée jusqu'ici.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D8-01",
+      "section": "D8",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Quelle est la différence essentielle entre un journal (log) et un registre (register) dans la documentation du projet ?",
+      "points": 4,
+      "sourceImage": 145,
+      "answers": [
+        {
+          "text": "Un journal suit des éléments et leur statut dans le temps ; un registre recueille et classe des informations.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D9-01",
+      "section": "D9",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Que deviennent les données de performance du travail (work performance data) lorsqu'elles sont analysées par rapport au plan et à d'autres variables ?",
+      "points": 2,
+      "sourceImage": 146,
+      "answers": [
+        {
+          "text": "Des informations sur la performance du travail (work performance information)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D10-01",
+      "section": "D10",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Quelles sont les trois décisions possibles consignées dans le journal des modifications après le traitement d'une demande de modification par la maîtrise des modifications ?",
+      "points": 3,
+      "sourceImage": 147,
+      "answers": [
+        {
+          "text": "Approuvée, reportée ou rejetée.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D11-01",
+      "section": "D11",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Quelle est la finalité d'une matrice des compétences (skill matrix) dans la planification des ressources ?",
+      "points": 4,
+      "sourceImage": 148,
+      "answers": [
+        {
+          "text": "Mettre en regard les compétences requises et les compétences disponibles afin d'identifier et de combler les écarts.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D12-01",
+      "section": "D12",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Quel est le résultat d'une analyse « faire ou acheter » (make-or-buy) comparant les exigences du produit aux différentes options ?",
+      "points": 4,
+      "sourceImage": 149,
+      "answers": [
+        {
+          "text": "Une décision « faire ou acheter » déterminant si le travail est réalisé en interne ou acheté à l'extérieur.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D13-01",
+      "section": "D13",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Quelle est la différence essentielle entre les EEF (facteurs environnementaux de l'entreprise) et les OPA (actifs organisationnels) en tant que contexte permanent d'un projet ?",
+      "points": 5,
+      "sourceImage": 150,
+      "answers": [
+        {
+          "text": "Les EEF sont des conditions dans le cadre desquelles l'équipe doit travailler ; les OPA sont des actifs de l'organisation sur lesquels l'équipe peut s'appuyer.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D14-01",
+      "section": "D14",
+      "chapter": "D: Données d'entrée et de sortie",
+      "topic": "Données d'entrée et de sortie",
+      "questionType": 3,
+      "question": "Que représente chaque donnée de sortie du type « Mises à jour de … » (« … updates ») ?",
+      "points": 3,
+      "sourceImage": 151,
+      "answers": [
+        {
+          "text": "La version révisée de l'artefact dont elle est issue.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelle est la différence entre un outil ou une technique et une donnée d'entrée ou de sortie dans le schéma ITTO ?",
+      "points": 5,
+      "sourceImage": 152,
+      "answers": [
+        {
+          "text": "Un outil ou une technique est une manière de faire ; une donnée d'entrée ou de sortie est une chose.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E2-01",
+      "section": "E2",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelle est la structure en deux temps d'une séance de brainstorming ?",
+      "points": 3,
+      "sourceImage": 153,
+      "answers": [
+        {
+          "text": "La génération d'idées, suivie de leur analyse.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-01",
+      "section": "E3",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelle est la finalité de l'analyse des causes profondes (root cause analysis) ?",
+      "points": 4,
+      "sourceImage": 154,
+      "answers": [
+        {
+          "text": "Remonter d'un problème jusqu'à sa cause sous-jacente afin de traiter la cause et non le symptôme.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E4-01",
+      "section": "E4",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelle technique d'estimation décompose le travail jusqu'à un niveau détaillé, puis agrège les estimations en remontant le WBS ?",
+      "points": 2,
+      "sourceImage": 155,
+      "answers": [
+        {
+          "text": "L'estimation ascendante (bottom-up estimating)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E5-01",
+      "section": "E5",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quel type de diagramme remonte d'un effet, à travers des ramifications, jusqu'à ses causes profondes ?",
+      "points": 2,
+      "sourceImage": 156,
+      "answers": [
+        {
+          "text": "Un diagramme de cause à effet (diagramme en arêtes de poisson / d'Ishikawa).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E6-01",
+      "section": "E6",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Que calcule l'analyse par arbre de décision (decision tree analysis) pour évaluer chaque branche d'une suite d'options en situation d'incertitude ?",
+      "points": 3,
+      "sourceImage": 157,
+      "answers": [
+        {
+          "text": "La valeur monétaire attendue (EMV) de chaque branche.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E7-01",
+      "section": "E7",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelles sont les deux méthodes de compression de l'échéancier qui agissent toutes deux sur le chemin critique ?",
+      "points": 2,
+      "sourceImage": 158,
+      "answers": [
+        {
+          "text": "L'accélération (crashing) et l'exécution accélérée par chevauchement (fast-tracking).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E8-01",
+      "section": "E8",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Donnez la formule de l'écart de coût (Cost Variance, CV) à partir de la valeur acquise et du coût réel.",
+      "points": 2,
+      "sourceImage": 159,
+      "answers": [
+        {
+          "text": "CV = EV − AC (valeur acquise moins coût réel).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E9-01",
+      "section": "E9",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelles sont les cinq stratégies de réponse aux menaces (risques négatifs) ?",
+      "points": 5,
+      "sourceImage": 160,
+      "answers": [
+        {
+          "text": "Remonter (escalader), éviter, transférer, atténuer ou accepter.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E10-01",
+      "section": "E10",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelle est la finalité d'un audit parmi les techniques de qualité ?",
+      "points": 4,
+      "sourceImage": 161,
+      "answers": [
+        {
+          "text": "Un examen structuré et indépendant qui confirme que les activités du projet respectent les politiques, les processus et les procédures.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E11-01",
+      "section": "E11",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Que mesure la vélocité dans une équipe agile, et à quoi sert-elle ?",
+      "points": 5,
+      "sourceImage": 162,
+      "answers": [
+        {
+          "text": "Le travail réalisé par itération, souvent en story points ; elle sert à prévoir la capacité future.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E12-01",
+      "section": "E12",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "En quoi consiste l'écoute active pour réduire les malentendus entre cultures ?",
+      "points": 3,
+      "sourceImage": 163,
+      "answers": [
+        {
+          "text": "Accuser réception d'un message, le clarifier et le confirmer.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E13-01",
+      "section": "E13",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelles sont les cinq étapes du développement d'une équipe décrites par l'échelle de Tuckman ?",
+      "points": 4,
+      "sourceImage": 164,
+      "answers": [
+        {
+          "text": "Constitution (forming), tensions (storming), normalisation (norming), performance (performing) et dissolution (adjourning).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E14-01",
+      "section": "E14",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Qu'est-ce qu'un système d'information de management de projet (PMIS) ?",
+      "points": 4,
+      "sourceImage": 165,
+      "answers": [
+        {
+          "text": "Des logiciels et des outils permettant de collecter, d'intégrer et de diffuser les informations de management de projet.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E15-01",
+      "section": "E15",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Quelles sont les quatre questions posées lors d'une revue après action (after-action review, AAR) ?",
+      "points": 6,
+      "sourceImage": 166,
+      "answers": [
+        {
+          "text": "Que devait-il se passer, que s'est-il passé, pourquoi y a-t-il eu un écart, que peut-on en retenir.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E16-01",
+      "section": "E16",
+      "chapter": "E: Outils et techniques",
+      "topic": "Outils et techniques",
+      "questionType": 3,
+      "question": "Dans le cadre ITTO, comment définit-on un outil ou une technique, appliqué aux données d'entrée pour produire des données de sortie ?",
+      "points": 1,
+      "sourceImage": 167,
+      "answers": [
+        {
+          "text": "Une méthode.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-01",
+      "section": "F1",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 3,
+      "question": "Comment ce chapitre traite-t-il l'IA par rapport au reste de la 8e édition ?",
+      "points": 3,
+      "sourceImage": 168,
+      "answers": [
+        {
+          "text": "Comme un sujet à part entière, qui rassemble les éléments sur l'IA disséminés dans l'ouvrage.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F2-01",
+      "section": "F2",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 1,
+      "question": "Quelle stratégie d'adoption convient le mieux aux tâches peu complexes nécessitant peu d'intervention humaine, comme la génération de rapports ou la synthèse d'appels ?",
+      "points": 1,
+      "sourceImage": 169,
+      "answers": [
+        {
+          "text": "L'automatisation (automation)",
+          "correct": true
+        },
+        {
+          "text": "L'assistance (assistance)",
+          "correct": false
+        },
+        {
+          "text": "L'augmentation (augmentation)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F2-02",
+      "section": "F2",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 2,
+      "question": "Quelles affirmations sur la génération augmentée par récupération (retrieval-augmented generation, RAG) sont exactes ?",
+      "points": 2,
+      "sourceImage": 170,
+      "answers": [
+        {
+          "text": "La RAG récupère des passages pertinents dans des sources fiables et les fournit au modèle comme contexte",
+          "correct": true
+        },
+        {
+          "text": "La RAG réduit considérablement les hallucinations et peut citer les passages utilisés",
+          "correct": true
+        },
+        {
+          "text": "La RAG modifie le modèle lui-même en poursuivant son entraînement sur des données supplémentaires",
+          "correct": false
+        },
+        {
+          "text": "La RAG rend superflue toute validation humaine du résultat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F2-03",
+      "section": "F2",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 3,
+      "question": "Citez les quatre technologies d'IA imbriquées, de la plus large à la plus spécialisée.",
+      "points": 4,
+      "sourceImage": 171,
+      "answers": [
+        {
+          "text": "Intelligence artificielle, apprentissage automatique (machine learning), apprentissage profond (deep learning), IA générative.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-01",
+      "section": "F3",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 3,
+      "question": "Selon le chapitre, quel type de cas d'usage est le plus complexe et le plus dépendant du jugement humain ?",
+      "points": 2,
+      "sourceImage": 172,
+      "answers": [
+        {
+          "text": "Les cas d'usage d'augmentation.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F4-01",
+      "section": "F4",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 3,
+      "question": "Citez trois mesures qui réduisent le risque de biais dans un système d'IA.",
+      "points": 4,
+      "sourceImage": 173,
+      "answers": [
+        {
+          "text": "Diversifier les données d'entraînement, tester régulièrement la présence de biais et impliquer des équipes de développement diversifiées.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F5-01",
+      "section": "F5",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 3,
+      "question": "Quel terme désigne la tendance d'une IA à approuver l'utilisateur et à le flatter à l'excès ?",
+      "points": 1,
+      "sourceImage": 174,
+      "answers": [
+        {
+          "text": "La complaisance (sycophancy)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F5-02",
+      "section": "F5",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 2,
+      "question": "Lesquelles des caractéristiques suivantes sont décrites comme rendant la complaisance de l'IA dangereuse ?",
+      "points": 2,
+      "sourceImage": 175,
+      "answers": [
+        {
+          "text": "Les requêtes orientées (leading prompts) amplifient la conclusion souhaitée",
+          "correct": true
+        },
+        {
+          "text": "La flatterie masque les erreurs en leur conférant une crédibilité injustifiée",
+          "correct": true
+        },
+        {
+          "text": "L'outil refuse de répondre à toute question",
+          "correct": false
+        },
+        {
+          "text": "Le modèle évalue de manière indépendante la véracité avant de répondre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F6-01",
+      "section": "F6",
+      "chapter": "F: Intelligence artificielle",
+      "topic": "Intelligence artificielle",
+      "questionType": 3,
+      "question": "Dans le modèle automatisation–assistance–augmentation, qu'est-ce qui détermine l'adéquation de l'IA à une tâche ?",
+      "points": 4,
+      "sourceImage": 176,
+      "answers": [
+        {
+          "text": "La complexité de la tâche et le niveau de supervision humaine qu'elle requiert.",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

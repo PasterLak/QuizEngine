@@ -157,14 +157,74 @@ select {
     background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23e0e0e0%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
 }
 
+#language-row {
+    position: relative;
+}
+
 #language-flags {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 8px;
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+#language-flags::-webkit-scrollbar {
+    display: none;
+}
+
+/* Fade the edge that has more flags behind it, so it is visible that the row scrolls. */
+#language-row.more-right #language-flags {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+}
+
+#language-row.more-left #language-flags {
+    -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 56px), transparent);
+    mask-image: linear-gradient(to left, #000 calc(100% - 56px), transparent);
+}
+
+#language-row.more-left.more-right #language-flags {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+}
+
+.flag-scroll-btn {
+    display: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-main);
+    font-size: 18px;
+    line-height: 1;
+    box-shadow: var(--shadow-sm);
+    z-index: 1;
+}
+
+.flag-scroll-btn.left { left: 0; }
+.flag-scroll-btn.right { right: 0; }
+
+#language-row.more-left .flag-scroll-btn.left,
+#language-row.more-right .flag-scroll-btn.right {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .flag-btn {
     width: auto;
+    flex: 0 0 auto;
     display: inline-flex;
     padding: 3px;
     border: 2px solid transparent;
