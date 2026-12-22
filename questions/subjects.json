@@ -10,5 +10,9 @@
   {
     "folder": "DevOps",
     "name": "DevOps - From the DevOps Philosophy to GitOps and Platform Engineering"
+  },
+  {
+    "folder": "ProjectManagement",
+    "name": "Project Management"
   }
 ]

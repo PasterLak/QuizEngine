@@ -1,0 +1,3732 @@
+{
+  "title": "Project Management Quiz Questions",
+  "language": "en",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 176,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "How does The Standard for Project Management characterise project management?",
+      "points": 1,
+      "sourceImage": 1,
+      "answers": [
+        {
+          "text": "As a strategic organisational competency rather than a purely operational discipline",
+          "correct": true
+        },
+        {
+          "text": "As a purely operational discipline limited to scheduling",
+          "correct": false
+        },
+        {
+          "text": "As a methodology exclusive to the technology industry",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "According to the chapter, what can AI-driven solutions do when used responsibly in project management?",
+      "points": 2,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "Analyse vast amounts of data to provide actionable insights",
+          "correct": true
+        },
+        {
+          "text": "Predict risks and recommend optimal courses of action",
+          "correct": true
+        },
+        {
+          "text": "Eliminate the need for any human oversight",
+          "correct": false
+        },
+        {
+          "text": "Guarantee project success regardless of input quality",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Name two global challenges mentioned as reshaping the project management landscape.",
+      "points": 3,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "Climate change, resource constraints, geopolitical instability, or widening inequalities (any two).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What two things does the standard provide that make it applicable across industries and methodologies?",
+      "points": 4,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "A common language and a flexible (foundational) framework.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "section": "A2",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Define a 'Project' as described in the PMBOK 8th Edition key terms.",
+      "points": 5,
+      "sourceImage": 5,
+      "answers": [
+        {
+          "text": "A temporary initiative in a unique context undertaken to create value.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-01",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What are the three primary characteristics that distinguish projects?",
+      "points": 1,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Temporary, unique context, and value-creating",
+          "correct": true
+        },
+        {
+          "text": "Permanent, standardized, and cost-focused",
+          "correct": false
+        },
+        {
+          "text": "Repetitive, ongoing, and resource-neutral",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-02",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are reasons a project concludes?",
+      "points": 2,
+      "sourceImage": 7,
+      "answers": [
+        {
+          "text": "Project objectives have been achieved",
+          "correct": true
+        },
+        {
+          "text": "Resources are exhausted or unavailable",
+          "correct": true
+        },
+        {
+          "text": "The deliverable continues serving the organisation",
+          "correct": false
+        },
+        {
+          "text": "Operations become repetitive and ongoing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-03",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What term describes the ongoing, repetitive production of products and services that transforms inputs into outputs?",
+      "points": 1,
+      "sourceImage": 8,
+      "answers": [
+        {
+          "text": "Operations management",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-04",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What is a portfolio?",
+      "points": 1,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "A collection of programs, projects, and operations managed as a group to maximise value",
+          "correct": true
+        },
+        {
+          "text": "A single temporary initiative with a defined beginning and end",
+          "correct": false
+        },
+        {
+          "text": "A repetitive process transforming inputs into outputs",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-05",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which statements about programs are correct?",
+      "points": 2,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Programs group related projects managed coordinately for benefits unavailable individually",
+          "correct": true
+        },
+        {
+          "text": "Programs drive significant organisational change by aligning projects strategically",
+          "correct": true
+        },
+        {
+          "text": "Programs are temporary initiatives with no relationship to projects",
+          "correct": false
+        },
+        {
+          "text": "Programs focus only on repetitive operational tasks",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-06",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What does organisational governance provide to meet strategic and operational goals?",
+      "points": 4,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "Overall direction and control through policies, processes, procedures, and decisions",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-07",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "How do projects drive organisational change?",
+      "points": 1,
+      "sourceImage": 12,
+      "answers": [
+        {
+          "text": "By moving an organisation from a current state to a desired future state",
+          "correct": true
+        },
+        {
+          "text": "By maintaining ongoing repetitive operations indefinitely",
+          "correct": false
+        },
+        {
+          "text": "By eliminating the need for governance frameworks",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-08",
+      "section": "A3",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Why should operations teams be engaged early in project planning?",
+      "points": 5,
+      "sourceImage": 13,
+      "answers": [
+        {
+          "text": "It significantly influences long-term project success and sustainability",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-01",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What is business value defined as in the context of value delivery?",
+      "points": 4,
+      "sourceImage": 14,
+      "answers": [
+        {
+          "text": "A net quantifiable benefit, tangible or intangible, contributing to organisational health and well-being.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-02",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "In the system for value delivery, what serves as the central framework linking strategy to execution?",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "Portfolio management",
+          "correct": true
+        },
+        {
+          "text": "Operations",
+          "correct": false
+        },
+        {
+          "text": "Product development",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-03",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are examples of tangible business value elements?",
+      "points": 2,
+      "sourceImage": 16,
+      "answers": [
+        {
+          "text": "Monetary assets",
+          "correct": true
+        },
+        {
+          "text": "Brand recognition",
+          "correct": false
+        },
+        {
+          "text": "Market share",
+          "correct": true
+        },
+        {
+          "text": "Goodwill",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-04",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which two dimensions are required to assess project success?",
+      "points": 2,
+      "sourceImage": 17,
+      "answers": [
+        {
+          "text": "Project outcome success",
+          "correct": true
+        },
+        {
+          "text": "Stakeholder satisfaction surveys",
+          "correct": false
+        },
+        {
+          "text": "Project management process success",
+          "correct": true
+        },
+        {
+          "text": "Competitor benchmarking",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-05",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What term describes the negative consequences or losses that outcomes may create?",
+      "points": 1,
+      "sourceImage": 18,
+      "answers": [
+        {
+          "text": "Deficits",
+          "correct": false
+        },
+        {
+          "text": "Disbenefits",
+          "correct": true
+        },
+        {
+          "text": "Shortfalls",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-06",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Why is the Sydney Opera House considered a project management failure despite its success?",
+      "points": 6,
+      "sourceImage": 19,
+      "answers": [
+        {
+          "text": "It greatly exceeded budget and schedule, costing AUS$102 million over 14 years.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-07",
+      "section": "A4",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are ways projects meet or exceed expected value thresholds?",
+      "points": 2,
+      "sourceImage": 20,
+      "answers": [
+        {
+          "text": "Creating new products meeting customer needs",
+          "correct": true
+        },
+        {
+          "text": "Reducing all stakeholder involvement",
+          "correct": false
+        },
+        {
+          "text": "Enabling organisational transitions to desired future states",
+          "correct": true
+        },
+        {
+          "text": "Eliminating performance baselines",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-01",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What are the two major influence categories of the project environment?",
+      "points": 1,
+      "sourceImage": 21,
+      "answers": [
+        {
+          "text": "Enterprise Environmental Factors (EEFs) and Organisational Process Assets (OPAs)",
+          "correct": true
+        },
+        {
+          "text": "Internal and External Stakeholders",
+          "correct": false
+        },
+        {
+          "text": "Plans and Processes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-02",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are classified as internal organisational EEFs?",
+      "points": 2,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "Infrastructure",
+          "correct": true
+        },
+        {
+          "text": "Employee Capability",
+          "correct": true
+        },
+        {
+          "text": "Legal Restrictions",
+          "correct": false
+        },
+        {
+          "text": "Marketplace Conditions",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-03",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are considered external organisational EEFs?",
+      "points": 2,
+      "sourceImage": 23,
+      "answers": [
+        {
+          "text": "Marketplace Conditions",
+          "correct": true
+        },
+        {
+          "text": "Government/Industry Standards",
+          "correct": true
+        },
+        {
+          "text": "Resource Availability",
+          "correct": false
+        },
+        {
+          "text": "Information Technology Systems",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-04",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Where do Organisational Process Assets (OPAs) originate from?",
+      "points": 1,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "Internal to the organisation",
+          "correct": true
+        },
+        {
+          "text": "Outside the enterprise",
+          "correct": false
+        },
+        {
+          "text": "External regulatory agencies",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-05",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Who typically establishes Organisational Process Assets outside the project?",
+      "points": 2,
+      "sourceImage": 25,
+      "answers": [
+        {
+          "text": "The PMO or functions outside the project.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-06",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are examples of Organisational Process Assets?",
+      "points": 2,
+      "sourceImage": 26,
+      "answers": [
+        {
+          "text": "Change control procedures",
+          "correct": true
+        },
+        {
+          "text": "Tailoring guidelines and criteria for standard processes",
+          "correct": true
+        },
+        {
+          "text": "Currency exchange rates",
+          "correct": false
+        },
+        {
+          "text": "Weather conditions",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-07",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "In a functional (centralised) structure, where does authority typically reside?",
+      "points": 1,
+      "sourceImage": 27,
+      "answers": [
+        {
+          "text": "With functional managers",
+          "correct": true
+        },
+        {
+          "text": "With the project manager",
+          "correct": false
+        },
+        {
+          "text": "With the project team",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-08",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which organisational structures give the project manager high or almost total authority?",
+      "points": 2,
+      "sourceImage": 28,
+      "answers": [
+        {
+          "text": "Project-Oriented (Composite, Hybrid)",
+          "correct": true
+        },
+        {
+          "text": "Matrix—Strong (moderate to high)",
+          "correct": true
+        },
+        {
+          "text": "Functional (Centralised)",
+          "correct": false
+        },
+        {
+          "text": "Weak Matrix",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-09",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which structure enables the fastest decision-making but may lack specialised expertise?",
+      "points": 1,
+      "sourceImage": 29,
+      "answers": [
+        {
+          "text": "Organic or Simple",
+          "correct": true
+        },
+        {
+          "text": "Matrix",
+          "correct": false
+        },
+        {
+          "text": "Functional",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-10",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "In a weak matrix structure, what is the project manager's level of authority?",
+      "points": 1,
+      "sourceImage": 30,
+      "answers": [
+        {
+          "text": "Low.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-11",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which variables significantly influence optimal organisational structure selection?",
+      "points": 2,
+      "sourceImage": 31,
+      "answers": [
+        {
+          "text": "Organisation Size",
+          "correct": true
+        },
+        {
+          "text": "Project Complexity",
+          "correct": true
+        },
+        {
+          "text": "Currency exchange rates",
+          "correct": false
+        },
+        {
+          "text": "Weather conditions",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-12",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What type of structure is increasingly common with remote work and global teams?",
+      "points": 1,
+      "sourceImage": 32,
+      "answers": [
+        {
+          "text": "Virtual/Network",
+          "correct": true
+        },
+        {
+          "text": "Functional",
+          "correct": false
+        },
+        {
+          "text": "Multidivisional",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-13",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Name one skill project managers in functional or weak matrix structures must develop.",
+      "points": 2,
+      "sourceImage": 33,
+      "answers": [
+        {
+          "text": "Influence and negotiation skills.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-14",
+      "section": "A5",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "According to the text, is there a single best organisational structure for all organisations?",
+      "points": 3,
+      "sourceImage": 34,
+      "answers": [
+        {
+          "text": "No; structures must be tailored to organisational variables and project needs.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A6-01",
+      "section": "A6",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What are the four phases of the product life cycle from introduction to retirement?",
+      "points": 4,
+      "sourceImage": 35,
+      "answers": [
+        {
+          "text": "Introduction, growth, maturity, and retirement.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A6-02",
+      "section": "A6",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which statements accurately describe the roles that bridge project and product management?",
+      "points": 2,
+      "sourceImage": 36,
+      "answers": [
+        {
+          "text": "Product owners maintain and prioritise product backlogs for valuable feature delivery",
+          "correct": true
+        },
+        {
+          "text": "Business analysts gather and document requirements to align scope with business needs",
+          "correct": true
+        },
+        {
+          "text": "Product owners allocate resources across product lines within portfolio boundaries",
+          "correct": false
+        },
+        {
+          "text": "Business analysts charter individual projects for portfolio governance",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A6-03",
+      "section": "A6",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What does product management primarily provide for a product?",
+      "points": 1,
+      "sourceImage": 37,
+      "answers": [
+        {
+          "text": "The vision and strategy for the product",
+          "correct": true
+        },
+        {
+          "text": "The execution of dependencies and resources",
+          "correct": false
+        },
+        {
+          "text": "The documentation of detailed requirements",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-01",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "According to the chapter, what do functions drive in project delivery, rather than rigid titles?",
+      "points": 1,
+      "sourceImage": 38,
+      "answers": [
+        {
+          "text": "The characteristics of the project work itself",
+          "correct": true
+        },
+        {
+          "text": "Formal job titles and hierarchy",
+          "correct": false
+        },
+        {
+          "text": "Organisational pay scales",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-02",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are examples of roles that perform the 'Oversight & Coordination' function?",
+      "points": 2,
+      "sourceImage": 39,
+      "answers": [
+        {
+          "text": "Project managers",
+          "correct": true
+        },
+        {
+          "text": "Scrum masters",
+          "correct": true
+        },
+        {
+          "text": "End users",
+          "correct": false
+        },
+        {
+          "text": "Regulators",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-03",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "How many functions must be performed effectively together for successful projects?",
+      "points": 1,
+      "sourceImage": 40,
+      "answers": [
+        {
+          "text": "Seven",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-04",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which coordination approach involves team members self-organising, as in agile approaches?",
+      "points": 1,
+      "sourceImage": 41,
+      "answers": [
+        {
+          "text": "Centralised coordination",
+          "correct": false
+        },
+        {
+          "text": "Decentralised coordination",
+          "correct": true
+        },
+        {
+          "text": "Predictive coordination",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-05",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which roles provide decision leadership outside the project management team's authority and power?",
+      "points": 2,
+      "sourceImage": 42,
+      "answers": [
+        {
+          "text": "The project sponsor",
+          "correct": true
+        },
+        {
+          "text": "The customer or product owner",
+          "correct": true
+        },
+        {
+          "text": "The project team members",
+          "correct": false
+        },
+        {
+          "text": "End users",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-06",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Who is assigned by the performing organisation to lead the team responsible for achieving project objectives?",
+      "points": 2,
+      "sourceImage": 43,
+      "answers": [
+        {
+          "text": "The project manager",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-07",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "The 'Provide Resources' function secures and allocates which of the following?",
+      "points": 1,
+      "sourceImage": 44,
+      "answers": [
+        {
+          "text": "Funding, physical resources, personnel, and authority",
+          "correct": true
+        },
+        {
+          "text": "Feedback loops and consensus",
+          "correct": false
+        },
+        {
+          "text": "Specialised technical vision only",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-08",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which competencies should project management team members possess, according to the chapter?",
+      "points": 2,
+      "sourceImage": 45,
+      "answers": [
+        {
+          "text": "Emotional intelligence and conflict resolution",
+          "correct": true
+        },
+        {
+          "text": "Strategic thinking and organisational context application",
+          "correct": true
+        },
+        {
+          "text": "Avoidance of stakeholder engagement",
+          "correct": false
+        },
+        {
+          "text": "Rigid adherence to job titles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-09",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Name two goals of engaging in continuous dialogue with end users and stakeholders.",
+      "points": 4,
+      "sourceImage": 46,
+      "answers": [
+        {
+          "text": "Capture and integrate feedback, and ensure mutual alignment and build credibility.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-10",
+      "section": "A7",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What does the 'Apply Expertise' function contribute to a project?",
+      "points": 5,
+      "sourceImage": 47,
+      "answers": [
+        {
+          "text": "Specialised knowledge, vision, and skills, identifying uncertainties and blind spots to accelerate progress.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-01",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "How many project management principles does the PMBOK 8th Edition define?",
+      "points": 1,
+      "sourceImage": 48,
+      "answers": [
+        {
+          "text": "Six",
+          "correct": true
+        },
+        {
+          "text": "Twelve",
+          "correct": false
+        },
+        {
+          "text": "Three",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-02",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "The PMBOK 8th Edition principles were refined from how many principles in previous editions?",
+      "points": 1,
+      "sourceImage": 49,
+      "answers": [
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Twelve",
+          "correct": true
+        },
+        {
+          "text": "Eighteen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-03",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "According to the chapter, which three integrated dimensions comprise the project management mindset?",
+      "points": 2,
+      "sourceImage": 50,
+      "answers": [
+        {
+          "text": "Proactive",
+          "correct": true
+        },
+        {
+          "text": "Value-driven",
+          "correct": true
+        },
+        {
+          "text": "Hierarchical",
+          "correct": false
+        },
+        {
+          "text": "Prescriptive",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-04",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What term is sometimes used to describe the project management mindset fundamental for executing strategy and driving change?",
+      "points": 1,
+      "sourceImage": 51,
+      "answers": [
+        {
+          "text": "Growth mindset",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-05",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which two principles does the proactive mindset dimension integrate?",
+      "points": 2,
+      "sourceImage": 52,
+      "answers": [
+        {
+          "text": "Adopt a Holistic View",
+          "correct": true
+        },
+        {
+          "text": "Embed Quality Into Processes and Deliverables",
+          "correct": true
+        },
+        {
+          "text": "Focus on Value",
+          "correct": false
+        },
+        {
+          "text": "Be an Accountable Leader",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-06",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which dimension focuses on leader accountability and high-performance team culture development?",
+      "points": 1,
+      "sourceImage": 53,
+      "answers": [
+        {
+          "text": "Proactive",
+          "correct": false
+        },
+        {
+          "text": "Ownership",
+          "correct": true
+        },
+        {
+          "text": "Value-driven",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-07",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which two principles does the value-driven dimension incorporate?",
+      "points": 2,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Focus on Value",
+          "correct": true
+        },
+        {
+          "text": "Integrate Sustainability Within All Project Areas",
+          "correct": true
+        },
+        {
+          "text": "Build an Empowered Culture",
+          "correct": false
+        },
+        {
+          "text": "Adopt a Holistic View",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-08",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What three elements make up the 'triple bottom line' referenced in the value-driven dimension?",
+      "points": 3,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "People, profit, and planet",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-09",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "According to the Focus on Value principle, what is the ultimate success indicator and project driver?",
+      "points": 1,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "Quality",
+          "correct": false
+        },
+        {
+          "text": "Value",
+          "correct": true
+        },
+        {
+          "text": "Schedule",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-10",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "How can value be expressed according to the Focus on Value principle?",
+      "points": 2,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Financially through ROI",
+          "correct": true
+        },
+        {
+          "text": "Qualitatively through testimonials or societal benefits",
+          "correct": true
+        },
+        {
+          "text": "Only through deliverable count",
+          "correct": false
+        },
+        {
+          "text": "Only through schedule adherence",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-11",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Complete the quality principle: 'Build quality in, don't ______ it in.'",
+      "points": 1,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "inspect",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-12",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which two are key characteristics of an accountable leader?",
+      "points": 2,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "Integrity",
+          "correct": true
+        },
+        {
+          "text": "Humility",
+          "correct": true
+        },
+        {
+          "text": "Secrecy",
+          "correct": false
+        },
+        {
+          "text": "Rigidity",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-13",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "The Integrate Sustainability principle involves meeting present needs without compromising which group's ability to meet their own needs?",
+      "points": 1,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "Future generations",
+          "correct": true
+        },
+        {
+          "text": "Current shareholders",
+          "correct": false
+        },
+        {
+          "text": "Project sponsors",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-14",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which two are pillars of the Triple Bottom Line for sustainability?",
+      "points": 2,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "Social Equity (People)",
+          "correct": true
+        },
+        {
+          "text": "Environmental Stewardship (Planet)",
+          "correct": true
+        },
+        {
+          "text": "Technological Advancement",
+          "correct": false
+        },
+        {
+          "text": "Market Dominance",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-15",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "At which level do sustainability principles involve day-to-day activities like material selection and waste management?",
+      "points": 1,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Tactical Level",
+          "correct": true
+        },
+        {
+          "text": "Operational Level",
+          "correct": false
+        },
+        {
+          "text": "Strategic Level",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-16",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "At which project phase should sustainability goals be included in the project charter and business case?",
+      "points": 1,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Initiation",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-17",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which two project risks arise when sustainability is not properly integrated?",
+      "points": 2,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Prioritising cost over environmental stewardship",
+          "correct": true
+        },
+        {
+          "text": "Failing to account for community impacts",
+          "correct": true
+        },
+        {
+          "text": "Excessive stakeholder engagement",
+          "correct": false
+        },
+        {
+          "text": "Over-documentation of lessons learned",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-18",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "How many project management performance domains does the Integrate Sustainability principle impact?",
+      "points": 1,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Five",
+          "correct": false
+        },
+        {
+          "text": "Seven",
+          "correct": true
+        },
+        {
+          "text": "Three",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-19",
+      "section": "A8",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Name two of the five areas involved in building an empowered culture.",
+      "points": 2,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "Diversity and Team Agreements (also Process Definition, Interpersonal Skills, Organisational Awareness)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-01",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What is a project life cycle?",
+      "points": 4,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "A series of phases representing a project's evolution from introduction to retirement or closure.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-02",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "What occurs at phase boundaries to review progress and make go/no-go decisions?",
+      "points": 1,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Phase gates",
+          "correct": true
+        },
+        {
+          "text": "Baselines",
+          "correct": false
+        },
+        {
+          "text": "Deliverables",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-03",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which are characteristics of predictive (plan-driven) approaches?",
+      "points": 2,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "Detailed upfront planning and fixed deliverables",
+          "correct": true
+        },
+        {
+          "text": "Suitable for stable, well-understood requirements",
+          "correct": true
+        },
+        {
+          "text": "Iterative, time-boxed cycles with regular feedback",
+          "correct": false
+        },
+        {
+          "text": "Requirements evolve through continuous stakeholder feedback",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-04",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which development approach is best suited to uncertain or changing requirements?",
+      "points": 1,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "Predictive",
+          "correct": false
+        },
+        {
+          "text": "Adaptive",
+          "correct": true
+        },
+        {
+          "text": "Baseline-driven",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-05",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which statements about hybrid approaches are correct?",
+      "points": 2,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "They combine elements of adaptive and predictive methods",
+          "correct": true
+        },
+        {
+          "text": "They allow flexibility while retaining control over predictable aspects",
+          "correct": true
+        },
+        {
+          "text": "They must use only agile iterations throughout",
+          "correct": false
+        },
+        {
+          "text": "They eliminate the need for phase gates entirely",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-06",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Name the three main development approaches.",
+      "points": 3,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "Predictive, adaptive, and hybrid.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-07",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "According to the text, when is risk and uncertainty typically highest?",
+      "points": 1,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "At project or phase start",
+          "correct": true
+        },
+        {
+          "text": "At project midpoint",
+          "correct": false
+        },
+        {
+          "text": "At project end",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-08",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which are possible outcomes of a phase gate review?",
+      "points": 2,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "Proceed to the next phase",
+          "correct": true
+        },
+        {
+          "text": "End the project or phase",
+          "correct": true
+        },
+        {
+          "text": "Automatically double the budget",
+          "correct": false
+        },
+        {
+          "text": "Remove all stakeholders",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-09",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which flow-based scheduling method is mentioned as used in some adaptive approaches?",
+      "points": 1,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Kanban",
+          "correct": true
+        },
+        {
+          "text": "Gantt charts",
+          "correct": false
+        },
+        {
+          "text": "Critical path method",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-10",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What distinguishes a method from a tool kit in agile contexts?",
+      "points": 6,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "A method is a structured way of working; a tool kit is flexibly-used tools and techniques.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-11",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which factors suggest a predictive approach may be optimal?",
+      "points": 2,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Rigorous safety requirements needing upfront planning",
+          "correct": true
+        },
+        {
+          "text": "Significant regulatory oversight and documentation needs",
+          "correct": true
+        },
+        {
+          "text": "High degree of innovation required",
+          "correct": false
+        },
+        {
+          "text": "Scope that is highly unstable",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-12",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "In the smart building example, how is construction of the building structure handled?",
+      "points": 1,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "Predictively with fixed specifications, schedules, and budgets",
+          "correct": true
+        },
+        {
+          "text": "Adaptively with iterative feedback",
+          "correct": false
+        },
+        {
+          "text": "Through continuous deployment",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-13",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "In adaptive approaches, how does stakeholder influence on scope change over the project?",
+      "points": 5,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "Stakeholders actively participate throughout; influence is highest at start and decreases as the project progresses.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-14",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "How many levels of hybrid approaches does the PMI Disciplined Agile toolkit describe?",
+      "points": 1,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Two",
+          "correct": false
+        },
+        {
+          "text": "Three",
+          "correct": true
+        },
+        {
+          "text": "Four",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-15",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which are recognised delivery cadences mentioned in the text?",
+      "points": 2,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "Periodic delivery on a fixed schedule",
+          "correct": true
+        },
+        {
+          "text": "Continuous delivery of production-ready increments",
+          "correct": true
+        },
+        {
+          "text": "Random delivery without schedule",
+          "correct": false
+        },
+        {
+          "text": "Reverse delivery",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-16",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which team size do some adaptive frameworks recommend?",
+      "points": 1,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "One to two members",
+          "correct": false
+        },
+        {
+          "text": "Three to nine members",
+          "correct": true
+        },
+        {
+          "text": "Ten to twenty members",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-17",
+      "section": "A9",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "Why is no single development approach considered universally superior?",
+      "points": 7,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Because practitioners must tailor the approach to the project's context, balancing flexibility against control to maximise value.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A10-01",
+      "section": "A10",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "How many Project Management Focus Areas does the PMBOK 8th Edition present?",
+      "points": 1,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Five",
+          "correct": true
+        },
+        {
+          "text": "Four",
+          "correct": false
+        },
+        {
+          "text": "Seven",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-02",
+      "section": "A10",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 2,
+      "question": "Which of the following are key activities of the Initiating focus area?",
+      "points": 2,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "Project authorisation",
+          "correct": true
+        },
+        {
+          "text": "Initial stakeholder identification",
+          "correct": true
+        },
+        {
+          "text": "Schedule development",
+          "correct": false
+        },
+        {
+          "text": "Capturing lessons learned",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-03",
+      "section": "A10",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 1,
+      "question": "Which focus area includes obtaining formal deliverable acceptance and archiving project information?",
+      "points": 1,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "Executing",
+          "correct": false
+        },
+        {
+          "text": "Closing",
+          "correct": true
+        },
+        {
+          "text": "Planning",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-04",
+      "section": "A10",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "What are business documents in relation to a project?",
+      "points": 4,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Documents originating outside the project used as inputs, such as the business case and benefits management plan.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A11-01",
+      "section": "A11",
+      "chapter": "A: The Standard for Project Management",
+      "topic": "The Standard for Project Management",
+      "questionType": 3,
+      "question": "According to the chapter, what two aspects must be evaluated to determine project success?",
+      "points": 4,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "Outcome effectiveness and management process efficiency.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "section": "B1",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "How many project management performance domains and how many total processes are presented in the PMBOK 8th Edition?",
+      "points": 2,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Seven performance domains and 40 processes.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "section": "B1",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which two statements about the performance domains are correct according to the chapter?",
+      "points": 2,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "All seven domains run concurrently across the whole project life cycle",
+          "correct": true
+        },
+        {
+          "text": "Domains are completed in a fixed sequence before moving on",
+          "correct": false
+        },
+        {
+          "text": "Each domain is interdependent with the others",
+          "correct": true
+        },
+        {
+          "text": "Each domain operates as an isolated silo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "section": "B1",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "Which domains are the only ones that carry an Initiating process?",
+      "points": 1,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Governance and Stakeholders",
+          "correct": true
+        },
+        {
+          "text": "Scope and Schedule",
+          "correct": false
+        },
+        {
+          "text": "Finance and Risk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "section": "B2",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "Why is the Governance domain treated first and in the greatest depth among the seven performance domains?",
+      "points": 1,
+      "sourceImage": 92,
+      "answers": [
+        {
+          "text": "Because it is the most integrative domain, reaching into every other performance domain",
+          "correct": true
+        },
+        {
+          "text": "Because it is the easiest domain to implement in practice",
+          "correct": false
+        },
+        {
+          "text": "Because it applies only to predictive projects",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "section": "B2",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which two models sit at either end of the governance spectrum described in the chapter?",
+      "points": 2,
+      "sourceImage": 93,
+      "answers": [
+        {
+          "text": "Structured governance model, more common on predictive projects",
+          "correct": true
+        },
+        {
+          "text": "Self-governance model, more common on adaptive projects",
+          "correct": true
+        },
+        {
+          "text": "Hybrid escalation model, used only in regulated industries",
+          "correct": false
+        },
+        {
+          "text": "Investment control model, used for all adaptive teams",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-03",
+      "section": "B2",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "According to the text, which are the three core components on which effective governance rests regardless of the model?",
+      "points": 2,
+      "sourceImage": 94,
+      "answers": [
+        {
+          "text": "Target metrics aligned to strategic goals",
+          "correct": true
+        },
+        {
+          "text": "Signalling mechanisms, typically leading indicators",
+          "correct": true
+        },
+        {
+          "text": "Mandatory external audit boards",
+          "correct": false
+        },
+        {
+          "text": "Fixed input metrics such as resource utilisation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-04",
+      "section": "B2",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "What distinguishes leading indicators from lagging indicators?",
+      "points": 1,
+      "sourceImage": 95,
+      "answers": [
+        {
+          "text": "Leading indicators signal emerging trends before they fully materialise, preventing problems rather than merely recording them",
+          "correct": true
+        },
+        {
+          "text": "Leading indicators only report deliverables completed after the fact",
+          "correct": false
+        },
+        {
+          "text": "Lagging indicators always predict future performance risk before variances occur",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-05",
+      "section": "B2",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "What is the fundamental objective of any project that governance exists to protect?",
+      "points": 3,
+      "sourceImage": 96,
+      "answers": [
+        {
+          "text": "To create positive value that justifies the investment and effort.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-06",
+      "section": "B2",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "How does 'Assess and Implement Changes' differ between predictive and adaptive approaches?",
+      "points": 6,
+      "sourceImage": 97,
+      "answers": [
+        {
+          "text": "Predictive uses formal change control; adaptive uses backlog reprioritisation and iteration planning.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B3-01",
+      "section": "B3",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "What question does the Scope domain fundamentally answer about a project?",
+      "points": 4,
+      "sourceImage": 98,
+      "answers": [
+        {
+          "text": "Are we building the right thing, and only the right thing?",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B3-02",
+      "section": "B3",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "In predictive projects, which documents together constitute the scope baseline?",
+      "points": 1,
+      "sourceImage": 99,
+      "answers": [
+        {
+          "text": "The WBS, the scope statement, and the WBS dictionary",
+          "correct": true
+        },
+        {
+          "text": "The business case, backlog, and quality plan",
+          "correct": false
+        },
+        {
+          "text": "The VBS, user stories, and Definition of Done",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B3-03",
+      "section": "B3",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which statements accurately describe the Scope performance domain?",
+      "points": 2,
+      "sourceImage": 100,
+      "answers": [
+        {
+          "text": "The domain ensures the project includes all the work required and only that work",
+          "correct": true
+        },
+        {
+          "text": "The domain owns project quality, meaning deliverables meet acceptance criteria",
+          "correct": true
+        },
+        {
+          "text": "Quality is best inspected into deliverables after completion rather than built in",
+          "correct": false
+        },
+        {
+          "text": "Scope and quality are treated as entirely separate, unrelated concerns",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B3-04",
+      "section": "B3",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "In adaptive environments, how is the scope baseline typically managed?",
+      "points": 1,
+      "sourceImage": 101,
+      "answers": [
+        {
+          "text": "Set at the start of each iteration and adjusted dynamically by a product owner",
+          "correct": true
+        },
+        {
+          "text": "Fixed at project outset and changeable only through formal change control",
+          "correct": false
+        },
+        {
+          "text": "Never defined, since adaptive projects have no baselines",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-01",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "What is the deliverable of the Schedule domain, according to the chapter's closing statement?",
+      "points": 2,
+      "sourceImage": 102,
+      "answers": [
+        {
+          "text": "Alignment — a credible, maintained understanding of timing stakeholders can act on.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-02",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "Which process is responsible for monitoring project status to update the schedule and manage changes to the schedule baseline?",
+      "points": 1,
+      "sourceImage": 103,
+      "answers": [
+        {
+          "text": "Plan Schedule Management",
+          "correct": false
+        },
+        {
+          "text": "Develop Schedule",
+          "correct": false
+        },
+        {
+          "text": "Monitor and Control Schedule",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-03",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which of the following are among the four steps of Develop Schedule?",
+      "points": 2,
+      "sourceImage": 104,
+      "answers": [
+        {
+          "text": "Define activities",
+          "correct": true
+        },
+        {
+          "text": "Determine sequence",
+          "correct": true
+        },
+        {
+          "text": "Release reserves",
+          "correct": false
+        },
+        {
+          "text": "Approve budget",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-04",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "In an adaptive approach, what does velocity measure?",
+      "points": 1,
+      "sourceImage": 105,
+      "answers": [
+        {
+          "text": "The total project budget consumed per month",
+          "correct": false
+        },
+        {
+          "text": "The rate at which deliverables are produced, validated, and accepted per iteration",
+          "correct": true
+        },
+        {
+          "text": "The number of change requests approved per sprint",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-05",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which statements about estimating effort and duration are supported by the text?",
+      "points": 2,
+      "sourceImage": 106,
+      "answers": [
+        {
+          "text": "Doubling resources rarely halves duration and can even extend it",
+          "correct": true
+        },
+        {
+          "text": "Some work takes a fixed time regardless of resources",
+          "correct": true
+        },
+        {
+          "text": "Estimates should always come from senior management rather than those doing the work",
+          "correct": false
+        },
+        {
+          "text": "Estimates are fixed once set and never progressively elaborated",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-06",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "Name the lean scheduling principle that limits queues by starting work only when there is capacity.",
+      "points": 2,
+      "sourceImage": 107,
+      "answers": [
+        {
+          "text": "Pulling work (pull-planning).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-07",
+      "section": "B4",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "According to the text, how does high stakeholder trust affect scheduling?",
+      "points": 1,
+      "sourceImage": 108,
+      "answers": [
+        {
+          "text": "It enables more flexible scheduling",
+          "correct": true
+        },
+        {
+          "text": "It requires more formal, detailed scheduling",
+          "correct": false
+        },
+        {
+          "text": "It has no effect on scheduling approach",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-01",
+      "section": "B5",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "Why did the 8th Edition rename the 'cost' domain to 'Finance'?",
+      "points": 5,
+      "sourceImage": 109,
+      "answers": [
+        {
+          "text": "To emphasise the wider financial logic of the project as an investment, maximising value, not just tracking expenditure.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B5-02",
+      "section": "B5",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "What does the cost baseline exclude?",
+      "points": 1,
+      "sourceImage": 110,
+      "answers": [
+        {
+          "text": "Contingency reserves",
+          "correct": false
+        },
+        {
+          "text": "Management reserves",
+          "correct": true
+        },
+        {
+          "text": "Work package estimates",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-03",
+      "section": "B5",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which two statements about reserves are correct according to the text?",
+      "points": 2,
+      "sourceImage": 111,
+      "answers": [
+        {
+          "text": "Contingency reserves address identified risks",
+          "correct": true
+        },
+        {
+          "text": "Management reserves address unforeseen work",
+          "correct": true
+        },
+        {
+          "text": "Reserves are included in the cost baseline",
+          "correct": false
+        },
+        {
+          "text": "Reserves are the primary financial constraint",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-04",
+      "section": "B5",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which two processes are performed once or at predefined points in the project?",
+      "points": 2,
+      "sourceImage": 112,
+      "answers": [
+        {
+          "text": "Plan Financial Management",
+          "correct": true
+        },
+        {
+          "text": "Develop Budget",
+          "correct": true
+        },
+        {
+          "text": "Estimate Costs",
+          "correct": false
+        },
+        {
+          "text": "Monitor and Control Finances",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-01",
+      "section": "B6",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "According to the chapter, what single outcome should be actively prioritised and treated as a measure of project success rather than a by-product?",
+      "points": 2,
+      "sourceImage": 113,
+      "answers": [
+        {
+          "text": "Stakeholder satisfaction",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B6-02",
+      "section": "B6",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "In which focus area is the 'Identify Stakeholders' process performed?",
+      "points": 1,
+      "sourceImage": 114,
+      "answers": [
+        {
+          "text": "Initiating",
+          "correct": true
+        },
+        {
+          "text": "Executing",
+          "correct": false
+        },
+        {
+          "text": "Monitoring and Controlling",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-03",
+      "section": "B6",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which TWO statements accurately reflect the Stakeholders domain as described in the chapter?",
+      "points": 2,
+      "sourceImage": 115,
+      "answers": [
+        {
+          "text": "It explicitly integrates communications management as part of engagement",
+          "correct": true
+        },
+        {
+          "text": "Project team members are themselves critical stakeholders",
+          "correct": true
+        },
+        {
+          "text": "Procurement is treated as a domain in its own right",
+          "correct": false
+        },
+        {
+          "text": "Stakeholder identification is performed only once at project start",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-04",
+      "section": "B6",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "Name two key factors to which stakeholder engagement is tailored according to the chapter.",
+      "points": 3,
+      "sourceImage": 116,
+      "answers": [
+        {
+          "text": "Organisational culture and the product",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B7-01",
+      "section": "B7",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "Which process is responsible for ensuring physical or virtual resources are available as planned and taking corrective action, while team members are handled separately under Lead the Team?",
+      "points": 1,
+      "sourceImage": 117,
+      "answers": [
+        {
+          "text": "Monitor and Control Resourcing",
+          "correct": true
+        },
+        {
+          "text": "Acquire Resources",
+          "correct": false
+        },
+        {
+          "text": "Estimate Resources",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B7-02",
+      "section": "B7",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which of the following are described as attributes of high-performing project teams?",
+      "points": 2,
+      "sourceImage": 118,
+      "answers": [
+        {
+          "text": "Mutual trust among members",
+          "correct": true
+        },
+        {
+          "text": "Resilience in recovering from setbacks",
+          "correct": true
+        },
+        {
+          "text": "Strict micromanagement of members",
+          "correct": false
+        },
+        {
+          "text": "Working in silos and competition",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B7-03",
+      "section": "B7",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "What term describes the people who perform the project work and whose skills and availability are central to delivery?",
+      "points": 2,
+      "sourceImage": 119,
+      "answers": [
+        {
+          "text": "Human resources (project team members)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B7-04",
+      "section": "B7",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "How does the Resources domain distinguish management activities from leadership activities?",
+      "points": 1,
+      "sourceImage": 120,
+      "answers": [
+        {
+          "text": "Management influences and motivates people, while leadership plans and controls work",
+          "correct": false
+        },
+        {
+          "text": "Management is the mechanics of meeting objectives, while leadership influences, motivates, and enables people",
+          "correct": true
+        },
+        {
+          "text": "Both focus solely on securing physical assets rather than people",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-01",
+      "section": "B8",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "What are the two sides of risk that the Risk domain encompasses throughout?",
+      "points": 2,
+      "sourceImage": 121,
+      "answers": [
+        {
+          "text": "Threats (negative risks) and opportunities (positive risks).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B8-02",
+      "section": "B8",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 1,
+      "question": "How does the Risk domain define its ultimate aim?",
+      "points": 1,
+      "sourceImage": 122,
+      "answers": [
+        {
+          "text": "To improve the project's risk-adjusted outcome",
+          "correct": true
+        },
+        {
+          "text": "To eliminate all uncertainty from the project",
+          "correct": false
+        },
+        {
+          "text": "To avoid every possible threat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-03",
+      "section": "B8",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which of the following are valid risk responses to a threat?",
+      "points": 2,
+      "sourceImage": 123,
+      "answers": [
+        {
+          "text": "Mitigating",
+          "correct": true
+        },
+        {
+          "text": "Transferring",
+          "correct": true
+        },
+        {
+          "text": "Exploiting",
+          "correct": false
+        },
+        {
+          "text": "Enhancing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-04",
+      "section": "B8",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 2,
+      "question": "Which statements correctly describe terms from the Risk domain?",
+      "points": 2,
+      "sourceImage": 124,
+      "answers": [
+        {
+          "text": "Risk appetite is the degree of uncertainty an organisation is willing to accept in anticipation of a reward",
+          "correct": true
+        },
+        {
+          "text": "An issue is a current condition, as opposed to an uncertain future one, that requires action now",
+          "correct": true
+        },
+        {
+          "text": "Overall project risk is the effect of a single individual risk on the project",
+          "correct": false
+        },
+        {
+          "text": "Project resilience is a lack of knowledge about events or their outcomes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B9-01",
+      "section": "B9",
+      "chapter": "B: Project Management Performance Domains",
+      "topic": "Project Management Performance Domains",
+      "questionType": 3,
+      "question": "Name the seven performance domains of the PMBOK 8th Edition.",
+      "points": 4,
+      "sourceImage": 125,
+      "answers": [
+        {
+          "text": "Governance, Scope, Schedule, Finance, Stakeholders, Resources, and Risk.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-01",
+      "section": "C1",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "What is tailoring in project management?",
+      "points": 6,
+      "sourceImage": 126,
+      "answers": [
+        {
+          "text": "The deliberate adaptation of the project management approach, governance, and processes to a project's environment and objectives.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "section": "C2",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "What does an organisation's risk appetite illustrate about tailoring, and how does a low risk appetite affect processes?",
+      "points": 4,
+      "sourceImage": 127,
+      "answers": [
+        {
+          "text": "It drives tailoring; low risk appetite imposes structured processes and oversight to minimise uncertainty.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-01",
+      "section": "C3",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "Why is tailoring justified rather than applying a fixed template to every project?",
+      "points": 4,
+      "sourceImage": 128,
+      "answers": [
+        {
+          "text": "A fixed template is either too heavy or too light for most projects.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-01",
+      "section": "C4",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 1,
+      "question": "What term describes a project that combines a predictive approach for one part and an adaptive approach for another?",
+      "points": 1,
+      "sourceImage": 129,
+      "answers": [
+        {
+          "text": "Hybrid approach",
+          "correct": true
+        },
+        {
+          "text": "Blended approach",
+          "correct": false
+        },
+        {
+          "text": "Aligned approach",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-02",
+      "section": "C4",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 2,
+      "question": "Which of the following are among the five basic moves of process tailoring?",
+      "points": 2,
+      "sourceImage": 130,
+      "answers": [
+        {
+          "text": "Added",
+          "correct": true
+        },
+        {
+          "text": "Removed",
+          "correct": true
+        },
+        {
+          "text": "Empowered",
+          "correct": false
+        },
+        {
+          "text": "Integrated",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-03",
+      "section": "C4",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "Name the three considerations covered when tailoring the engagement of people involved.",
+      "points": 3,
+      "sourceImage": 131,
+      "answers": [
+        {
+          "text": "People (capabilities), empowerment, and integration into one team.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C5-01",
+      "section": "C5",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 1,
+      "question": "What are the four steps of the tailoring process in correct order?",
+      "points": 1,
+      "sourceImage": 132,
+      "answers": [
+        {
+          "text": "Select a development approach, tailor for the organisation, tailor for the project, implement ongoing improvement",
+          "correct": true
+        },
+        {
+          "text": "Tailor for the project, select a development approach, tailor for the organisation, implement ongoing improvement",
+          "correct": false
+        },
+        {
+          "text": "Implement ongoing improvement, select a development approach, tailor for the organisation, tailor for the project",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C5-02",
+      "section": "C5",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 2,
+      "question": "Which statements about the suitability filter are correct?",
+      "points": 2,
+      "sourceImage": 133,
+      "answers": [
+        {
+          "text": "It is a decision-making tool, not a rigid method or procedure",
+          "correct": true
+        },
+        {
+          "text": "It helps judge the best fit among predictive, adaptive, and hybrid approaches",
+          "correct": true
+        },
+        {
+          "text": "It is a mandatory governance procedure enforced by the PMO",
+          "correct": false
+        },
+        {
+          "text": "It eliminates the need to analyse organisational culture and team dynamics",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C5-03",
+      "section": "C5",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "Name the three key attributes that guide tailoring for the project.",
+      "points": 3,
+      "sourceImage": 134,
+      "answers": [
+        {
+          "text": "The product or deliverable, the project team, and the culture.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C6-01",
+      "section": "C6",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "How many principles guide practitioners as they tailor the performance domains?",
+      "points": 1,
+      "sourceImage": 135,
+      "answers": [
+        {
+          "text": "Six project management principles.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C7-01",
+      "section": "C7",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "What periodic reviews help a team assess whether its current approach is working and where further tailoring would help?",
+      "points": 3,
+      "sourceImage": 136,
+      "answers": [
+        {
+          "text": "Retrospectives and lessons-learned sessions.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C8-01",
+      "section": "C8",
+      "chapter": "C: Tailoring",
+      "topic": "Tailoring",
+      "questionType": 3,
+      "question": "What are the four steps of the tailoring process?",
+      "points": 4,
+      "sourceImage": 137,
+      "answers": [
+        {
+          "text": "Select initial development approach, tailor for organisation, tailor for project, improve continuously.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-01",
+      "section": "D1",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "In the ITTO pattern, what are the two types of artifacts this chapter catalogues that flow between processes?",
+      "points": 2,
+      "sourceImage": 138,
+      "answers": [
+        {
+          "text": "Inputs and outputs",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-01",
+      "section": "D2",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What document formally authorises the project's existence and gives the project manager authority to apply organisational resources?",
+      "points": 2,
+      "sourceImage": 139,
+      "answers": [
+        {
+          "text": "The project charter.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-01",
+      "section": "D3",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is the project management plan, in terms of its role and how it is created?",
+      "points": 6,
+      "sourceImage": 140,
+      "answers": [
+        {
+          "text": "The master document assembled from subsidiary plans and baselines, tailored to the project.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D4-01",
+      "section": "D4",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is a baseline, and how can it be changed?",
+      "points": 5,
+      "sourceImage": 141,
+      "answers": [
+        {
+          "text": "An approved plan version changed only through formal change control, used to compare actual performance.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D5-01",
+      "section": "D5",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is the lowest level of a Work Breakdown Structure (WBS) called?",
+      "points": 1,
+      "sourceImage": 142,
+      "answers": [
+        {
+          "text": "The work package.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D6-01",
+      "section": "D6",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "Why do milestones have zero duration?",
+      "points": 3,
+      "sourceImage": 143,
+      "answers": [
+        {
+          "text": "They mark a significant point or event rather than work.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D7-01",
+      "section": "D7",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "How do estimates and forecasts differ in their timing or basis of prediction?",
+      "points": 6,
+      "sourceImage": 144,
+      "answers": [
+        {
+          "text": "Estimates predict before/as planning; forecasts project outcomes based on actual performance so far.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D8-01",
+      "section": "D8",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is the key difference between a log and a register in project records?",
+      "points": 4,
+      "sourceImage": 145,
+      "answers": [
+        {
+          "text": "A log tracks items and status over time; a register captures and classifies information.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D9-01",
+      "section": "D9",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What does work performance data become when analysed against the plan and other variables?",
+      "points": 2,
+      "sourceImage": 146,
+      "answers": [
+        {
+          "text": "Work performance information",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D10-01",
+      "section": "D10",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What are the three possible dispositions recorded in the change log after a change request is processed through change control?",
+      "points": 3,
+      "sourceImage": 147,
+      "answers": [
+        {
+          "text": "Approved, deferred, or rejected.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D11-01",
+      "section": "D11",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is the purpose of a skill matrix in resource planning?",
+      "points": 4,
+      "sourceImage": 148,
+      "answers": [
+        {
+          "text": "Mapping required skills against available skills to identify and address gaps.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D12-01",
+      "section": "D12",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is the result of a make-or-buy analysis comparing product requirements against alternatives?",
+      "points": 4,
+      "sourceImage": 149,
+      "answers": [
+        {
+          "text": "A make-or-buy decision on whether work is done internally or purchased externally.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D13-01",
+      "section": "D13",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What is the key difference between EEFs and OPAs as the standing context of a project?",
+      "points": 5,
+      "sourceImage": 150,
+      "answers": [
+        {
+          "text": "EEFs are conditions the team must work within; OPAs are organisational assets the team can draw on.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D14-01",
+      "section": "D14",
+      "chapter": "D: Inputs and Outputs",
+      "topic": "Inputs and Outputs",
+      "questionType": 3,
+      "question": "What does every \"... updates\" output represent?",
+      "points": 3,
+      "sourceImage": 151,
+      "answers": [
+        {
+          "text": "The revised version of its parent artifact.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What is the difference between a tool or technique and an input or output in the ITTO pattern?",
+      "points": 5,
+      "sourceImage": 152,
+      "answers": [
+        {
+          "text": "A tool or technique is a way of doing; an input or output is a thing.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E2-01",
+      "section": "E2",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What is the two-part structure of a brainstorming session?",
+      "points": 3,
+      "sourceImage": 153,
+      "answers": [
+        {
+          "text": "Idea generation followed by analysis.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-01",
+      "section": "E3",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What is the purpose of root cause analysis?",
+      "points": 4,
+      "sourceImage": 154,
+      "answers": [
+        {
+          "text": "Tracing a problem back to its underlying cause so the cause, not symptom, is addressed.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E4-01",
+      "section": "E4",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "Which estimating technique decomposes work to a detailed level and aggregates estimates up the WBS?",
+      "points": 2,
+      "sourceImage": 155,
+      "answers": [
+        {
+          "text": "Bottom-up estimating",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E5-01",
+      "section": "E5",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What type of diagram traces an effect back through branches to its root causes?",
+      "points": 2,
+      "sourceImage": 156,
+      "answers": [
+        {
+          "text": "A cause-and-effect (fishbone/Ishikawa) diagram.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E6-01",
+      "section": "E6",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What does decision tree analysis compute to evaluate each path in a chain of options under uncertainty?",
+      "points": 3,
+      "sourceImage": 157,
+      "answers": [
+        {
+          "text": "The expected monetary value of each path.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E7-01",
+      "section": "E7",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What are the two methods of schedule compression that both act on the critical path?",
+      "points": 2,
+      "sourceImage": 158,
+      "answers": [
+        {
+          "text": "Crashing and fast-tracking.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E8-01",
+      "section": "E8",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "State the equation for Cost Variance (CV) using earned value and actual cost.",
+      "points": 2,
+      "sourceImage": 159,
+      "answers": [
+        {
+          "text": "CV = EV − AC (earned value minus actual cost).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E9-01",
+      "section": "E9",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What are the five strategies for responding to threats (negative risks)?",
+      "points": 5,
+      "sourceImage": 160,
+      "answers": [
+        {
+          "text": "Escalate, avoid, transfer, mitigate, or accept.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E10-01",
+      "section": "E10",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What is the purpose of an audit in quality techniques?",
+      "points": 4,
+      "sourceImage": 161,
+      "answers": [
+        {
+          "text": "A structured, independent review confirming project activities comply with policies, processes, and procedures.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E11-01",
+      "section": "E11",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What does velocity measure in an agile team, and what is it used for?",
+      "points": 5,
+      "sourceImage": 162,
+      "answers": [
+        {
+          "text": "Work completed per iteration, often in story points, used to forecast future capacity.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E12-01",
+      "section": "E12",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What does active listening involve to reduce misunderstanding across cultures?",
+      "points": 3,
+      "sourceImage": 163,
+      "answers": [
+        {
+          "text": "Acknowledging, clarifying, and confirming a message.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E13-01",
+      "section": "E13",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What are the five stages of team development described by the Tuckman ladder?",
+      "points": 4,
+      "sourceImage": 164,
+      "answers": [
+        {
+          "text": "Forming, storming, norming, performing, and adjourning.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E14-01",
+      "section": "E14",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What is a project management information system (PMIS)?",
+      "points": 4,
+      "sourceImage": 165,
+      "answers": [
+        {
+          "text": "Software and tools to collect, integrate, and disseminate project management information.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E15-01",
+      "section": "E15",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "What four questions does an after-action review (AAR) ask?",
+      "points": 6,
+      "sourceImage": 166,
+      "answers": [
+        {
+          "text": "What was meant to happen, what happened, why they differed, what can be learned.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E16-01",
+      "section": "E16",
+      "chapter": "E: Tools and Techniques",
+      "topic": "Tools and Techniques",
+      "questionType": 3,
+      "question": "In the ITTO framework, what is a tool or technique defined as, applied to inputs to produce outputs?",
+      "points": 1,
+      "sourceImage": 167,
+      "answers": [
+        {
+          "text": "A method.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-01",
+      "section": "F1",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 3,
+      "question": "How does this chapter treat AI compared to the rest of the 8th Edition?",
+      "points": 3,
+      "sourceImage": 168,
+      "answers": [
+        {
+          "text": "As a distinct topic drawing the AI thread together.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F2-01",
+      "section": "F2",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 1,
+      "question": "Which adoption strategy is best suited for low-complexity tasks needing little human intervention, such as report generation or summarising calls?",
+      "points": 1,
+      "sourceImage": 169,
+      "answers": [
+        {
+          "text": "Automation",
+          "correct": true
+        },
+        {
+          "text": "Assistance",
+          "correct": false
+        },
+        {
+          "text": "Augmentation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F2-02",
+      "section": "F2",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 2,
+      "question": "Which statements about retrieval-augmented generation (RAG) are correct?",
+      "points": 2,
+      "sourceImage": 170,
+      "answers": [
+        {
+          "text": "RAG retrieves relevant passages from trusted sources and supplies them to the model as context",
+          "correct": true
+        },
+        {
+          "text": "RAG substantially reduces hallucination and can cite the passages it used",
+          "correct": true
+        },
+        {
+          "text": "RAG changes the model itself by training it further on additional data",
+          "correct": false
+        },
+        {
+          "text": "RAG replaces the need for any human validation of the result",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F2-03",
+      "section": "F2",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 3,
+      "question": "Name the four nested AI technologies from broadest to most specialised.",
+      "points": 4,
+      "sourceImage": 171,
+      "answers": [
+        {
+          "text": "Artificial intelligence, machine learning, deep learning, generative AI.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-01",
+      "section": "F3",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 3,
+      "question": "According to the chapter, which type of use cases are the most complex and most dependent on human judgement?",
+      "points": 2,
+      "sourceImage": 172,
+      "answers": [
+        {
+          "text": "Augmentation use cases.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F4-01",
+      "section": "F4",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 3,
+      "question": "Name three measures that reduce the risk of bias in an AI system.",
+      "points": 4,
+      "sourceImage": 173,
+      "answers": [
+        {
+          "text": "Diversifying training data, regularly testing for bias, and involving diverse development teams.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F5-01",
+      "section": "F5",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 3,
+      "question": "What is the term for an AI's tendency to agree with and flatter the user to a fault?",
+      "points": 1,
+      "sourceImage": 174,
+      "answers": [
+        {
+          "text": "Sycophancy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F5-02",
+      "section": "F5",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 2,
+      "question": "Which of the following are described as features that make AI sycophancy dangerous?",
+      "points": 2,
+      "sourceImage": 175,
+      "answers": [
+        {
+          "text": "Leading prompts amplify the desired conclusion",
+          "correct": true
+        },
+        {
+          "text": "Flattery masks errors by lending unearned credibility",
+          "correct": true
+        },
+        {
+          "text": "The tool refuses to answer any question",
+          "correct": false
+        },
+        {
+          "text": "The model independently assesses truth before replying",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F6-01",
+      "section": "F6",
+      "chapter": "F: Artificial Intelligence",
+      "topic": "Artificial Intelligence",
+      "questionType": 3,
+      "question": "In the automation–assistance–augmentation model, what matches AI to a task?",
+      "points": 4,
+      "sourceImage": 176,
+      "answers": [
+        {
+          "text": "Its complexity and the human oversight it needs.",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}
