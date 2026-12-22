@@ -1,4 +1,6 @@
 let currentSubject = '';
+let currentLang = '';
+let currentFile = 'questions.json';
 let targetScrollId = '';
 let isDirty = false;
 
@@ -6,14 +8,17 @@ function initEditor() {
     const params = new URLSearchParams(window.location.search);
     currentSubject = params.get('subject');
     targetScrollId = params.get('scrollId');
+    currentLang = params.get('lang') || '';
     
     if (!currentSubject) {
         document.getElementById('editor-subject-title').textContent = 'Error: No subject specified';
         return;
     }
     
-    document.getElementById('editor-subject-title').textContent = `Editing: questions/${currentSubject}/questions.json`;
-    loadJsonFile();
+    initFileName().then(() => {
+        document.getElementById('editor-subject-title').textContent = `Editing: questions/${currentSubject}/${currentFile}`;
+        loadJsonFile();
+    });
     
     const textarea = document.getElementById('json-textarea');
     textarea.addEventListener('input', () => {
@@ -21,6 +26,17 @@ function initEditor() {
         updateHighlighting();
     });
     textarea.addEventListener('scroll', syncScroll);
+}
+
+// Same rule as the quiz: the subject's first language is questions.json, others questions.<lang>.json.
+async function initFileName() {
+    if (!currentLang) return;
+    try {
+        const subjects = await (await fetch('questions/subjects.json')).json();
+        const sub = subjects.find((s) => s.folder === currentSubject);
+        const langs = (sub && sub.languages) || [];
+        if (langs.length > 0 && currentLang !== langs[0]) currentFile = `questions.${currentLang}.json`;
+    } catch (e) {}
 }
 
 async function loadJsonFile() {
@@ -35,7 +51,7 @@ async function loadJsonFile() {
             }
         }
 
-        const path = `questions/${currentSubject}/questions.json`;
+        const path = `questions/${currentSubject}/${currentFile}`;
         const res = await fetch(path);
 
         if (!res.ok) throw new Error('File not found');
@@ -53,7 +69,7 @@ async function loadJsonFile() {
         updateHighlighting();
         scrollToTarget();
     } catch (error) {
-        alert('Could not load questions.json for this subject.');
+        alert(`Could not load ${currentFile} for this subject.`);
     }
 }
 
@@ -149,7 +165,7 @@ document.getElementById('download-btn').addEventListener('click', () => {
         const a = document.createElement('a');
         
         a.href = URL.createObjectURL(blob);
-        a.download = 'questions.json';
+        a.download = currentFile;
         
         document.body.appendChild(a);
         a.click();

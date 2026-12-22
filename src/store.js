@@ -1,4 +1,5 @@
 export const store = {
+    subjects: [],
     allQuestions: [],
     filteredQuestions: [],
     incorrectQuestions: [],

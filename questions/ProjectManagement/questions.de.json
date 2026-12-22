@@ -1,0 +1,3732 @@
+{
+  "title": "Projektmanagement – Quizfragen",
+  "language": "de",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 176,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie charakterisiert Der Standard für Projektmanagement das Projektmanagement?",
+      "points": 1,
+      "sourceImage": 1,
+      "answers": [
+        {
+          "text": "Als strategische Organisationskompetenz statt als rein operative Disziplin",
+          "correct": true
+        },
+        {
+          "text": "Als eine rein operative Disziplin, die auf Terminplanung beschränkt ist",
+          "correct": false
+        },
+        {
+          "text": "Als eine Methodologie, die ausschließlich in der Technologiebranche angewandt wird",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Laut dem Kapitel, was können KI-gesteuerte Lösungen verantwortungsvoll im Projektmanagement erreichen?",
+      "points": 2,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "Große Datenmengen analysieren, um umsetzbare Erkenntnisse zu liefern",
+          "correct": true
+        },
+        {
+          "text": "Risiken vorhersagen und optimale Handlungsoptionen empfehlen",
+          "correct": true
+        },
+        {
+          "text": "Die Notwendigkeit menschlicher Überwachung ausschließen",
+          "correct": false
+        },
+        {
+          "text": "Den Projekterfolg unabhängig von der Eingangsqualität garantieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Nennen Sie zwei globale Herausforderungen, die die Projektmanagement-Landschaft verändern.",
+      "points": 3,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "Klimawandel, Ressourcenbeschränkungen, geopolitische Instabilität oder wachsende Ungleichheiten (je zwei)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was bietet der Standard in zwei Punkten, die ihn branchen- und methodologieübergreifend anwendbar machen?",
+      "points": 4,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "Eine gemeinsame Sprache und ein flexibles (grundlegendes) Rahmenwerk.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "section": "A2",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Definieren Sie ein „Projekt“ wie in den Schlüsselbegriffen der PMBOK 8. Ausgabe beschrieben.",
+      "points": 5,
+      "sourceImage": 5,
+      "answers": [
+        {
+          "text": "Eine zeitlich befristete Initiative in einem einzigartigen Kontext, die unternommen wird, um Wert zu schaffen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-01",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Was sind die drei Hauptmerkmale, die Projekte unterscheiden?",
+      "points": 1,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Zeitlich befristet, einzigartiger Kontext und wertschöpfend",
+          "correct": true
+        },
+        {
+          "text": "Dauerhaft, standardisiert und kostenorientiert",
+          "correct": false
+        },
+        {
+          "text": "Wiederkehrend, fortlaufend und ressourcenneutral",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-02",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden Gründe führen zum Abschluss eines Projekts?",
+      "points": 2,
+      "sourceImage": 7,
+      "answers": [
+        {
+          "text": "Projektziele wurden erreicht",
+          "correct": true
+        },
+        {
+          "text": "Ressourcen sind erschöpft oder nicht verfügbar",
+          "correct": true
+        },
+        {
+          "text": "Das Lieferergebnis dient weiterhin der Organisation",
+          "correct": false
+        },
+        {
+          "text": "Operationen werden wiederkehrend und fortlaufend",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-03",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Welcher Begriff beschreibt die fortlaufende, wiederkehrende Herstellung von Produkten und Dienstleistungen, die Eingaben in Ausgaben verwandelt?",
+      "points": 1,
+      "sourceImage": 8,
+      "answers": [
+        {
+          "text": "Betriebsmanagement",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-04",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Was ist ein Portfolio?",
+      "points": 1,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "Eine Sammlung von Programmen, Projekten und Betriebsaktivitäten, die als Gruppe verwaltet werden, um den Wert zu maximieren",
+          "correct": true
+        },
+        {
+          "text": "Eine einzelne temporäre Initiative mit definiertem Anfang und Ende",
+          "correct": false
+        },
+        {
+          "text": "Ein wiederkehrender Prozess, der Eingaben in Ausgaben transformiert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-05",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Aussagen über Programme sind korrekt?",
+      "points": 2,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Programme gruppieren verwandte Projekte, die koordiniert verwaltet werden, um Vorteile zu erzielen, die einzeln nicht verfügbar sind",
+          "correct": true
+        },
+        {
+          "text": "Programme treiben bedeutende organisatorische Veränderungen voran, indem sie Projekte strategisch ausrichten",
+          "correct": true
+        },
+        {
+          "text": "Programme sind temporäre Initiativen ohne Beziehung zu Projekten",
+          "correct": false
+        },
+        {
+          "text": "Programme konzentrieren sich nur auf wiederkehrende operative Aufgaben",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-06",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was bietet Organisationssteuerung, um strategische und operative Ziele zu erreichen?",
+      "points": 4,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "Gesamtrichtung und Kontrolle durch Richtlinien, Prozesse, Verfahrensweisen und Entscheidungen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A3-07",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie treiben Projekte Organisationsveränderungen voran?",
+      "points": 1,
+      "sourceImage": 12,
+      "answers": [
+        {
+          "text": "Indem sie eine Organisation von einem aktuellen Zustand zu einem gewünschten zukünftigen Zustand bewegen",
+          "correct": true
+        },
+        {
+          "text": "Indem sie fortlaufende wiederkehrende Betriebsabläufe unbegrenzt aufrechterhalten",
+          "correct": false
+        },
+        {
+          "text": "Indem sie den Bedarf an Steuerungsrahmenwerken beseitigen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A3-08",
+      "section": "A3",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Warum sollten Betriebsteams frühzeitig in die Projektplanung eingebunden werden?",
+      "points": 5,
+      "sourceImage": 13,
+      "answers": [
+        {
+          "text": "Es beeinflusst den langfristigen Projekterfolg und die Nachhaltigkeit erheblich",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-01",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Wie wird geschäftlicher Wert im Kontext der Wertlieferung definiert?",
+      "points": 4,
+      "sourceImage": 14,
+      "answers": [
+        {
+          "text": "Ein netto quantifizierbarer Nutzen, materiell oder immateriell, der zur Gesundheit und zum Wohlbefinden der Organisation beiträgt.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-02",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Was dient im Wertlieferungssystem als zentraler Rahmen, der Strategie mit der Ausführung verbindet?",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "Portfoliomanagement",
+          "correct": true
+        },
+        {
+          "text": "Betriebsführung",
+          "correct": false
+        },
+        {
+          "text": "Produktentwicklung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-03",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden sind Beispiele für greifbare Elemente des geschäftlichen Werts?",
+      "points": 2,
+      "sourceImage": 16,
+      "answers": [
+        {
+          "text": "Geldwerte Vermögenswerte",
+          "correct": true
+        },
+        {
+          "text": "Markenerkennung",
+          "correct": false
+        },
+        {
+          "text": "Marktanteil",
+          "correct": true
+        },
+        {
+          "text": "Geschäftswert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-04",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche zwei Dimensionen sind erforderlich, um den Projekterfolg zu bewerten?",
+      "points": 2,
+      "sourceImage": 17,
+      "answers": [
+        {
+          "text": "Erfolg des Projektergebnisses",
+          "correct": true
+        },
+        {
+          "text": "Stakeholder-Zufriedenheitsumfragen",
+          "correct": false
+        },
+        {
+          "text": "Projektmanagementprozesserfolg",
+          "correct": true
+        },
+        {
+          "text": "Wettbewerber-Benchmarking",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-05",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welcher Begriff beschreibt die negativen Folgen oder Verluste, die Ergebnisse verursachen können?",
+      "points": 1,
+      "sourceImage": 18,
+      "answers": [
+        {
+          "text": "Defizite",
+          "correct": false
+        },
+        {
+          "text": "Nachteile",
+          "correct": true
+        },
+        {
+          "text": "Fehlmengen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-06",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Warum gilt das Sydney Opera House trotz seines Erfolgs als Projektmanagementmisserfolg?",
+      "points": 6,
+      "sourceImage": 19,
+      "answers": [
+        {
+          "text": "Es überschritt Budget und Zeitplan erheblich und kostete 102 Mio. AUS$ über 14 Jahre.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A4-07",
+      "section": "A4",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden Möglichkeiten führen dazu, dass Projekte erwartete Wertschwellen erreichen oder übertreffen?",
+      "points": 2,
+      "sourceImage": 20,
+      "answers": [
+        {
+          "text": "Neue Produkte entwickeln, die Kundenbedürfnisse erfüllen",
+          "correct": true
+        },
+        {
+          "text": "Beteiligung aller Stakeholder reduzieren",
+          "correct": false
+        },
+        {
+          "text": "Organisationsübergänge zu gewünschten Zukunftszuständen ermöglichen",
+          "correct": true
+        },
+        {
+          "text": "Leistungsgrundlagen eliminieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-01",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Was sind die zwei Haupteinflusskategorien der Projektumgebung?",
+      "points": 1,
+      "sourceImage": 21,
+      "answers": [
+        {
+          "text": "Unternehmensumweltfaktoren (EEFs) und Organisationsprozessvermögen (OPAs)",
+          "correct": true
+        },
+        {
+          "text": "Interne und externe Stakeholder",
+          "correct": false
+        },
+        {
+          "text": "Pläne und Prozesse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-02",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden werden als interne Organisations-EEFs klassifiziert?",
+      "points": 2,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "Infrastruktur",
+          "correct": true
+        },
+        {
+          "text": "Mitarbeiterfähigkeit",
+          "correct": true
+        },
+        {
+          "text": "Rechtliche Beschränkungen",
+          "correct": false
+        },
+        {
+          "text": "Marktbedingungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-03",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden gelten als externe organisationsbezogene EEFs?",
+      "points": 2,
+      "sourceImage": 23,
+      "answers": [
+        {
+          "text": "Marktbedingungen",
+          "correct": true
+        },
+        {
+          "text": "Regierungs-/Branchenstandards",
+          "correct": true
+        },
+        {
+          "text": "Ressourcenverfügbarkeit",
+          "correct": false
+        },
+        {
+          "text": "Informationstechnologiesysteme",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-04",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Woher stammen Organisationsprozessvermögen (OPAs)?",
+      "points": 1,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "Intern in der Organisation",
+          "correct": true
+        },
+        {
+          "text": "Außerhalb des Unternehmens",
+          "correct": false
+        },
+        {
+          "text": "Externe Regulierungsbehörden",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-05",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Wer etabliert typischerweise Organisationsprozessvermögen außerhalb des Projekts?",
+      "points": 2,
+      "sourceImage": 25,
+      "answers": [
+        {
+          "text": "Das PMO oder Funktionen außerhalb des Projekts.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-06",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden sind Beispiele für Organisationsprozessvermögen?",
+      "points": 2,
+      "sourceImage": 26,
+      "answers": [
+        {
+          "text": "Änderungssteuerungsverfahren",
+          "correct": true
+        },
+        {
+          "text": "Anpassungsrichtlinien und Kriterien für Standardprozesse",
+          "correct": true
+        },
+        {
+          "text": "Wechselkurse",
+          "correct": false
+        },
+        {
+          "text": "Wetterbedingungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-07",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "In einer funktionalen (zentralisierten) Struktur, wo liegt typischerweise die Autorität?",
+      "points": 1,
+      "sourceImage": 27,
+      "answers": [
+        {
+          "text": "Bei funktionalen Managern",
+          "correct": true
+        },
+        {
+          "text": "Mit dem Projektleiter",
+          "correct": false
+        },
+        {
+          "text": "Mit dem Projektteam",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-08",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Organisationsstrukturen geben dem Projektleiter hohe oder nahezu vollständige Autorität?",
+      "points": 2,
+      "sourceImage": 28,
+      "answers": [
+        {
+          "text": "Projektorientiert (Komposit, Hybrid)",
+          "correct": true
+        },
+        {
+          "text": "Matrix—Stark (mäßig bis hoch)",
+          "correct": true
+        },
+        {
+          "text": "Funktional (zentralisiert)",
+          "correct": false
+        },
+        {
+          "text": "Schwache Matrix",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-09",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welche Struktur ermöglicht die schnellste Entscheidungsfindung, kann aber an spezialisierter Expertise mangeln?",
+      "points": 1,
+      "sourceImage": 29,
+      "answers": [
+        {
+          "text": "Organisch oder Einfach",
+          "correct": true
+        },
+        {
+          "text": "Matrix",
+          "correct": false
+        },
+        {
+          "text": "Funktional",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-10",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "In einer schwachen Matrixstruktur, wie hoch ist die Autoritätsebene des Projektmanagers?",
+      "points": 1,
+      "sourceImage": 30,
+      "answers": [
+        {
+          "text": "Gering.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-11",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Variablen beeinflussen maßgeblich die Auswahl der optimalen Organisationsstruktur?",
+      "points": 2,
+      "sourceImage": 31,
+      "answers": [
+        {
+          "text": "Organisationsgröße",
+          "correct": true
+        },
+        {
+          "text": "Projektkomplexität",
+          "correct": true
+        },
+        {
+          "text": "Wechselkurse",
+          "correct": false
+        },
+        {
+          "text": "Wetterbedingungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-12",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welche Strukturart ist bei Remotearbeit und globalen Teams zunehmend verbreitet?",
+      "points": 1,
+      "sourceImage": 32,
+      "answers": [
+        {
+          "text": "Virtuelle/Netzwerkstruktur",
+          "correct": true
+        },
+        {
+          "text": "Funktional",
+          "correct": false
+        },
+        {
+          "text": "Multidivisional",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A5-13",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Nennen Sie eine Fähigkeit, die Projektmanager in funktionalen oder schwachen Matrixstrukturen entwickeln müssen.",
+      "points": 2,
+      "sourceImage": 33,
+      "answers": [
+        {
+          "text": "Einfluss- und Verhandlungsfähigkeiten.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A5-14",
+      "section": "A5",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Gibt es laut Text eine einzige beste Organisationsstruktur für alle Organisationen?",
+      "points": 3,
+      "sourceImage": 34,
+      "answers": [
+        {
+          "text": "Nein; Strukturen müssen an Organisationsvariablen und Projektbedürfnisse angepasst werden.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A6-01",
+      "section": "A6",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was sind die vier Phasen des Produktlebenszyklus von der Einführung bis zur Ausmusterung?",
+      "points": 4,
+      "sourceImage": 35,
+      "answers": [
+        {
+          "text": "Einführung, Wachstum, Reife und Ausmusterung.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A6-02",
+      "section": "A6",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Aussagen beschreiben die Rollen, die Projekt- und Produktmanagement überbrücken, korrekt?",
+      "points": 2,
+      "sourceImage": 36,
+      "answers": [
+        {
+          "text": "Product Owner pflegen und priorisieren Produkt-Backlogs für die wertvolle Bereitstellung von Funktionen",
+          "correct": true
+        },
+        {
+          "text": "Business-Analysten erheben und dokumentieren Anforderungen, um den Umfang an den Geschäftsbedürfnissen auszurichten",
+          "correct": true
+        },
+        {
+          "text": "Product-Owner verteilen Ressourcen über Produktlinien innerhalb von Portfoliogrenzen",
+          "correct": false
+        },
+        {
+          "text": "Business-Analysten initiieren einzelne Projekte für die Portfoliosteuerung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A6-03",
+      "section": "A6",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Was stellt das Produktmanagement primär für ein Produkt bereit?",
+      "points": 1,
+      "sourceImage": 37,
+      "answers": [
+        {
+          "text": "Die Vision und Strategie für das Produkt",
+          "correct": true
+        },
+        {
+          "text": "Die Ausführung von Abhängigkeiten und Ressourcen",
+          "correct": false
+        },
+        {
+          "text": "Die Dokumentation detaillierter Anforderungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-01",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Laut dem Kapitel, was treiben Funktionen in der Projektlieferung an, anstatt starrer Titel?",
+      "points": 1,
+      "sourceImage": 38,
+      "answers": [
+        {
+          "text": "Die Merkmale der Projektarbeit selbst",
+          "correct": true
+        },
+        {
+          "text": "Formale Berufstitel und Hierarchie",
+          "correct": false
+        },
+        {
+          "text": "Organisatorische Gehaltsstufen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-02",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden sind Beispiele für Rollen, die die Funktion „Überwachung & Koordination“ ausüben?",
+      "points": 2,
+      "sourceImage": 39,
+      "answers": [
+        {
+          "text": "Projektleiter",
+          "correct": true
+        },
+        {
+          "text": "Scrum-Master",
+          "correct": true
+        },
+        {
+          "text": "Endanwender",
+          "correct": false
+        },
+        {
+          "text": "Aufsichtsbehörden",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-03",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Wie viele Funktionen müssen zusammen effektiv ausgeführt werden für erfolgreiche Projekte?",
+      "points": 1,
+      "sourceImage": 40,
+      "answers": [
+        {
+          "text": "Sieben",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-04",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welcher Koordinationsansatz beinhaltet, dass Teammitglieder sich selbst organisieren, wie bei adaptiven Ansätzen?",
+      "points": 1,
+      "sourceImage": 41,
+      "answers": [
+        {
+          "text": "Zentralisierte Koordination",
+          "correct": false
+        },
+        {
+          "text": "Dezentralisierte Koordination",
+          "correct": true
+        },
+        {
+          "text": "Prädiktive Koordination",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-05",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Rollen übernehmen Entscheidungsführung außerhalb der Autorität und Macht des Projektmanagementteams?",
+      "points": 2,
+      "sourceImage": 42,
+      "answers": [
+        {
+          "text": "Der Projektsponsor",
+          "correct": true
+        },
+        {
+          "text": "Der Kunde oder Produkteigentümer",
+          "correct": true
+        },
+        {
+          "text": "Die Projektteammitglieder",
+          "correct": false
+        },
+        {
+          "text": "Endanwender",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-06",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Wer wird von der ausführenden Organisation beauftragt, das Team zu führen, das für das Erreichen der Projektziele verantwortlich ist?",
+      "points": 2,
+      "sourceImage": 43,
+      "answers": [
+        {
+          "text": "Der Projektleiter",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-07",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Die Funktion „Ressourcen bereitstellen“ sichert und weist welche der folgenden zu?",
+      "points": 1,
+      "sourceImage": 44,
+      "answers": [
+        {
+          "text": "Finanzierung, physische Ressourcen, Personal und Befugnis",
+          "correct": true
+        },
+        {
+          "text": "Rückkopplungsschleifen und Konsens",
+          "correct": false
+        },
+        {
+          "text": "Nur spezialisierte technische Vision",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-08",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Kompetenzen sollten Mitglieder des Projektmanagementteams laut dem Kapitel besitzen?",
+      "points": 2,
+      "sourceImage": 45,
+      "answers": [
+        {
+          "text": "Emotionale Intelligenz und Konfliktlösung",
+          "correct": true
+        },
+        {
+          "text": "Strategisches Denken und Anwendung des Organisationskontexts",
+          "correct": true
+        },
+        {
+          "text": "Vermeidung von Stakeholdereinbindung",
+          "correct": false
+        },
+        {
+          "text": "Starre Einhaltung von Berufsbezeichnungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A7-09",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Nennen Sie zwei Ziele der kontinuierlichen Dialogführung mit Endnutzern und Stakeholdern.",
+      "points": 4,
+      "sourceImage": 46,
+      "answers": [
+        {
+          "text": "Feedback erfassen und integrieren, gegenseitige Ausrichtung sicherstellen und Glaubwürdigkeit aufbauen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A7-10",
+      "section": "A7",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was trägt die Funktion „Expertise anwenden“ zu einem Projekt bei?",
+      "points": 5,
+      "sourceImage": 47,
+      "answers": [
+        {
+          "text": "Spezielles Wissen, Vision und Fähigkeiten, Erkennen von Unwahrscheinlichkeiten und blinden Flecken zur Beschleunigung des Fortschritts.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-01",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie viele Projektmanagementprinzipien definiert die PMBOK 8. Ausgabe?",
+      "points": 1,
+      "sourceImage": 48,
+      "answers": [
+        {
+          "text": "Sechs",
+          "correct": true
+        },
+        {
+          "text": "Zwölf",
+          "correct": false
+        },
+        {
+          "text": "Drei",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-02",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Aus wie vielen Prinzipien der vorherigen Ausgaben wurden die Prinzipien der PMBOK 8. Ausgabe verfeinert?",
+      "points": 1,
+      "sourceImage": 49,
+      "answers": [
+        {
+          "text": "Sechs",
+          "correct": false
+        },
+        {
+          "text": "Zwölf",
+          "correct": true
+        },
+        {
+          "text": "Achtzehn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-03",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Laut dem Kapitel, welche drei integrierten Dimensionen bilden die Projektmanagementeinstellung?",
+      "points": 2,
+      "sourceImage": 50,
+      "answers": [
+        {
+          "text": "Proaktiv",
+          "correct": true
+        },
+        {
+          "text": "Wertorientiert",
+          "correct": true
+        },
+        {
+          "text": "Hierarchisch",
+          "correct": false
+        },
+        {
+          "text": "Präskriptiv",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-04",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Welcher Begriff wird manchmal verwendet, um die für die Strategieumsetzung und die Steuerung von Veränderungen fundamentale Projektmanagementeinstellung zu beschreiben?",
+      "points": 1,
+      "sourceImage": 51,
+      "answers": [
+        {
+          "text": "Wachstumseinstellung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-05",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche zwei Prinzipien integriert die proaktive Einstellungsdimension?",
+      "points": 2,
+      "sourceImage": 52,
+      "answers": [
+        {
+          "text": "Eine ganzheitliche Sichtweise annehmen",
+          "correct": true
+        },
+        {
+          "text": "Qualität in Prozesse und Lieferergebnisse einbetten",
+          "correct": true
+        },
+        {
+          "text": "Auf Wert fokussieren",
+          "correct": false
+        },
+        {
+          "text": "Eine verantwortliche Führungskraft sein",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-06",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welche Dimension fokussiert auf Führungsverantwortlichkeit und die Entwicklung einer Hochleistungsteamkultur?",
+      "points": 1,
+      "sourceImage": 53,
+      "answers": [
+        {
+          "text": "Proaktiv",
+          "correct": false
+        },
+        {
+          "text": "Eigenverantwortung",
+          "correct": true
+        },
+        {
+          "text": "Wertorientiert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-07",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche zwei Prinzipien umfasst die wertorientierte Dimension?",
+      "points": 2,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Auf Wert fokussieren",
+          "correct": true
+        },
+        {
+          "text": "Nachhaltigkeit in alle Projektbereiche integrieren",
+          "correct": true
+        },
+        {
+          "text": "Eine ermächtigte Kultur aufbauen",
+          "correct": false
+        },
+        {
+          "text": "Eine ganzheitliche Sichtweise annehmen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-08",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Welche drei Elemente bilden die in der wertorientierten Dimension erwähnte „triple bottom line“?",
+      "points": 3,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "Menschen, Gewinn und Umwelt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-09",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Gemäß dem Prinzip Fokus auf Wert, was ist der ultimative Erfolgsindikator und Projekttreiber?",
+      "points": 1,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "Qualität",
+          "correct": false
+        },
+        {
+          "text": "Wert",
+          "correct": true
+        },
+        {
+          "text": "Zeitplan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-10",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Wie kann Wert gemäß dem Prinzip Fokus auf Wert ausgedrückt werden?",
+      "points": 2,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Finanziell durch ROI",
+          "correct": true
+        },
+        {
+          "text": "Qualitativ durch Erfahrungsberichte oder gesellschaftliche Vorteile",
+          "correct": true
+        },
+        {
+          "text": "Nur durch Anzahl der Lieferergebnisse",
+          "correct": false
+        },
+        {
+          "text": "Nur durch Einhaltung des Zeitplans",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-11",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Vervollständigen Sie das Qualitätsprinzip: „Qualität einbauen, nicht ______ einbauen.“",
+      "points": 1,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "inspizieren",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-12",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche zwei sind Schlüsselmerkmale eines verantwortlichen Führungskraft?",
+      "points": 2,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "Integrität",
+          "correct": true
+        },
+        {
+          "text": "Demut",
+          "correct": true
+        },
+        {
+          "text": "Geheimhaltung",
+          "correct": false
+        },
+        {
+          "text": "Unnachgiebigkeit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-13",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Das Prinzip der Nachhaltigkeitsintegration bezieht sich darauf, gegenwärtige Bedürfnisse zu erfüllen, ohne die Fähigkeit welcher Gruppe zu beeinträchtigen, ihre eigenen Bedürfnisse zu erfüllen?",
+      "points": 1,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "Zukünftige Generationen",
+          "correct": true
+        },
+        {
+          "text": "Aktuelle Aktionäre",
+          "correct": false
+        },
+        {
+          "text": "Projektsponsoren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-14",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche zwei sind Säulen der Triple-Bottom-Line für Nachhaltigkeit?",
+      "points": 2,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "Soziale Gerechtigkeit (Menschen)",
+          "correct": true
+        },
+        {
+          "text": "Umweltverantwortung (Planet)",
+          "correct": true
+        },
+        {
+          "text": "Technologischer Fortschritt",
+          "correct": false
+        },
+        {
+          "text": "Marktdominanz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-15",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Auf welcher Ebene beziehen sich Nachhaltigkeitsprinzipien auf tägliche Aktivitäten wie Materialauswahl und Abfallmanagement?",
+      "points": 1,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Taktische Ebene",
+          "correct": true
+        },
+        {
+          "text": "Operative Ebene",
+          "correct": false
+        },
+        {
+          "text": "Strategische Ebene",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-16",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "In welcher Projektphase sollten Nachhaltigkeitsziele in die Projektcharta und den Business Case aufgenommen werden?",
+      "points": 1,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Initiierungsprozess",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A8-17",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche zwei Projektrisiken entstehen, wenn Nachhaltigkeit nicht richtig integriert wird?",
+      "points": 2,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Priorisierung von Kosten über Umweltverantwortung",
+          "correct": true
+        },
+        {
+          "text": "Vernachlässigung der Auswirkungen auf die Gemeinschaft",
+          "correct": true
+        },
+        {
+          "text": "Übermäßige Einbindung der Stakeholder",
+          "correct": false
+        },
+        {
+          "text": "Überdokumentation der gewonnenen Erkenntnisse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-18",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie viele Projektmanagement-Leistungsbereiche beeinflusst das Prinzip der Nachhaltigkeitsintegration?",
+      "points": 1,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Fünf",
+          "correct": false
+        },
+        {
+          "text": "Sieben",
+          "correct": true
+        },
+        {
+          "text": "Drei",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A8-19",
+      "section": "A8",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Nennen Sie zwei der fünf Bereiche, die am Aufbau einer befähigten Kultur beteiligt sind.",
+      "points": 2,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "Vielfalt und Teamvereinbarungen (auch Prozessdefinition, Zwischenmenschliche Fähigkeiten, Organisationsbewusstsein)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-01",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was ist ein Projektlebenszyklus?",
+      "points": 4,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "Eine Reihe von Phasen, die die Entwicklung eines Projekts von der Einführung bis zur Stilllegung oder dem Abschluss darstellen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-02",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Was geschieht an Phasengrenzen, um den Fortschritt zu überprüfen und Go-/No-Go-Entscheidungen zu treffen?",
+      "points": 1,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Phasentoren",
+          "correct": true
+        },
+        {
+          "text": "Baselines",
+          "correct": false
+        },
+        {
+          "text": "Lieferergebnisse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-03",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Merkmale kennzeichnen prädiktive (plangeführte) Ansätze?",
+      "points": 2,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "Detaillierte Vorausplanung und feste Lieferergebnisse",
+          "correct": true
+        },
+        {
+          "text": "Geeignet für stabile, gut verstandene Anforderungen",
+          "correct": true
+        },
+        {
+          "text": "Iterative, zeitgesteuerte Zyklen mit regelmäßigem Feedback",
+          "correct": false
+        },
+        {
+          "text": "Anforderungen entwickeln sich durch kontinuierliches Stakeholder-Feedback",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-04",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welcher Entwicklungsansatz ist am besten für unsichere oder sich ändernde Anforderungen geeignet?",
+      "points": 1,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "Prädiktiv",
+          "correct": false
+        },
+        {
+          "text": "Adaptiv",
+          "correct": true
+        },
+        {
+          "text": "Basisliniengesteuert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-05",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Aussagen über hybride Ansätze sind korrekt?",
+      "points": 2,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "Sie kombinieren Elemente adaptiver und prädiktiver Methoden",
+          "correct": true
+        },
+        {
+          "text": "Sie ermöglichen Flexibilität bei gleichzeitiger Bewahrung der Kontrolle über vorhersehbare Aspekte",
+          "correct": true
+        },
+        {
+          "text": "Sie müssen währendgehend nur agile Iterationen verwenden",
+          "correct": false
+        },
+        {
+          "text": "Sie eliminieren die Notwendigkeit von Phasentoren vollständig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-06",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Nennen Sie die drei Hauptentwicklungsansätze.",
+      "points": 3,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "Prädiktiv, adaptiv und hybrid.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-07",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Laut dem Text, wann sind Risiko und Unsicherheit typischerweise am höchsten?",
+      "points": 1,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "Zu Projekt- oder Phasenbeginn",
+          "correct": true
+        },
+        {
+          "text": "Zur Projektmitte",
+          "correct": false
+        },
+        {
+          "text": "Am Projektende",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-08",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche sind mögliche Ergebnisse einer Phasentorüberprüfung?",
+      "points": 2,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "Zum nächsten Phase fortfahren",
+          "correct": true
+        },
+        {
+          "text": "Beenden Sie das Projekt oder die Phase",
+          "correct": true
+        },
+        {
+          "text": "Verdoppeln Sie automatisch das Budget",
+          "correct": false
+        },
+        {
+          "text": "Entfernen Sie alle Stakeholder",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-09",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welche auf Fluss basierende Planungsmethode wird als in einigen adaptiven Ansätzen verwendet genannt?",
+      "points": 1,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Kanban",
+          "correct": true
+        },
+        {
+          "text": "Gantt-Diagramme",
+          "correct": false
+        },
+        {
+          "text": "Kritischer Pfadmethode",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-10",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was unterscheidet eine Methode von einem Werkzeugkasten in agilen Kontexten?",
+      "points": 6,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "Eine Methode ist eine strukturierte Arbeitsweise; ein Werkzeugkasten sind flexibel eingesetzte Werkzeuge und Techniken.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-11",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche Faktoren deuten darauf hin, dass ein prädiktiver Ansatz optimal sein könnte?",
+      "points": 2,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Strenge Sicherheitsanforderungen, die eine vorausgehende Planung erfordern",
+          "correct": true
+        },
+        {
+          "text": "Bedeutende regulatorische Überwachung und Dokumentationsanforderungen",
+          "correct": true
+        },
+        {
+          "text": "Ein hoher Grad an Innovation ist erforderlich",
+          "correct": false
+        },
+        {
+          "text": "Ein sehr instabiler Leistungsumfang",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-12",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie wird im Beispiel des intelligenten Gebäudes der Bau der Gebäudestruktur gehandhabt?",
+      "points": 1,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "Prädiktiv mit festen Spezifikationen, Zeitplänen und Budgets",
+          "correct": true
+        },
+        {
+          "text": "Adaptiv mit iterativem Feedback",
+          "correct": false
+        },
+        {
+          "text": "Durch kontinuierliche Bereitstellung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-13",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Wie verändert sich bei adaptiven Ansätzen der Einfluss der Stakeholder auf den Leistungsumfang im Verlauf des Projekts?",
+      "points": 5,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "Stakeholder beteiligen sich aktiv durchgehend; der Einfluss ist zu Beginn am höchsten und nimmt mit dem Projektfortschritt ab.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A9-14",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie viele Ebenen von Hybridansätzen beschreibt das PMI Disciplined Agile Toolkit?",
+      "points": 1,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Zwei",
+          "correct": false
+        },
+        {
+          "text": "Drei",
+          "correct": true
+        },
+        {
+          "text": "Vier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-15",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche anerkannten Lieferrhythmen werden im Text erwähnt?",
+      "points": 2,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "Periodische Lieferung nach festem Zeitplan",
+          "correct": true
+        },
+        {
+          "text": "Kontinuierliche Lieferung von produktionsfertigen Inkrementen",
+          "correct": true
+        },
+        {
+          "text": "Zufällige Lieferung ohne Zeitplan",
+          "correct": false
+        },
+        {
+          "text": "Umgekehrte Lieferung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-16",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welche Teamgröße empfehlen einige adaptive Rahmenwerke?",
+      "points": 1,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "Ein bis zwei Mitglieder",
+          "correct": false
+        },
+        {
+          "text": "Drei bis neun Mitglieder",
+          "correct": true
+        },
+        {
+          "text": "Zehn bis zwanzig Mitglieder",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A9-17",
+      "section": "A9",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Warum wird kein einzelner Entwicklungsansatz als universell überlegen angesehen?",
+      "points": 7,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Weil Praktiker den Ansatz an den Projektkontext anpassen müssen, um Flexibilität und Kontrolle auszubalancieren und so den Wert zu maximieren.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A10-01",
+      "section": "A10",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Wie viele Projektmanagement-Fokusbereiche stellt die PMBOK 8. Ausgabe vor?",
+      "points": 1,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Fünf",
+          "correct": true
+        },
+        {
+          "text": "Vier",
+          "correct": false
+        },
+        {
+          "text": "Sieben",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-02",
+      "section": "A10",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 2,
+      "question": "Welche der folgenden sind Schlüsselaktivitäten des Fokusbereichs Initiierung?",
+      "points": 2,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "Projektbeauftragung",
+          "correct": true
+        },
+        {
+          "text": "Erste Stakeholder-Identifikation",
+          "correct": true
+        },
+        {
+          "text": "Terminplanerstellung",
+          "correct": false
+        },
+        {
+          "text": "Erfassung von Erfahrungswerten",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-03",
+      "section": "A10",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 1,
+      "question": "Welcher Fokusbereich umfasst das Einholen der formalen Abnahme von Lieferergebnissen und das Archivieren von Projektinformationen?",
+      "points": 1,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "Ausführung",
+          "correct": false
+        },
+        {
+          "text": "Abschluss",
+          "correct": true
+        },
+        {
+          "text": "Planung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A10-04",
+      "section": "A10",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Was sind Geschäftsdokumente im Zusammenhang mit einem Projekt?",
+      "points": 4,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Dokumente, die außerhalb des Projekts entstehen und als Eingaben verwendet werden, wie der Business Case und der Nutzenmanagementplan.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A11-01",
+      "section": "A11",
+      "chapter": "A: Der Standard für Projektmanagement",
+      "topic": "Der Standard für Projektmanagement",
+      "questionType": 3,
+      "question": "Laut dem Kapitel, welche zwei Aspekte müssen bewertet werden, um den Projekterfolg zu bestimmen?",
+      "points": 4,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "Ergebniseffektivität und Effizienz des Managementprozesses.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "section": "B1",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Wie viele Projektmanagement-Leistungsbereiche und wie viele Gesamtprozesse werden in der PMBOK 8. Ausgabe vorgestellt?",
+      "points": 2,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Sieben Leistungsbereiche und 40 Prozesse.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "section": "B1",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche zwei Aussagen über die Leistungsbereiche sind laut Kapitel korrekt?",
+      "points": 2,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "Alle sieben Bereiche laufen gleichzeitig über den gesamten Projektlebenszyklus",
+          "correct": true
+        },
+        {
+          "text": "Bereiche werden in einer festen Reihenfolge abgeschlossen, bevor es weitergeht",
+          "correct": false
+        },
+        {
+          "text": "Jeder Bereich ist mit den anderen interdependent",
+          "correct": true
+        },
+        {
+          "text": "Jeder Bereich arbeitet als isoliertes Silosystem",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "section": "B1",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Welche Domänen sind die einzigen, die einen Initiierungsprozess enthalten?",
+      "points": 1,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Steuerung und Stakeholder",
+          "correct": true
+        },
+        {
+          "text": "Umfang und Zeitplan",
+          "correct": false
+        },
+        {
+          "text": "Finanzen und Risiko",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "section": "B2",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Warum wird die Domäne Steuerung zuerst und am ausführlichsten unter den sieben Leistungsdomänen behandelt?",
+      "points": 1,
+      "sourceImage": 92,
+      "answers": [
+        {
+          "text": "Weil sie die integrativste Domäne ist und in jede andere Leistungsdomäne hineinreicht",
+          "correct": true
+        },
+        {
+          "text": "Weil sie die einfachste Domäne in der Praxis ist",
+          "correct": false
+        },
+        {
+          "text": "Weil sie nur auf prädiktive Projekte anwendbar ist",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "section": "B2",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche zwei Modelle bilden die Enden des in diesem Kapitel beschriebenen Steuerungsspektrums?",
+      "points": 2,
+      "sourceImage": 93,
+      "answers": [
+        {
+          "text": "Strukturiertes Steuerungsmodell, häufiger bei prädiktiven Projekten",
+          "correct": true
+        },
+        {
+          "text": "Selbststeuerungsmodell, häufiger bei adaptiven Projekten",
+          "correct": true
+        },
+        {
+          "text": "Hybrides Eskalationsmodell, nur in regulierten Branchen verwendet",
+          "correct": false
+        },
+        {
+          "text": "Investitionskontrollmodell, für alle adaptiven Teams genutzt",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-03",
+      "section": "B2",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Laut dem Text, welche sind die drei Kernkomponenten, auf denen effektive Steuerung unabhängig vom Modell beruht?",
+      "points": 2,
+      "sourceImage": 94,
+      "answers": [
+        {
+          "text": "Zielkennzahlen, ausgerichtet an strategischen Zielen",
+          "correct": true
+        },
+        {
+          "text": "Signalmechanismen, typischerweise Frühindikatoren",
+          "correct": true
+        },
+        {
+          "text": "Obligatorische externe Prüfungsgremien",
+          "correct": false
+        },
+        {
+          "text": "Feste Eingabekennzahlen wie Ressourcenauslastung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-04",
+      "section": "B2",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Was unterscheidet Frühindikatoren von Nachlaufindikatoren?",
+      "points": 1,
+      "sourceImage": 95,
+      "answers": [
+        {
+          "text": "Frühindikatoren signalisieren aufkommende Trends, bevor sie sich vollständig manifestieren, und verhindern Probleme, anstatt sie nur zu dokumentieren",
+          "correct": true
+        },
+        {
+          "text": "Führungsindikatoren berichten nur über abgeschlossene Lieferergebnisse nachträglich",
+          "correct": false
+        },
+        {
+          "text": "Nachlaufindikatoren sagen immer das zukünftige Leistungsrisiko voraus, bevor Abweichungen auftreten",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-05",
+      "section": "B2",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Was ist das grundlegende Ziel eines Projekts, das durch Governance geschützt wird?",
+      "points": 3,
+      "sourceImage": 96,
+      "answers": [
+        {
+          "text": "Einen positiven Wert zu schaffen, der die Investition und den Aufwand rechtfertigt.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-06",
+      "section": "B2",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Wie unterscheidet sich „Änderungen bewerten und umsetzen“ zwischen prädiktiven und adaptiven Ansätzen?",
+      "points": 6,
+      "sourceImage": 97,
+      "answers": [
+        {
+          "text": "Prädiktiv verwendet formale Änderungssteuerung; adaptiv nutzt Backlog-Neupriorisierung und Iterationsplanung.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B3-01",
+      "section": "B3",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Welche Frage beantwortet die Umfangsdomäne grundlegend über ein Projekt?",
+      "points": 4,
+      "sourceImage": 98,
+      "answers": [
+        {
+          "text": "Bauen wir das Richtige, und nur das Richtige?",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B3-02",
+      "section": "B3",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Welche Dokumente bilden in prädiktiven Projekten zusammen die Umfangsbasislinie?",
+      "points": 1,
+      "sourceImage": 99,
+      "answers": [
+        {
+          "text": "Die WBS, die Umfangserklärung und das WBS-Wörterbuch",
+          "correct": true
+        },
+        {
+          "text": "Der Business Case, Backlog und Qualitätsplan",
+          "correct": false
+        },
+        {
+          "text": "Das VBS, User Stories und die Definition of Done",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B3-03",
+      "section": "B3",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche Aussagen beschreiben den Leistungsbereich Umfang zutreffend?",
+      "points": 2,
+      "sourceImage": 100,
+      "answers": [
+        {
+          "text": "Der Bereich stellt sicher, dass das Projekt alle erforderlichen und nur diese Arbeiten umfasst",
+          "correct": true
+        },
+        {
+          "text": "Der Bereich ist für die Projektqualität verantwortlich, das heißt, Lieferergebnisse erfüllen die Akzeptanzkriterien",
+          "correct": true
+        },
+        {
+          "text": "Qualität wird am besten nach Fertigstellung in Lieferergebnisse geprüft, statt eingebaut",
+          "correct": false
+        },
+        {
+          "text": "Umfang und Qualität werden als völlig getrennte, unabhängige Anliegen behandelt",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B3-04",
+      "section": "B3",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Wie wird die Umfangsbasislinie in adaptiven Umgebungen typischerweise verwaltet?",
+      "points": 1,
+      "sourceImage": 101,
+      "answers": [
+        {
+          "text": "Zu Beginn jeder Iteration festgelegt und vom Product Owner dynamisch angepasst",
+          "correct": true
+        },
+        {
+          "text": "Zu Projektbeginn festgelegt und nur durch formale Änderungssteuerung änderbar",
+          "correct": false
+        },
+        {
+          "text": "Nie definiert, da adaptive Projekte keine Basislinien haben",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-01",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Was ist laut dem abschließenden Kapitelsatz das Lieferergebnis der Terminplan-Domäne?",
+      "points": 2,
+      "sourceImage": 102,
+      "answers": [
+        {
+          "text": "Abstimmung — ein glaubwürdiges, gepflegtes Verständnis des Zeitpunkts, auf das Stakeholder reagieren können.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-02",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Welcher Prozess ist verantwortlich für die Überwachung des Projektstatus, um den Terminplan zu aktualisieren und Änderungen an der Terminplan-Basislinie zu steuern?",
+      "points": 1,
+      "sourceImage": 103,
+      "answers": [
+        {
+          "text": "Terminplan-Management planen",
+          "correct": false
+        },
+        {
+          "text": "Zeitplan entwickeln",
+          "correct": false
+        },
+        {
+          "text": "Zeitplan überwachen und steuern",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-03",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche der folgenden gehören zu den vier Schritten des Zeitplan entwickelns?",
+      "points": 2,
+      "sourceImage": 104,
+      "answers": [
+        {
+          "text": "Aktivitäten definieren",
+          "correct": true
+        },
+        {
+          "text": "Reihenfolge bestimmen",
+          "correct": true
+        },
+        {
+          "text": "Reserven freigeben",
+          "correct": false
+        },
+        {
+          "text": "Budget genehmigen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-04",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Was misst die Velocity in einem adaptiven Ansatz?",
+      "points": 1,
+      "sourceImage": 105,
+      "answers": [
+        {
+          "text": "Das gesamte Projektbudget, das pro Monat verbraucht wird",
+          "correct": false
+        },
+        {
+          "text": "Die Rate, mit der Lieferergebnisse pro Iteration erstellt, validiert und akzeptiert werden",
+          "correct": true
+        },
+        {
+          "text": "Die Anzahl der genehmigten Änderungsanträge pro Sprint",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-05",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche Aussagen zur Schätzung von Aufwand und Dauer werden durch den Text unterstützt?",
+      "points": 2,
+      "sourceImage": 106,
+      "answers": [
+        {
+          "text": "Die Verdopplung der Ressourcen halbiert die Dauer selten und kann sie sogar verlängern",
+          "correct": true
+        },
+        {
+          "text": "Manche Arbeit benötigt eine feste Zeit unabhängig von den Ressourcen",
+          "correct": true
+        },
+        {
+          "text": "Schätzungen sollten immer von der oberen Führungsebene kommen und nicht von den Ausführenden",
+          "correct": false
+        },
+        {
+          "text": "Schätzungen sind nach der Festlegung fix und werden nie schrittweise verfeinert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B4-06",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Nennen Sie das Lean-Planungsprinzip, das Warteschlangen begrenzt, indem Arbeit nur begonnen wird, wenn Kapazität vorhanden ist.",
+      "points": 2,
+      "sourceImage": 107,
+      "answers": [
+        {
+          "text": "Arbeit ziehen (Pull-Planung).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B4-07",
+      "section": "B4",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Wie beeinflusst laut Text hohes Stakeholder-Vertrauen die Planung?",
+      "points": 1,
+      "sourceImage": 108,
+      "answers": [
+        {
+          "text": "Es ermöglicht eine flexiblere Planung",
+          "correct": true
+        },
+        {
+          "text": "Es erfordert eine formellere, detailliertere Terminplanung",
+          "correct": false
+        },
+        {
+          "text": "Es hat keinen Einfluss auf den Terminplanungsansatz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-01",
+      "section": "B5",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Warum hat die 8. Ausgabe die Domäne „Kosten“ in „Finanzen“ umbenannt?",
+      "points": 5,
+      "sourceImage": 109,
+      "answers": [
+        {
+          "text": "Um die breitere finanzielle Logik des Projekts als Investition zu betonen, die Wertmaximierung und nicht nur die Verfolgung der Ausgaben.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B5-02",
+      "section": "B5",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Was schließt die Kostenbasislinie aus?",
+      "points": 1,
+      "sourceImage": 110,
+      "answers": [
+        {
+          "text": "Rücklagen für Eventualitäten",
+          "correct": false
+        },
+        {
+          "text": "Managementrücklagen",
+          "correct": true
+        },
+        {
+          "text": "Schätzungen der Arbeitspakete",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-03",
+      "section": "B5",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche zwei Aussagen über Rücklagen sind laut Text korrekt?",
+      "points": 2,
+      "sourceImage": 111,
+      "answers": [
+        {
+          "text": "Rücklagen für Eventualitäten decken identifizierte Risiken ab",
+          "correct": true
+        },
+        {
+          "text": "Managementrücklagen decken unvorhergesehenen Arbeitsaufwand ab",
+          "correct": true
+        },
+        {
+          "text": "Rücklagen sind in der Kostenbasislinie enthalten",
+          "correct": false
+        },
+        {
+          "text": "Rücklagen sind die primäre finanzielle Beschränkung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B5-04",
+      "section": "B5",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche zwei Prozesse werden einmalig oder zu vordefinierten Zeitpunkten im Projekt durchgeführt?",
+      "points": 2,
+      "sourceImage": 112,
+      "answers": [
+        {
+          "text": "Finanzmanagement planen",
+          "correct": true
+        },
+        {
+          "text": "Budget entwickeln",
+          "correct": true
+        },
+        {
+          "text": "Kosten schätzen",
+          "correct": false
+        },
+        {
+          "text": "Finanzen überwachen und steuern",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-01",
+      "section": "B6",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Welches einzelne Ergebnis sollte laut Kapitel aktiv priorisiert und als Maß für den Projekterfolg behandelt werden, statt als Nebenprodukt?",
+      "points": 2,
+      "sourceImage": 113,
+      "answers": [
+        {
+          "text": "Stakeholder-Zufriedenheit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B6-02",
+      "section": "B6",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "In welchem Fokusbereich wird der Prozess „Stakeholder identifizieren“ durchgeführt?",
+      "points": 1,
+      "sourceImage": 114,
+      "answers": [
+        {
+          "text": "Initiierungsprozess",
+          "correct": true
+        },
+        {
+          "text": "Ausführung",
+          "correct": false
+        },
+        {
+          "text": "Überwachen und Steuern",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-03",
+      "section": "B6",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche ZWEI Aussagen spiegeln die Stakeholder-Domäne, wie im Kapitel beschrieben, korrekt wider?",
+      "points": 2,
+      "sourceImage": 115,
+      "answers": [
+        {
+          "text": "Es integriert explizit das Kommunikationsmanagement als Teil des Engagements.",
+          "correct": true
+        },
+        {
+          "text": "Projektteammitglieder sind selbst kritische Stakeholder.",
+          "correct": true
+        },
+        {
+          "text": "Beschaffung wird als eigenständige Domäne behandelt.",
+          "correct": false
+        },
+        {
+          "text": "Stakeholder-Identifikation erfolgt nur einmal zu Projektbeginn.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B6-04",
+      "section": "B6",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Nennen Sie zwei Schlüsselfaktoren, an die das Stakeholder-Engagement gemäß dem Kapitel angepasst wird.",
+      "points": 3,
+      "sourceImage": 116,
+      "answers": [
+        {
+          "text": "Organisationskultur und das Produkt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B7-01",
+      "section": "B7",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Welcher Prozess ist dafür verantwortlich, physische oder virtuelle Ressourcen wie geplant bereitzustellen und Korrekturmaßnahmen zu ergreifen, während Teammitglieder separat unter „Team führen“ behandelt werden?",
+      "points": 1,
+      "sourceImage": 117,
+      "answers": [
+        {
+          "text": "Ressourcen überwachen und steuern",
+          "correct": true
+        },
+        {
+          "text": "Ressourcen beschaffen",
+          "correct": false
+        },
+        {
+          "text": "Ressourcen schätzen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B7-02",
+      "section": "B7",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche der folgenden Merkmale werden als Attribute von leistungsstarken Projektteams beschrieben?",
+      "points": 2,
+      "sourceImage": 118,
+      "answers": [
+        {
+          "text": "Gegenseitiges Vertrauen unter den Mitgliedern",
+          "correct": true
+        },
+        {
+          "text": "Widerstandsfähigkeit bei der Überwindung von Rückschlägen",
+          "correct": true
+        },
+        {
+          "text": "Strikte Mikrosteuerung der Mitglieder",
+          "correct": false
+        },
+        {
+          "text": "Arbeiten in Silos und Konkurrenz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B7-03",
+      "section": "B7",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Welcher Begriff beschreibt die Personen, die die Projektarbeit ausführen und deren Fähigkeiten und Verfügbarkeit für die Lieferung zentral sind?",
+      "points": 2,
+      "sourceImage": 119,
+      "answers": [
+        {
+          "text": "Humanressourcen (Projektteammitglieder)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B7-04",
+      "section": "B7",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Wie unterscheidet der Ressourcenbereich Managementaktivitäten von Führungsaktivitäten?",
+      "points": 1,
+      "sourceImage": 120,
+      "answers": [
+        {
+          "text": "Management beeinflusst und motiviert Menschen, während Führung Arbeit plant und steuert",
+          "correct": false
+        },
+        {
+          "text": "Management ist die Mechanik zur Erreichung von Zielen, während Führung Menschen beeinflusst, motiviert und befähigt",
+          "correct": true
+        },
+        {
+          "text": "Beide konzentrieren sich ausschließlich auf die Sicherung von Sachwerten statt von Personen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-01",
+      "section": "B8",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Welche zwei Seiten des Risikos umfasst das Risiko-Domänengebiet durchgängig?",
+      "points": 2,
+      "sourceImage": 121,
+      "answers": [
+        {
+          "text": "Bedrohungen (negative Risiken) und Chancen (positive Risiken).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B8-02",
+      "section": "B8",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 1,
+      "question": "Wie definiert das Risiko-Domänengebiet sein oberstes Ziel?",
+      "points": 1,
+      "sourceImage": 122,
+      "answers": [
+        {
+          "text": "Das risikoadaptierte Ergebnis des Projekts zu verbessern",
+          "correct": true
+        },
+        {
+          "text": "Alle Unsicherheiten im Projekt zu beseitigen",
+          "correct": false
+        },
+        {
+          "text": "Jede mögliche Bedrohung zu vermeiden",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-03",
+      "section": "B8",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche der folgenden sind gültige Risikoreaktionen auf eine Bedrohung?",
+      "points": 2,
+      "sourceImage": 123,
+      "answers": [
+        {
+          "text": "Minderung",
+          "correct": true
+        },
+        {
+          "text": "Übertragung",
+          "correct": true
+        },
+        {
+          "text": "Nutzung",
+          "correct": false
+        },
+        {
+          "text": "Verbesserung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B8-04",
+      "section": "B8",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 2,
+      "question": "Welche Aussagen beschreiben Begriffe aus dem Risikobereich korrekt?",
+      "points": 2,
+      "sourceImage": 124,
+      "answers": [
+        {
+          "text": "Risikobereitschaft ist das Maß an Unsicherheit, das eine Organisation im Hinblick auf eine Belohnung bereit ist zu akzeptieren",
+          "correct": true
+        },
+        {
+          "text": "Ein Problem ist ein aktueller Zustand, im Gegensatz zu einem unsicheren zukünftigen, der jetzt Handeln erfordert",
+          "correct": true
+        },
+        {
+          "text": "Das Gesamtprojektrisiko ist die Auswirkung eines einzelnen individuellen Risikos auf das Projekt",
+          "correct": false
+        },
+        {
+          "text": "Projektresilienz ist ein Mangel an Wissen über Ereignisse oder deren Ergebnisse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B9-01",
+      "section": "B9",
+      "chapter": "B: Performance-Domänen des Projektmanagements",
+      "topic": "Performance-Domänen des Projektmanagements",
+      "questionType": 3,
+      "question": "Nennen Sie die sieben Leistungsdomänen der PMBOK 8. Ausgabe.",
+      "points": 4,
+      "sourceImage": 125,
+      "answers": [
+        {
+          "text": "Steuerung, Umfang, Zeitplan, Finanzen, Anspruchsgruppen, Ressourcen und Risiko.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-01",
+      "section": "C1",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Was ist Anpassung im Projektmanagement?",
+      "points": 6,
+      "sourceImage": 126,
+      "answers": [
+        {
+          "text": "Die bewusste Anpassung des Projektmanagementansatzes, der Steuerung und der Prozesse an die Projektumgebung und -ziele.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "section": "C2",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Was zeigt der Risikoappetit einer Organisation über Anpassung, und wie beeinflusst ein niedriger Risikoappetit die Prozesse?",
+      "points": 4,
+      "sourceImage": 127,
+      "answers": [
+        {
+          "text": "Er steuert die Anpassung; ein niedriger Risikoappetit erzwingt strukturierte Prozesse und Überwachung, um Unsicherheit zu minimieren.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-01",
+      "section": "C3",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Warum ist Anpassung gerechtfertigt, anstatt eine feste Vorlage auf jedes Projekt anzuwenden?",
+      "points": 4,
+      "sourceImage": 128,
+      "answers": [
+        {
+          "text": "Eine feste Vorlage ist für die meisten Projekte entweder zu schwer oder zu leicht.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-01",
+      "section": "C4",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 1,
+      "question": "Welcher Begriff beschreibt ein Projekt, das für einen Teil einen prädiktiven und für einen anderen Teil einen adaptiven Ansatz kombiniert?",
+      "points": 1,
+      "sourceImage": 129,
+      "answers": [
+        {
+          "text": "Hybridansatz",
+          "correct": true
+        },
+        {
+          "text": "Gemischter Ansatz",
+          "correct": false
+        },
+        {
+          "text": "Ausgerichteter Ansatz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-02",
+      "section": "C4",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 2,
+      "question": "Welche der folgenden gehören zu den fünf Grundschritten der Prozessanpassung?",
+      "points": 2,
+      "sourceImage": 130,
+      "answers": [
+        {
+          "text": "Hinzugefügt",
+          "correct": true
+        },
+        {
+          "text": "Entfernt",
+          "correct": true
+        },
+        {
+          "text": "Ermächtigt",
+          "correct": false
+        },
+        {
+          "text": "Integriert",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-03",
+      "section": "C4",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Nennen Sie die drei Überlegungen, die bei der Anpassung der Einbindung der beteiligten Personen berücksichtigt werden.",
+      "points": 3,
+      "sourceImage": 131,
+      "answers": [
+        {
+          "text": "Personen (Fähigkeiten), Ermächtigung und Integration in ein Team.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C5-01",
+      "section": "C5",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 1,
+      "question": "Was sind die vier Schritte des Anpassungsprozesses in der richtigen Reihenfolge?",
+      "points": 1,
+      "sourceImage": 132,
+      "answers": [
+        {
+          "text": "Entwicklungsansatz auswählen, für die Organisation anpassen, für das Projekt anpassen, laufende Verbesserung umsetzen",
+          "correct": true
+        },
+        {
+          "text": "Für das Projekt anpassen, einen Entwicklungsansatz auswählen, für die Organisation anpassen, fortlaufende Verbesserung umsetzen",
+          "correct": false
+        },
+        {
+          "text": "Fortlaufende Verbesserung umsetzen, einen Entwicklungsansatz auswählen, für die Organisation anpassen, für das Projekt anpassen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C5-02",
+      "section": "C5",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 2,
+      "question": "Welche Aussagen zum Eignungsfilter sind korrekt?",
+      "points": 2,
+      "sourceImage": 133,
+      "answers": [
+        {
+          "text": "Es ist ein Entscheidungshilfsmittel, keine starre Methode oder Vorgehensweise",
+          "correct": true
+        },
+        {
+          "text": "Es hilft, die beste Übereinstimmung zwischen prädiktiven, adaptiven und hybriden Ansätzen zu beurteilen",
+          "correct": true
+        },
+        {
+          "text": "Es ist ein verbindliches Steuerungsverfahren, das vom PMO durchgesetzt wird",
+          "correct": false
+        },
+        {
+          "text": "Es macht die Analyse der Organisationskultur und Teamdynamik überflüssig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C5-03",
+      "section": "C5",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Nennen Sie die drei Schlüsselmerkmale, die die Anpassung für das Projekt leiten.",
+      "points": 3,
+      "sourceImage": 134,
+      "answers": [
+        {
+          "text": "Das Produkt oder Lieferergebnis, das Projektteam und die Kultur.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C6-01",
+      "section": "C6",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Wie viele Prinzipien leiten Praktiker bei der Anpassung der Leistungsdomänen?",
+      "points": 1,
+      "sourceImage": 135,
+      "answers": [
+        {
+          "text": "Sechs Projektmanagementprinzipien.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C7-01",
+      "section": "C7",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Welche periodischen Überprüfungen helfen einem Team zu beurteilen, ob sein aktueller Ansatz funktioniert und wo weitere Anpassungen hilfreich wären?",
+      "points": 3,
+      "sourceImage": 136,
+      "answers": [
+        {
+          "text": "Retrospektiven und Lessons-learned-Sitzungen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C8-01",
+      "section": "C8",
+      "chapter": "C: Anpassung",
+      "topic": "Anpassung",
+      "questionType": 3,
+      "question": "Was sind die vier Schritte des Tailoring-Prozesses?",
+      "points": 4,
+      "sourceImage": 137,
+      "answers": [
+        {
+          "text": "Auswahl des initialen Entwicklungsansatzes, Tailoring für die Organisation, Tailoring für das Projekt, kontinuierliche Verbesserung.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-01",
+      "section": "D1",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Im ITTO-Muster, welche zwei Arten von Artefakten katalogisiert dieses Kapitel, die zwischen Prozessen fließen?",
+      "points": 2,
+      "sourceImage": 138,
+      "answers": [
+        {
+          "text": "Eingaben und Ausgaben",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-01",
+      "section": "D2",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Welches Dokument autorisiert formell die Existenz des Projekts und gibt dem Projektleiter die Befugnis, Organisationsressourcen einzusetzen?",
+      "points": 2,
+      "sourceImage": 139,
+      "answers": [
+        {
+          "text": "Die Projektcharta.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D3-01",
+      "section": "D3",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was ist der Projektmanagementplan in Bezug auf seine Rolle und wie er erstellt wird?",
+      "points": 6,
+      "sourceImage": 140,
+      "answers": [
+        {
+          "text": "Das Hauptdokument, das aus Unterplänen und Basislinien zusammengestellt und auf das Projekt zugeschnitten ist.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D4-01",
+      "section": "D4",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was ist eine Baseline, und wie kann sie geändert werden?",
+      "points": 5,
+      "sourceImage": 141,
+      "answers": [
+        {
+          "text": "Eine genehmigte Planversion, die nur durch formale Änderungssteuerung geändert wird und zum Vergleich der tatsächlichen Leistung verwendet wird.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D5-01",
+      "section": "D5",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Wie heißt die unterste Ebene einer Work-Breakdown-Struktur (WBS)?",
+      "points": 1,
+      "sourceImage": 142,
+      "answers": [
+        {
+          "text": "Das Arbeitspaket.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D6-01",
+      "section": "D6",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Warum haben Meilensteine eine Dauer von null?",
+      "points": 3,
+      "sourceImage": 143,
+      "answers": [
+        {
+          "text": "Sie markieren einen bedeutenden Punkt oder ein Ereignis und keine Arbeit.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D7-01",
+      "section": "D7",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Wie unterscheiden sich Schätzungen und Prognosen hinsichtlich ihres Zeitpunkts oder ihrer Vorhersagegrundlage?",
+      "points": 6,
+      "sourceImage": 144,
+      "answers": [
+        {
+          "text": "Schätzungen sagen vor bzw. während der Planung voraus; Prognosen projizieren Ergebnisse basierend auf der bisherigen tatsächlichen Leistung.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D8-01",
+      "section": "D8",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was ist der wesentliche Unterschied zwischen einem Protokoll und einem Register in Projektaufzeichnungen?",
+      "points": 4,
+      "sourceImage": 145,
+      "answers": [
+        {
+          "text": "Ein Protokoll verfolgt Elemente und Status über die Zeit; ein Register erfasst und klassifiziert Informationen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D9-01",
+      "section": "D9",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was wird aus Arbeitsleistungsdaten, wenn sie gegen den Plan und andere Variablen analysiert werden?",
+      "points": 2,
+      "sourceImage": 146,
+      "answers": [
+        {
+          "text": "Arbeitsleistungsinformationen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D10-01",
+      "section": "D10",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Welche drei möglichen Abwicklungen werden im Änderungsprotokoll erfasst, nachdem ein Änderungsantrag durch die Änderungssteuerung bearbeitet wurde?",
+      "points": 3,
+      "sourceImage": 147,
+      "answers": [
+        {
+          "text": "Genehmigt, zurückgestellt oder abgelehnt.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D11-01",
+      "section": "D11",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was ist der Zweck einer Fähigkeitsmatrix in der Ressourcenplanung?",
+      "points": 4,
+      "sourceImage": 148,
+      "answers": [
+        {
+          "text": "Abgleich der erforderlichen Fähigkeiten mit den verfügbaren Fähigkeiten, um Lücken zu erkennen und zu schließen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D12-01",
+      "section": "D12",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was ist das Ergebnis einer Make-or-Buy-Analyse, die Produktanforderungen mit Alternativen vergleicht?",
+      "points": 4,
+      "sourceImage": 149,
+      "answers": [
+        {
+          "text": "Eine Make-or-Buy-Entscheidung darüber, ob Arbeit intern ausgeführt oder extern eingekauft wird.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D13-01",
+      "section": "D13",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was ist der wesentliche Unterschied zwischen EEFs und OPAs als dauerhafter Kontext eines Projekts?",
+      "points": 5,
+      "sourceImage": 150,
+      "answers": [
+        {
+          "text": "EEFs sind Bedingungen, innerhalb derer das Team arbeiten muss; OPAs sind Organisationsvermögenswerte, auf die das Team zurückgreifen kann.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D14-01",
+      "section": "D14",
+      "chapter": "D: Eingaben und Ausgaben",
+      "topic": "Eingaben und Ausgaben",
+      "questionType": 3,
+      "question": "Was stellt jede „... Updates“-Ausgabe dar?",
+      "points": 3,
+      "sourceImage": 151,
+      "answers": [
+        {
+          "text": "Die überarbeitete Version ihres übergeordneten Artefakts.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was ist der Unterschied zwischen einem Werkzeug oder einer Technik und einer Eingabe oder Ausgabe im ITTO-Muster?",
+      "points": 5,
+      "sourceImage": 152,
+      "answers": [
+        {
+          "text": "Ein Werkzeug oder eine Technik ist eine Art des Handelns; eine Eingabe oder Ausgabe ist eine Sache.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E2-01",
+      "section": "E2",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Wie ist die zweiteilige Struktur einer Brainstorming-Sitzung?",
+      "points": 3,
+      "sourceImage": 153,
+      "answers": [
+        {
+          "text": "Ideengenerierung gefolgt von Analyse.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-01",
+      "section": "E3",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was ist der Zweck der Ursachenanalyse?",
+      "points": 4,
+      "sourceImage": 154,
+      "answers": [
+        {
+          "text": "Ein Problem bis zu seiner Grundursache zurückverfolgen, sodass die Ursache und nicht das Symptom behandelt wird.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E4-01",
+      "section": "E4",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Welche Schätztechnik zerlegt Arbeit bis auf eine detaillierte Ebene und aggregiert Schätzungen entlang der WBS?",
+      "points": 2,
+      "sourceImage": 155,
+      "answers": [
+        {
+          "text": "Bottom-up-Schätzung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E5-01",
+      "section": "E5",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Welcher Diagrammtyp verfolgt eine Wirkung über Verzweigungen zurück zu ihren Ursachen?",
+      "points": 2,
+      "sourceImage": 156,
+      "answers": [
+        {
+          "text": "Ein Ursache-Wirkungs-(Fischgräten-/Ishikawa-)Diagramm.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E6-01",
+      "section": "E6",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was berechnet die Entscheidungsbaumanalyse, um jeden Pfad in einer Kette von Optionen unter Unsicherheit zu bewerten?",
+      "points": 3,
+      "sourceImage": 157,
+      "answers": [
+        {
+          "text": "Den erwarteten monetären Wert jedes Pfads.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E7-01",
+      "section": "E7",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was sind die zwei Methoden der Terminkomprimierung, die beide auf den kritischen Pfad wirken?",
+      "points": 2,
+      "sourceImage": 158,
+      "answers": [
+        {
+          "text": "Crashen und Fast-Tracking.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E8-01",
+      "section": "E8",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Geben Sie die Gleichung für Kostenabweichung (CV) unter Verwendung von Earned Value und tatsächlichen Kosten an.",
+      "points": 2,
+      "sourceImage": 159,
+      "answers": [
+        {
+          "text": "CV = EV − AC (Earned Value minus tatsächliche Kosten).",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E9-01",
+      "section": "E9",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was sind die fünf Strategien zur Reaktion auf Bedrohungen (negative Risiken)?",
+      "points": 5,
+      "sourceImage": 160,
+      "answers": [
+        {
+          "text": "Eskalieren, vermeiden, übertragen, mindern oder akzeptieren.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E10-01",
+      "section": "E10",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was ist der Zweck eines Audits bei Qualitätstechniken?",
+      "points": 4,
+      "sourceImage": 161,
+      "answers": [
+        {
+          "text": "Eine strukturierte, unabhängige Überprüfung, die bestätigt, dass Projektaktivitäten mit Richtlinien, Prozessen und Verfahren übereinstimmen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E11-01",
+      "section": "E11",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was misst Velocity in einem agilen Team und wofür wird sie verwendet?",
+      "points": 5,
+      "sourceImage": 162,
+      "answers": [
+        {
+          "text": "Arbeit, die pro Iteration abgeschlossen wird, oft in Story Points, verwendet zur Prognose der zukünftigen Kapazität.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E12-01",
+      "section": "E12",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was beinhaltet aktives Zuhören, um Missverständnisse über Kulturen hinweg zu reduzieren?",
+      "points": 3,
+      "sourceImage": 163,
+      "answers": [
+        {
+          "text": "Eine Botschaft anerkennen, klären und bestätigen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E13-01",
+      "section": "E13",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was sind die fünf Phasen der Teamentwicklung, die durch die Tuckman-Leiter beschrieben werden?",
+      "points": 4,
+      "sourceImage": 164,
+      "answers": [
+        {
+          "text": "Forming, Storming, Norming, Performing und Adjourning.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E14-01",
+      "section": "E14",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Was ist ein Projektmanagement-Informationssystem (PMIS)?",
+      "points": 4,
+      "sourceImage": 165,
+      "answers": [
+        {
+          "text": "Software und Werkzeuge zur Erfassung, Integration und Verbreitung von Projektmanagementinformationen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E15-01",
+      "section": "E15",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Welche vier Fragen stellt eine Nachbetrachtung (AAR)?",
+      "points": 6,
+      "sourceImage": 166,
+      "answers": [
+        {
+          "text": "Was sollte passieren, was ist passiert, warum sie sich unterschieden, was daraus gelernt werden kann.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E16-01",
+      "section": "E16",
+      "chapter": "E: Werkzeuge und Techniken",
+      "topic": "Werkzeuge und Techniken",
+      "questionType": 3,
+      "question": "Im ITTO-Rahmen, was wird als Werkzeug oder Technik definiert, das auf Eingaben angewendet wird, um Ausgaben zu erzeugen?",
+      "points": 1,
+      "sourceImage": 167,
+      "answers": [
+        {
+          "text": "Eine Methode.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-01",
+      "section": "F1",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Wie behandelt dieses Kapitel KI im Vergleich zum Rest der 8. Ausgabe?",
+      "points": 3,
+      "sourceImage": 168,
+      "answers": [
+        {
+          "text": "Als eigenständiges Thema, das den KI-Faden zusammenführt.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F2-01",
+      "section": "F2",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 1,
+      "question": "Welche Einführungsstrategie eignet sich am besten für Aufgaben mit geringer Komplexität, die wenig menschliches Eingreifen erfordern, wie Berichtserstellung oder Zusammenfassung von Telefonaten?",
+      "points": 1,
+      "sourceImage": 169,
+      "answers": [
+        {
+          "text": "Automatisierung",
+          "correct": true
+        },
+        {
+          "text": "Assistenz",
+          "correct": false
+        },
+        {
+          "text": "Augmentation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F2-02",
+      "section": "F2",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 2,
+      "question": "Welche Aussagen über Retrieval-augmented Generation (RAG) sind korrekt?",
+      "points": 2,
+      "sourceImage": 170,
+      "answers": [
+        {
+          "text": "RAG ruft relevante Passagen aus vertrauenswürdigen Quellen ab und stellt sie dem Modell als Kontext bereit",
+          "correct": true
+        },
+        {
+          "text": "RAG reduziert Halluzinationen erheblich und kann die verwendeten Passagen zitieren",
+          "correct": true
+        },
+        {
+          "text": "RAG verändert das Modell selbst, indem es es mit zusätzlichen Daten weiter trainiert",
+          "correct": false
+        },
+        {
+          "text": "RAG ersetzt die Notwendigkeit jeglicher menschlicher Validierung des Ergebnisses",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F2-03",
+      "section": "F2",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Nennen Sie die vier geschachtelten KI-Technologien vom allgemeinsten bis zum spezialisiertesten.",
+      "points": 4,
+      "sourceImage": 171,
+      "answers": [
+        {
+          "text": "Künstliche Intelligenz, maschinelles Lernen, tiefes Lernen, generative KI.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F3-01",
+      "section": "F3",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Laut dem Kapitel, welche Art von Anwendungsfällen sind am komplexesten und am stärksten vom menschlichen Urteil abhängig?",
+      "points": 2,
+      "sourceImage": 172,
+      "answers": [
+        {
+          "text": "Ergänzungs-Anwendungsfälle.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F4-01",
+      "section": "F4",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Nennen Sie drei Maßnahmen, die das Risiko von Verzerrungen in einem KI-System verringern.",
+      "points": 4,
+      "sourceImage": 173,
+      "answers": [
+        {
+          "text": "Diversifizierung der Trainingsdaten, regelmäßige Tests auf Verzerrungen und Einbindung vielfältiger Entwicklungsteams.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F5-01",
+      "section": "F5",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Wie lautet der Begriff für die Neigung einer KI, dem Nutzer zuzustimmen und ihn übermäßig zu schmeicheln?",
+      "points": 1,
+      "sourceImage": 174,
+      "answers": [
+        {
+          "text": "Schmeichlerei",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F5-02",
+      "section": "F5",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 2,
+      "question": "Welche der folgenden Merkmale werden als Eigenschaften beschrieben, die die Schmeichlerei von KI gefährlich machen?",
+      "points": 2,
+      "sourceImage": 175,
+      "answers": [
+        {
+          "text": "Suggestive Eingaben verstärken die gewünschte Schlussfolgerung",
+          "correct": true
+        },
+        {
+          "text": "Schmeichelei verdeckt Fehler, indem sie unverdiente Glaubwürdigkeit verleiht",
+          "correct": true
+        },
+        {
+          "text": "Das Werkzeug verweigert die Beantwortung jeglicher Frage",
+          "correct": false
+        },
+        {
+          "text": "Das Modell bewertet die Wahrheit eigenständig, bevor es antwortet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F6-01",
+      "section": "F6",
+      "chapter": "F: Künstliche Intelligenz",
+      "topic": "Künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Im Automatisierungs–Assistenz–Augmentationsmodell: Was ordnet KI einer Aufgabe zu?",
+      "points": 4,
+      "sourceImage": 176,
+      "answers": [
+        {
+          "text": "Ihre Komplexität und der erforderliche menschliche Überblick.",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

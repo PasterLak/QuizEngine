@@ -1,18 +1,26 @@
 [
   {
     "folder": "Agile",
-    "name": "Agile Software Development"
+    "name": "Agile Software Development",
+    "icon": "🔄"
   },
   {
     "folder": "Blockchain",
-    "name": "Blockchain"
+    "name": "Blockchain",
+    "icon": "⛓️"
   },
   {
     "folder": "DevOps",
-    "name": "DevOps - From the DevOps Philosophy to GitOps and Platform Engineering"
+    "name": "DevOps - From the DevOps Philosophy to GitOps and Platform Engineering",
+    "icon": "♾️"
   },
   {
     "folder": "ProjectManagement",
-    "name": "Project Management"
+    "name": "Project Management",
+    "icon": "📋",
+    "languages": [
+      "en",
+      "de"
+    ]
   }
 ]

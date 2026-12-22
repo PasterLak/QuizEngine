@@ -106,13 +106,14 @@ async function init() {
         const res = await fetch('questions/subjects.json');
         if (!res.ok) throw new Error('questions/subjects.json not found');
         const subjects = await res.json();
+        store.subjects = subjects;
         
         const select = document.getElementById('subject-select');
         select.innerHTML = '<option value="">Select subject...</option>';
         subjects.forEach((sub) => {
             const opt = document.createElement('option');
             opt.value = sub.folder;
-            opt.textContent = sub.name;
+            opt.textContent = sub.icon ? `${sub.icon} ${sub.name}` : sub.name;
             select.appendChild(opt);
         });
         
@@ -143,9 +144,61 @@ document.getElementById('category-select')?.addEventListener('change', (event) =
     updateQuestionCountDisplay();
 });
 
-document.getElementById('subject-select')?.addEventListener('change', async (event) => {
-    const target = event.target;
-    const subject = target.value;
+const LANGUAGE_NAMES = { en: 'English', de: 'Deutsch', pl: 'Polski', pt: 'Português', es: 'Español', fr: 'Français', it: 'Italiano', gr: 'Ελληνικά', bg: 'Български', ru: 'Русский' };
+
+function getSubjectLanguages(subject) {
+    const sub = (store.subjects || []).find((s) => s.folder === subject);
+    return sub && Array.isArray(sub.languages) && sub.languages.length > 0 ? sub.languages : [];
+}
+
+// The first listed language lives in questions.json, every other one in questions.<lang>.json.
+export function getQuestionsPath(subject, lang) {
+    const langs = getSubjectLanguages(subject);
+    if (!lang || langs.length === 0 || lang === langs[0]) return `questions/${subject}/questions.json`;
+    return `questions/${subject}/questions.${lang}.json`;
+}
+
+function setupLanguageSelect(subject) {
+    const langSelect = document.getElementById('language-select');
+    const langs = getSubjectLanguages(subject);
+    langSelect.innerHTML = '';
+    if (langs.length < 2) {
+        langSelect.style.display = 'none';
+        return langs[0] || '';
+    }
+    langs.forEach((lang) => {
+        const opt = document.createElement('option');
+        opt.value = lang;
+        opt.textContent = LANGUAGE_NAMES[lang] || lang.toUpperCase();
+        langSelect.appendChild(opt);
+    });
+    const saved = localStorage.getItem(`last_language_${subject}`) || localStorage.getItem('last_language');
+    langSelect.value = langs.includes(saved) ? saved : langs[0];
+    langSelect.style.display = '';
+    return langSelect.value;
+}
+
+function getSelectedLanguage() {
+    const langSelect = document.getElementById('language-select');
+    return langSelect.style.display === 'none' ? '' : langSelect.value;
+}
+
+document.getElementById('language-select')?.addEventListener('change', (event) => {
+    const subject = document.getElementById('subject-select').value;
+    if (!subject) return;
+    localStorage.setItem(`last_language_${subject}`, event.target.value);
+    localStorage.setItem('last_language', event.target.value);
+    loadSubject(subject, event.target.value);
+});
+
+document.getElementById('subject-select')?.addEventListener('change', (event) => {
+    const subject = event.target.value;
+    const lang = subject ? setupLanguageSelect(subject) : '';
+    if (!subject) document.getElementById('language-select').style.display = 'none';
+    loadSubject(subject, lang);
+});
+
+async function loadSubject(subject, lang) {
     const practiceBtn = document.getElementById('practice-incorrect-btn');
     const categorySelect = document.getElementById('category-select');
     const startBtn = document.getElementById('start-btn');
@@ -173,7 +226,7 @@ document.getElementById('subject-select')?.addEventListener('change', async (eve
     store.allQuestions = [];
     
     try {
-        const path = `questions/${subject}/questions.json`;
+        const path = getQuestionsPath(subject, lang);
         const res = await fetch(path);
         if (res.ok) {
             const data = await res.json();
@@ -183,7 +236,7 @@ document.getElementById('subject-select')?.addEventListener('change', async (eve
     } catch (e) {}
 
     if (store.allQuestions.length === 0) {
-        setupError.textContent = `No questions found in questions/${subject}/questions.json`;
+        setupError.textContent = `No questions found in ${getQuestionsPath(subject, lang)}`;
         updateResumeButtonVisibility();
         return;
     }
@@ -222,19 +275,21 @@ document.getElementById('subject-select')?.addEventListener('change', async (eve
         if (clearBtn) clearBtn.style.display = 'none';
         practiceBtn.style.display = 'none';
     }
-});
+}
 
 document.getElementById('open-editor-btn')?.addEventListener('click', () => {
     const subject = document.getElementById('subject-select').value;
     if (!subject) return;
-    window.open(`editor.html?subject=${encodeURIComponent(subject)}`, '_blank');
+    const lang = getSelectedLanguage();
+    window.open(`editor.html?subject=${encodeURIComponent(subject)}${lang ? `&lang=${encodeURIComponent(lang)}` : ''}`, '_blank');
 });
 
 document.getElementById('quiz-open-editor-btn')?.addEventListener('click', () => {
     const subject = document.getElementById('subject-select').value;
     if (!subject) return;
     
-    let url = `editor.html?subject=${encodeURIComponent(subject)}`;
+    const lang = getSelectedLanguage();
+    let url = `editor.html?subject=${encodeURIComponent(subject)}${lang ? `&lang=${encodeURIComponent(lang)}` : ''}`;
     
     if (store.filteredQuestions && store.filteredQuestions.length > 0 && store.currentQuestionIndex < store.filteredQuestions.length) {
         const currentQ = store.filteredQuestions[store.currentQuestionIndex];
