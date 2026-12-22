@@ -1,0 +1,3504 @@
+{
+  "title": "DevOps – Quizfragen",
+  "language": "de",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 163,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 3,
+      "question": "Definieren Sie DevOps. Max. ein Satz!",
+      "points": 6,
+      "sourceImage": 1,
+      "answers": [
+        {
+          "text": "Eine Kultur- und Organisationsphilosophie, die die Zusammenarbeit zwischen Entwicklungs- und Betriebsteams für eine effiziente Softwarelieferung fördert.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 3,
+      "question": "Wofür steht CALMS? Max. fünf Wörter!",
+      "points": 5,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "Culture | Automation | Lean | Measurement | Sharing//Kultur | Automatisierung | Lean | Messung | Teilen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 2,
+      "question": "Schlüsselprinzipien der DevOps-Zusammenarbeit umfassen:",
+      "points": 2,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "Vertrauen",
+          "correct": true
+        },
+        {
+          "text": "Gemeinsame Verantwortung",
+          "correct": true
+        },
+        {
+          "text": "Strikte Hierarchie",
+          "correct": false
+        },
+        {
+          "text": "Isolierte Entscheidungsfindung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 1,
+      "question": "DevOps legt vor allem Wert auf:",
+      "points": 1,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "Werkzeuge vor Menschen",
+          "correct": false
+        },
+        {
+          "text": "Menschen vor Prozessen und Werkzeugen",
+          "correct": true
+        },
+        {
+          "text": "Strikte Prozesseinhaltung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 1,
+      "question": "DevOps geht über Entwicklung und Betrieb hinaus und umfasst:",
+      "points": 1,
+      "sourceImage": 5,
+      "answers": [
+        {
+          "text": "Marketing",
+          "correct": false
+        },
+        {
+          "text": "Sicherheit, QA, Netzwerktechnik",
+          "correct": true
+        },
+        {
+          "text": "Vertrieb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-06",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 1,
+      "question": "In DevOps wird Automatisierung vor allem gesehen als:",
+      "points": 1,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Eine Möglichkeit, Mitarbeiter zu ersetzen",
+          "correct": false
+        },
+        {
+          "text": "Eine kulturelle Verstärkung der Arbeitseffizienz",
+          "correct": true
+        },
+        {
+          "text": "Optional und rein technisch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "section": "A1",
+      "chapter": "A: Einführung in die DevOps-Philosophie",
+      "topic": "Einführung in die DevOps-Philosophie",
+      "questionType": 2,
+      "question": "Teilen in DevOps fördert:",
+      "points": 2,
+      "sourceImage": 7,
+      "answers": [
+        {
+          "text": "Respekt und Zusammenarbeit zwischen Teams",
+          "correct": true
+        },
+        {
+          "text": "Wissens- und Strategieabstimmung",
+          "correct": true
+        },
+        {
+          "text": "Begrenzung der teamübergreifenden Zusammenarbeit",
+          "correct": false
+        },
+        {
+          "text": "Silos zwischen Entwicklern und Betrieb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Was gewährleistet die Einhaltung von Coding-Standards in CI? Max. fünf Wörter!",
+      "points": 5,
+      "sourceImage": 8,
+      "answers": [
+        {
+          "text": "Automatisierte Qualitätsprüfungen und Linter",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 1,
+      "question": "Das Hauptziel der kontinuierlichen Integration ist:",
+      "points": 1,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "Integrationsprobleme frühzeitig erkennen und beheben",
+          "correct": true
+        },
+        {
+          "text": "Software manuell in die Produktion bereitstellen",
+          "correct": false
+        },
+        {
+          "text": "Separate Code-Zweige unbegrenzt pflegen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Wie beschleunigt CI/CD die Softwarebereitstellung? Max. sieben Wörter!",
+      "points": 7,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Durch Automatisierung von Build-, Test- und Integrationsprozessen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-04",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 1,
+      "question": "CI gibt Entwicklern Rückmeldung:",
+      "points": 1,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "Schnell nach Code-Änderungen",
+          "correct": true
+        },
+        {
+          "text": "Nur am Ende eines Sprints",
+          "correct": false
+        },
+        {
+          "text": "Einmal pro Releasezyklus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-05",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Nennen Sie eine Art von Problem, das durch frühe CI-Erkennung verhindert wird. Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 12,
+      "answers": [
+        {
+          "text": "Konflikthafte Codeänderungen//defekte Abhängigkeiten",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-06",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 1,
+      "question": "Was ist der Hauptzweck einer CI/CD-Pipeline?",
+      "points": 1,
+      "sourceImage": 13,
+      "answers": [
+        {
+          "text": "Build-, Test- und Deploymentprozesse automatisieren",
+          "correct": true
+        },
+        {
+          "text": "Allen Code manuell dokumentieren",
+          "correct": false
+        },
+        {
+          "text": "Software ohne Tests bereitstellen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-07",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Definieren Sie das Hauptziel einer CI/CD-Pipeline. Max. acht Wörter!",
+      "points": 8,
+      "sourceImage": 14,
+      "answers": [
+        {
+          "text": "Build, Test und Deployment von Software automatisieren",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-08",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 1,
+      "question": "Jenkins, GitLab CI und CircleCI sind Beispiele für:",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "CI/CD-Automatisierungswerkzeuge",
+          "correct": true
+        },
+        {
+          "text": "Projektmanagementwerkzeuge",
+          "correct": false
+        },
+        {
+          "text": "Versionskontrollsysteme",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-09",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 2,
+      "question": "Welche zwei CI/CD-Praktiken verbessern die Zusammenarbeit zwischen Entwicklung und Betrieb?",
+      "points": 2,
+      "sourceImage": 16,
+      "answers": [
+        {
+          "text": "Gemeinsame Pipeline-Dashboards",
+          "correct": true
+        },
+        {
+          "text": "Automatisierte Benachrichtigungen bei Fehlern",
+          "correct": true
+        },
+        {
+          "text": "Arbeit in isolierten Silos",
+          "correct": false
+        },
+        {
+          "text": "Manuelle Übergaben von Code",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-10",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Was reduziert eine CI/CD-Pipeline zur Effizienzsteigerung? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 17,
+      "answers": [
+        {
+          "text": "Manuelle Eingriffe//manueller Aufwand",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-11",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Warum ist die Überwachung einer CI/CD-Pipeline wichtig? Max. neun Wörter!",
+      "points": 8,
+      "sourceImage": 18,
+      "answers": [
+        {
+          "text": "Um Fehler früh zu erkennen und schnell zu beheben",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-12",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Nennen Sie einen Vorteil der Messung der Testabdeckung. Max. fünf Wörter!",
+      "points": 5,
+      "sourceImage": 19,
+      "answers": [
+        {
+          "text": "Identifiziert Codebereiche ohne Tests",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-13",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Warum werden Tests parallel ausgeführt? Max. sechs Wörter!",
+      "points": 6,
+      "sourceImage": 20,
+      "answers": [
+        {
+          "text": "Gesamte Testausführungszeit reduzieren",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-14",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 2,
+      "question": "Welche zwei Strategien helfen Tests effektiv zu priorisieren?",
+      "points": 2,
+      "sourceImage": 21,
+      "answers": [
+        {
+          "text": "Fokus auf kritische Funktionalität",
+          "correct": true
+        },
+        {
+          "text": "Fokus auf Hochrisikobereiche",
+          "correct": true
+        },
+        {
+          "text": "Alle Tests gleich ausführen",
+          "correct": false
+        },
+        {
+          "text": "Häufige Codeänderungen ignorieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-15",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 2,
+      "question": "Welche zwei sind gültige Testabdeckungsebenen?",
+      "points": 2,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "Anweisungsabdeckung",
+          "correct": true
+        },
+        {
+          "text": "Verzweigungsabdeckung",
+          "correct": true
+        },
+        {
+          "text": "Codeformatierung",
+          "correct": false
+        },
+        {
+          "text": "Bereitstellungshäufigkeit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-16",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Nennen Sie eine Technik zur effizienten Maximierung der Testabdeckung. Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 23,
+      "answers": [
+        {
+          "text": "Datengetriebene Tests//Parametrisierung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-17",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Was ist eine Schlüsselaktivität zur Pflege von Testautomatisierungsrahmenwerken? Max. sieben Wörter!",
+      "points": 7,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "Das Framework regelmäßig aktualisieren und Abhängigkeiten pflegen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-18",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 1,
+      "question": "Welcher Testtyp überprüft Interaktionen zwischen mehreren Komponenten?",
+      "points": 1,
+      "sourceImage": 25,
+      "answers": [
+        {
+          "text": "Interaktionstests",
+          "correct": false
+        },
+        {
+          "text": "Integrationstests",
+          "correct": true
+        },
+        {
+          "text": "End-to-End-Tests",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-19",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 3,
+      "question": "Was ist der Hauptvorteil der kombinierten Nutzung von IaC, Konfigurationsmanagement und Vorlagen? Max. sieben Wörter!",
+      "points": 7,
+      "sourceImage": 26,
+      "answers": [
+        {
+          "text": "Sicherstellung konsistenter, skalierbarer und effizienter Infrastrukturverwaltung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B1-20",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 1,
+      "question": "Was ist ein wesentlicher Vorteil von Feature-Toggles?",
+      "points": 1,
+      "sourceImage": 27,
+      "answers": [
+        {
+          "text": "Kontrollierte, schrittweise Einführung und Risikomanagement",
+          "correct": true
+        },
+        {
+          "text": "Schnellere Programmierung ohne Testen",
+          "correct": false
+        },
+        {
+          "text": "Alle Überwachungen deaktivieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-21",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 2,
+      "question": "Welche zwei Aussagen beschreiben Infrastructure as Code (IaC) am besten?",
+      "points": 2,
+      "sourceImage": 28,
+      "answers": [
+        {
+          "text": "Infrastrukturressourcen und Konfigurationen im Code definieren",
+          "correct": true
+        },
+        {
+          "text": "Bereitstellung und Verwaltung wie in der Softwareentwicklung automatisieren",
+          "correct": true
+        },
+        {
+          "text": "Manuelle Konfiguration von Servern",
+          "correct": false
+        },
+        {
+          "text": "Zufällige Bereitstellung ohne Versionierung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-22",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 2,
+      "question": "Welche zwei Aussagen über Konfigurationsmanagementwerkzeuge sind korrekt?",
+      "points": 2,
+      "sourceImage": 29,
+      "answers": [
+        {
+          "text": "Konsistente Konfigurationen über mehrere Server sicherstellen",
+          "correct": true
+        },
+        {
+          "text": "Gewünschte Zustände definieren und auf Zielsysteme anwenden",
+          "correct": true
+        },
+        {
+          "text": "Konfigurationsunterschiede ignorieren",
+          "correct": false
+        },
+        {
+          "text": "Entwickler ersetzen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B1-23",
+      "section": "B1",
+      "chapter": "B: Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "topic": "Kontinuierliche Integration und kontinuierliche Bereitstellung",
+      "questionType": 2,
+      "question": "Welche zwei beschreiben Idempotenz in der Infrastrukturautomatisierung?",
+      "points": 2,
+      "sourceImage": 30,
+      "answers": [
+        {
+          "text": "Das mehrfache Anwenden einer Aufgabe verursacht keine unbeabsichtigten Änderungen",
+          "correct": true
+        },
+        {
+          "text": "Gewährleistet Konsistenz und Wiederholbarkeit",
+          "correct": true
+        },
+        {
+          "text": "Überschreibt immer manuell vorgenommene Änderungen",
+          "correct": false
+        },
+        {
+          "text": "Erfordert jedes Mal eine menschliche Genehmigung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-01",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 3,
+      "question": "Definieren Sie Infrastructure as Code (IaC). Max. neun Wörter!",
+      "points": 8,
+      "sourceImage": 31,
+      "answers": [
+        {
+          "text": "Die Praxis, Infrastrukturressourcen programmatisch als Code zu verwalten.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-02",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Was ist ein Hauptvorteil der Darstellung von Infrastruktur als Code?",
+      "points": 1,
+      "sourceImage": 32,
+      "answers": [
+        {
+          "text": "Ermöglicht Versionskontrolle und Zusammenarbeit",
+          "correct": true
+        },
+        {
+          "text": "Erhöht manuelle Konfiguration",
+          "correct": false
+        },
+        {
+          "text": "Beseitigt den Bedarf an Automatisierung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-03",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 2,
+      "question": "Welche zwei Vorteile bietet Versionskontrolle für IaC?",
+      "points": 2,
+      "sourceImage": 33,
+      "answers": [
+        {
+          "text": "Rückverfolgbarkeit und Verantwortlichkeit von Änderungen",
+          "correct": true
+        },
+        {
+          "text": "Unterstützt Rücksetzungen von Konfigurationen",
+          "correct": true
+        },
+        {
+          "text": "Keine Dokumentation erforderlich",
+          "correct": false
+        },
+        {
+          "text": "Zufällige manuelle Änderungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-04",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Wie unterstützt IaC die Zusammenarbeit zwischen Entwicklung und Betrieb?",
+      "points": 1,
+      "sourceImage": 34,
+      "answers": [
+        {
+          "text": "Bietet gemeinsame Sprache und Werkzeuge für Infrastruktur",
+          "correct": true
+        },
+        {
+          "text": "Ersetzt alle Entwickler",
+          "correct": false
+        },
+        {
+          "text": "Nimmt Kommunikationsbedarf weg",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-05",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 3,
+      "question": "Was ist ein Vorteil von IaC für Liefergeschwindigkeit? Max. fünf Wörter!",
+      "points": 5,
+      "sourceImage": 35,
+      "answers": [
+        {
+          "text": "Verkürzt Bereitstellungszeit für Infrastruktur",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-06",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Warum ist das Testen von Infrastrukturcode wichtig?",
+      "points": 1,
+      "sourceImage": 36,
+      "answers": [
+        {
+          "text": "Erkennt Fehler und gewährleistet Konformität",
+          "correct": true
+        },
+        {
+          "text": "Beseitigt die Notwendigkeit von Automatisierungswerkzeugen",
+          "correct": false
+        },
+        {
+          "text": "Verlangsamt Bereitstellungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-07",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Welches Werkzeug verwendet YAML-basierte Playbooks für Infrastrukturmanagement?",
+      "points": 1,
+      "sourceImage": 37,
+      "answers": [
+        {
+          "text": "Ansible",
+          "correct": true
+        },
+        {
+          "text": "Chef",
+          "correct": false
+        },
+        {
+          "text": "Puppet",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-08",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 2,
+      "question": "Welche zwei Werkzeuge bieten deklarative oder DSL-basierte Infrastrukturdefinitionen?",
+      "points": 2,
+      "sourceImage": 38,
+      "answers": [
+        {
+          "text": "Chef",
+          "correct": true
+        },
+        {
+          "text": "Puppet",
+          "correct": true
+        },
+        {
+          "text": "Excel",
+          "correct": false
+        },
+        {
+          "text": "Docker Hub",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-09",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 3,
+      "question": "Nennen Sie eine Best Practice für Infrastruktur-als-Code. Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 39,
+      "answers": [
+        {
+          "text": "Modularität//Parametrisierung//Remote-State//Geheimnisse sicher verwalten//Dokumentation//Drift-Erkennung//kontinuierliche Überprüfung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-10",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 2,
+      "question": "Welche zwei gelten als IaC-Best Practices?",
+      "points": 2,
+      "sourceImage": 40,
+      "answers": [
+        {
+          "text": "Parametrisierung mit Variablen",
+          "correct": true
+        },
+        {
+          "text": "Sichere Verwaltung sensibler Daten",
+          "correct": true
+        },
+        {
+          "text": "Dokumentation ignorieren",
+          "correct": false
+        },
+        {
+          "text": "Passwörter fest codieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-11",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Was ist der Zweck von CI/CD-Pipelines in IaC?",
+      "points": 1,
+      "sourceImage": 41,
+      "answers": [
+        {
+          "text": "Automatisierung von Test und Bereitstellung von Infrastrukturcode",
+          "correct": true
+        },
+        {
+          "text": "Infrastrukturversionierung entfernen",
+          "correct": false
+        },
+        {
+          "text": "Umgebungen manuell konfigurieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-12",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Welches Framework kann für das Testen von Infrastrukturcode verwendet werden?",
+      "points": 1,
+      "sourceImage": 42,
+      "answers": [
+        {
+          "text": "InSpec",
+          "correct": true
+        },
+        {
+          "text": "Excel",
+          "correct": false
+        },
+        {
+          "text": "Photoshop",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-13",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 3,
+      "question": "Was ist das am weitesten verbreitete Versionskontrollsystem für IaC? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 43,
+      "answers": [
+        {
+          "text": "Git",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-14",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 2,
+      "question": "Welche zwei Werkzeuge werden häufig für Infrastrukturfreigaben verwendet?",
+      "points": 2,
+      "sourceImage": 44,
+      "answers": [
+        {
+          "text": "Terraform",
+          "correct": true
+        },
+        {
+          "text": "AWS CloudFormation",
+          "correct": true
+        },
+        {
+          "text": "Kubernetes-Dashboard",
+          "correct": false
+        },
+        {
+          "text": "Excel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-15",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 3,
+      "question": "Nennen Sie einen Vorteil von IaC für konsistente Releases. Max. fünf Wörter!",
+      "points": 5,
+      "sourceImage": 45,
+      "answers": [
+        {
+          "text": "Reduziert manuelle Abweichungen zwischen Umgebungen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C1-16",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Welche Aussage beschreibt die Versionierung von Infrastrukturcode korrekt?",
+      "points": 1,
+      "sourceImage": 46,
+      "answers": [
+        {
+          "text": "Ermöglicht Änderungsverfolgung, Verzweigungen und Rollbacks",
+          "correct": true
+        },
+        {
+          "text": "Ersetzt Backup-Systeme",
+          "correct": false
+        },
+        {
+          "text": "Ignoriert Teamzusammenarbeit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-17",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 2,
+      "question": "Welche zwei Vorteile bietet automatisiertes Infrastrukturtesting in IaC?",
+      "points": 2,
+      "sourceImage": 47,
+      "answers": [
+        {
+          "text": "Verbesserte Zuverlässigkeit",
+          "correct": true
+        },
+        {
+          "text": "Reduziertes Risiko",
+          "correct": true
+        },
+        {
+          "text": "Höhere Kosten",
+          "correct": false
+        },
+        {
+          "text": "Langsamere Bereitstellung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-18",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 1,
+      "question": "Was ist ein Vorteil von replizierbaren IaC-Konfigurationen?",
+      "points": 1,
+      "sourceImage": 48,
+      "answers": [
+        {
+          "text": "Schnelle Wiederherstellung und minimale Ausfallzeiten",
+          "correct": true
+        },
+        {
+          "text": "Höhere Hardwarekosten",
+          "correct": false
+        },
+        {
+          "text": "Manuelle Sicherung erforderlich",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C1-19",
+      "section": "C1",
+      "chapter": "C: Infrastruktur als Code",
+      "topic": "Infrastruktur als Code",
+      "questionType": 3,
+      "question": "Nennen Sie einen Vorteil automatisierter Bereitstellung via IaC. Max. sechs Wörter!",
+      "points": 6,
+      "sourceImage": 49,
+      "answers": [
+        {
+          "text": "Schnelle Erstellung und Anpassung von Umgebungen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-01",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 3,
+      "question": "Nennen Sie einen Hauptvorteil der Automatisierung in DevOps. Max. vier Wörter!",
+      "points": 4,
+      "sourceImage": 50,
+      "answers": [
+        {
+          "text": "Weniger manuelle Fehler//höhere Produktivität//schnellere Softwarelieferung//konsistentere Softwarelieferung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-02",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 1,
+      "question": "Automatisierung in DevOps hilft hauptsächlich dabei:",
+      "points": 1,
+      "sourceImage": 51,
+      "answers": [
+        {
+          "text": "Arbeitsabläufe zu beschleunigen und Release-Zyklen zu verkürzen",
+          "correct": true
+        },
+        {
+          "text": "manuelle Tests zu erhöhen",
+          "correct": false
+        },
+        {
+          "text": "Feedbackschleifen zu ignorieren",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-03",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 2,
+      "question": "Welche zwei Vorteile bietet Automatisierung für Software-Releases?",
+      "points": 2,
+      "sourceImage": 52,
+      "answers": [
+        {
+          "text": "Gewährleistet konsistente Ausführung von Aufgaben",
+          "correct": true
+        },
+        {
+          "text": "Verringert Risiko von Fehlkonfigurationen",
+          "correct": true
+        },
+        {
+          "text": "Schafft unvorhersehbare Umgebungen",
+          "correct": false
+        },
+        {
+          "text": "Erfordert mehr manuelle Eingriffe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-04",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 3,
+      "question": "Wie unterstützt Automatisierung kontinuierliche Verbesserung? Max. acht Wörter!",
+      "points": 7,
+      "sourceImage": 53,
+      "answers": [
+        {
+          "text": "Bietet Rückmeldung und Metriken zur Optimierung von Prozessen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-05",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 1,
+      "question": "Warum ist Automatisierung für CI/CD-Pipelines unerlässlich?",
+      "points": 1,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Ermöglicht häufige und konsistente Softwareveröffentlichungen",
+          "correct": true
+        },
+        {
+          "text": "Beseitigt alle Tests",
+          "correct": false
+        },
+        {
+          "text": "Verlangsamt Bereitstellungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-06",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 3,
+      "question": "Nennen Sie ein beliebtes CI/CD-Automatisierungstool. Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "Jenkins//GitLab CI/CD//CircleCI//GitHub Actions//Tekton",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-07",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 1,
+      "question": "Welches Tool hilft, Systeme in Echtzeit zu überwachen und Alarme auszulösen?",
+      "points": 1,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "Prometheus",
+          "correct": true
+        },
+        {
+          "text": "Selenium",
+          "correct": false
+        },
+        {
+          "text": "Terraform",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-08",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 2,
+      "question": "Welche zwei Tools optimieren Release-Planung und -Management?",
+      "points": 2,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Spinnaker",
+          "correct": true
+        },
+        {
+          "text": "XL Release",
+          "correct": true
+        },
+        {
+          "text": "Selenium",
+          "correct": false
+        },
+        {
+          "text": "pytest",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-09",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 3,
+      "question": "Nennen Sie ein Framework für das automatisierte Testen von Webanwendungen. Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "Selenium//Playwright//Cypress",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-10",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 2,
+      "question": "Welche zwei Werkzeuge werden für die Bereitstellung von Infrastruktur als Code verwendet?",
+      "points": 2,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "Terraform",
+          "correct": true
+        },
+        {
+          "text": "AWS CloudFormation",
+          "correct": true
+        },
+        {
+          "text": "JUnit",
+          "correct": false
+        },
+        {
+          "text": "Ansible",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-11",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 3,
+      "question": "Welche Art von Werkzeugen hilft, Probleme in Echtzeit zu erkennen und zu lösen? Max. sieben Wörter!",
+      "points": 7,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "Automatisierungswerkzeuge für Überwachung und Protokollverwaltung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-12",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 1,
+      "question": "Welcher Werkzeugstapel wird für Protokollverwaltung und Visualisierung verwendet?",
+      "points": 1,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "ELK-Stack (Elasticsearch, Logstash, Kibana)",
+          "correct": true
+        },
+        {
+          "text": "GitLab CI/CD",
+          "correct": false
+        },
+        {
+          "text": "Octopus Deploy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-13",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 3,
+      "question": "Nennen Sie ein Konfigurationsmanagementtool. Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Ansible//Chef//Puppet",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-14",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 1,
+      "question": "Welches Tool unterstützt durchgängige CI/CD und Release-Automatisierung?",
+      "points": 1,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Jenkins",
+          "correct": true
+        },
+        {
+          "text": "GitLab CI/CD",
+          "correct": false
+        },
+        {
+          "text": "Prometheus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-15",
+      "section": "D1",
+      "chapter": "D: Automatisierung und Werkzeuge",
+      "topic": "Automatisierung und Werkzeuge",
+      "questionType": 2,
+      "question": "Welche zwei Tools werden für Überwachung und Alarmierung verwendet?",
+      "points": 2,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Prometheus",
+          "correct": true
+        },
+        {
+          "text": "Nagios",
+          "correct": true
+        },
+        {
+          "text": "Selenium",
+          "correct": false
+        },
+        {
+          "text": "Grafana",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 2,
+      "question": "Welche zwei Linux-Kernel-Funktionen machen Container möglich?",
+      "points": 2,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Namespaces",
+          "correct": true
+        },
+        {
+          "text": "cgroups",
+          "correct": true
+        },
+        {
+          "text": "Hypervisoren",
+          "correct": false
+        },
+        {
+          "text": "BIOS-Einstellungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-02",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 1,
+      "question": "Worin unterscheidet sich ein Container von einer virtuellen Maschine?",
+      "points": 1,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "Er teilt sich den Host-Kernel, anstatt ein eigenes Betriebssystem auszuführen",
+          "correct": true
+        },
+        {
+          "text": "Er benötigt immer einen Hypervisor",
+          "correct": false
+        },
+        {
+          "text": "Er ist immer größer als eine virtuelle Maschine",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-03",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 3,
+      "question": "Welche Organisation standardisiert Container-Image-Formate? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "Open Container Initiative//OCI",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-04",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 2,
+      "question": "Welche zwei Praktiken führen zu sicheren, schlanken Containerimages?",
+      "points": 2,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Minimale Basisimages",
+          "correct": true
+        },
+        {
+          "text": "Ausführung als Nicht-Root-Benutzer",
+          "correct": true
+        },
+        {
+          "text": "Speichern von Geheimnissen im Image",
+          "correct": false
+        },
+        {
+          "text": "Verwendung des Tags latest für alle Images",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-05",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 3,
+      "question": "Welche Kubernetes-Komponente speichert den gesamten Clusterzustand? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "etcd",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-06",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 3,
+      "question": "Was ist die kleinste bereitstellbare Einheit in Kubernetes? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "Pod",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-07",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 1,
+      "question": "Welches Objekt stellt eine stabile Netzwerkadresse für eine Gruppe von Pods bereit?",
+      "points": 1,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "Service",
+          "correct": true
+        },
+        {
+          "text": "ConfigMap",
+          "correct": false
+        },
+        {
+          "text": "Namespace",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-08",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 1,
+      "question": "Welches Objekt eignet sich am besten für eine Datenbank mit persistentem Speicher pro Pod?",
+      "points": 1,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "StatefulSet",
+          "correct": true
+        },
+        {
+          "text": "Deployment",
+          "correct": false
+        },
+        {
+          "text": "CronJob",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-09",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 1,
+      "question": "Was bestimmt eine Readiness-Probe?",
+      "points": 1,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "Ob ein Pod bereit ist, Verkehr zu empfangen",
+          "correct": true
+        },
+        {
+          "text": "Ob der Cluster genügend Knoten hat",
+          "correct": false
+        },
+        {
+          "text": "Ob das Image in der Registry vorhanden ist",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-10",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 3,
+      "question": "Mit welchem Befehl wird ein Deployment auf seine vorherige Version zurückgesetzt? Max. vier Wörter!",
+      "points": 4,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "kubectl rollout undo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-11",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 3,
+      "question": "Was passiert mit einem Container, der sein Speicherlimit überschreitet? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Er wird beendet//OOMKilled",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-12",
+      "section": "E1",
+      "chapter": "E: Container und Kubernetes",
+      "topic": "Container und Kubernetes",
+      "questionType": 2,
+      "question": "Welche zwei Werkzeuge werden verwendet, um Kubernetes-Manifeste für verschiedene Umgebungen zu verwalten?",
+      "points": 2,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "Helm",
+          "correct": true
+        },
+        {
+          "text": "Kustomize",
+          "correct": true
+        },
+        {
+          "text": "Gitleaks",
+          "correct": false
+        },
+        {
+          "text": "JUnit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-01",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 3,
+      "question": "Was bedeutet „Shift Left“ in DevSecOps? Max. sieben Wörter!",
+      "points": 7,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Sicherheit früh im Entwicklungszyklus integrieren",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-02",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 1,
+      "question": "Welcher Testtyp analysiert Quellcode ohne Ausführung?",
+      "points": 1,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "SAST",
+          "correct": true
+        },
+        {
+          "text": "DAST",
+          "correct": false
+        },
+        {
+          "text": "Lasttest",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-03",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 1,
+      "question": "Welcher Testtyp prüft die laufende Anwendung?",
+      "points": 1,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "DAST",
+          "correct": true
+        },
+        {
+          "text": "SAST",
+          "correct": false
+        },
+        {
+          "text": "SCA",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-04",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 2,
+      "question": "Welche zwei Werkzeuge scannen Containerimages auf Schwachstellen?",
+      "points": 2,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Trivy",
+          "correct": true
+        },
+        {
+          "text": "Grype",
+          "correct": true
+        },
+        {
+          "text": "Terraform",
+          "correct": false
+        },
+        {
+          "text": "Jenkins",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-05",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 3,
+      "question": "Wofür steht SBOM? Max. vier Wörter!",
+      "points": 4,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "Software Bill of Materials//Softwarestückliste",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-06",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 2,
+      "question": "Welche zwei Formate sind etablierte Standards für SBOMs?",
+      "points": 2,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "SPDX",
+          "correct": true
+        },
+        {
+          "text": "CycloneDX",
+          "correct": true
+        },
+        {
+          "text": "YAML-SBOM",
+          "correct": false
+        },
+        {
+          "text": "OpenAPI",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-07",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 3,
+      "question": "Wofür steht das \"T\" im STRIDE-Modell? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Manipulation",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-08",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 1,
+      "question": "Was sollten Sie unmittelbar tun, nachdem ein Geheimnis in Git gespeichert wurde?",
+      "points": 1,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Das Geheimnis rotieren",
+          "correct": true
+        },
+        {
+          "text": "Die Datei im nächsten Commit löschen",
+          "correct": false
+        },
+        {
+          "text": "Das Repository privat machen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-09",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 2,
+      "question": "Welche zwei Ansätze vermeiden langlebige Geheimnisse in Pipelines?",
+      "points": 2,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "Arbeitslastidentität über OIDC",
+          "correct": true
+        },
+        {
+          "text": "Dynamische Geheimnisse aus einem Geheimnisspeicher",
+          "correct": true
+        },
+        {
+          "text": "Schlüssel im Dockerfile speichern",
+          "correct": false
+        },
+        {
+          "text": "Ein gemeinsames Admin-Passwort für alle Pipelines",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-10",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 3,
+      "question": "Wie heißt die Policy-Sprache, die vom Open Policy Agent verwendet wird? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "Rego",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "F1-11",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 1,
+      "question": "Welches Tool signiert Containerimages, einschließlich schlüsselloser Signatur über OIDC?",
+      "points": 1,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Cosign",
+          "correct": true
+        },
+        {
+          "text": "Helm",
+          "correct": false
+        },
+        {
+          "text": "Prometheus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "F1-12",
+      "section": "F1",
+      "chapter": "F: DevSecOps — Sicherheit als Teil der Pipeline",
+      "topic": "DevSecOps — Sicherheit als Teil der Pipeline",
+      "questionType": 1,
+      "question": "Auf welchem SLSA-Build-Level wird die Herkunft von einer gehosteten Build-Plattform erzeugt und signiert?",
+      "points": 1,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "Build L2",
+          "correct": true
+        },
+        {
+          "text": "Build L1",
+          "correct": false
+        },
+        {
+          "text": "Build L0",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-01",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 3,
+      "question": "Was ist die einzige Wahrheitsquelle in GitOps? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Das Git-Repository",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-02",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 1,
+      "question": "Wie erhält ein GitOps-Operator den Sollzustand?",
+      "points": 1,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "Er zieht den Sollzustand aus Git und gleicht ihn fortlaufend ab",
+          "correct": true
+        },
+        {
+          "text": "Die CI-Pipeline schiebt Manifeste in den Cluster",
+          "correct": false
+        },
+        {
+          "text": "Entwickler wenden Manifeste manuell mit kubectl an",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-03",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 2,
+      "question": "Welche zwei Werkzeuge sind weit verbreitete Kubernetes-GitOps-Operatoren?",
+      "points": 2,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Argo CD",
+          "correct": true
+        },
+        {
+          "text": "Flux",
+          "correct": true
+        },
+        {
+          "text": "Jenkins",
+          "correct": false
+        },
+        {
+          "text": "Nagios",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-04",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 3,
+      "question": "Welche Sync-Option von Argo CD macht manuelle Änderungen im Cluster rückgängig? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 92,
+      "answers": [
+        {
+          "text": "selfHeal",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-05",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 1,
+      "question": "Was ist Drift im Kontext von GitOps?",
+      "points": 1,
+      "sourceImage": 93,
+      "answers": [
+        {
+          "text": "Eine Abweichung zwischen dem Istzustand im Cluster und dem Sollzustand in Git",
+          "correct": true
+        },
+        {
+          "text": "Die Verzögerung zwischen einem Commit und einem Build",
+          "correct": false
+        },
+        {
+          "text": "Eine langsam wachsende Anzahl von Replikaten",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-06",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 1,
+      "question": "Wie wird eine Version im GitOps von Staging zu Produktion befördert?",
+      "points": 1,
+      "sourceImage": 94,
+      "answers": [
+        {
+          "text": "Über einen Pull Request, der das Imagetag in der Produktionskonfiguration ändert",
+          "correct": true
+        },
+        {
+          "text": "Durch Kopieren des Containers zwischen Clustern",
+          "correct": false
+        },
+        {
+          "text": "Durch Neustart des Produktionsclusters",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-07",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 2,
+      "question": "Welche zwei Ansätze erlauben es, Geheimnisse in GitOps sicher zu verwalten?",
+      "points": 2,
+      "sourceImage": 95,
+      "answers": [
+        {
+          "text": "Sealed Secrets",
+          "correct": true
+        },
+        {
+          "text": "External Secrets Operator",
+          "correct": true
+        },
+        {
+          "text": "Klartext-Kubernetes-Geheimnisse in Git",
+          "correct": false
+        },
+        {
+          "text": "Passwörter in Commit-Nachrichten speichern",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-08",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 3,
+      "question": "Wofür steht IDP im Platform Engineering? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 96,
+      "answers": [
+        {
+          "text": "Internal Developer Platform//interne Entwicklerplattform",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-09",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 1,
+      "question": "Was ist ein goldener Pfad?",
+      "points": 1,
+      "sourceImage": 97,
+      "answers": [
+        {
+          "text": "Ein unterstützter, vorstrukturierter Weg, um eine häufige Aufgabe zu erledigen",
+          "correct": true
+        },
+        {
+          "text": "Ein verpflichtender Genehmigungsprozess für Releases",
+          "correct": false
+        },
+        {
+          "text": "Die schnellste Netzwerkroute zwischen Clustern",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-10",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 3,
+      "question": "Welches Open-Source-Entwicklerportal wurde ursprünglich von Spotify entwickelt? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 98,
+      "answers": [
+        {
+          "text": "Backstage",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "G1-11",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 2,
+      "question": "Welche zwei Kennzahlen zeigen den Erfolg einer internen Plattform an?",
+      "points": 2,
+      "sourceImage": 99,
+      "answers": [
+        {
+          "text": "Akzeptanzrate",
+          "correct": true
+        },
+        {
+          "text": "Zeit bis zur ersten Bereitstellung",
+          "correct": true
+        },
+        {
+          "text": "Anzahl der Plattformfunktionen",
+          "correct": false
+        },
+        {
+          "text": "Zeilen des Plattformcodes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "G1-12",
+      "section": "G1",
+      "chapter": "G: GitOps und Plattform-Ingenieurwesen",
+      "topic": "GitOps und Plattform-Ingenieurwesen",
+      "questionType": 3,
+      "question": "Warum sollte eine Plattform als Produkt behandelt werden? Max. acht Wörter!",
+      "points": 8,
+      "sourceImage": 100,
+      "answers": [
+        {
+          "text": "Sie muss reale Probleme ihrer Nutzer lösen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-01",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Was ist der Hauptunterschied zwischen Monitoring und Observability?",
+      "points": 1,
+      "sourceImage": 101,
+      "answers": [
+        {
+          "text": "Observability ermöglicht es, neue, unerwartete Fragen zu einem System zu beantworten.",
+          "correct": true
+        },
+        {
+          "text": "Monitoring funktioniert nur in der Cloud.",
+          "correct": false
+        },
+        {
+          "text": "Observability verwendet keine Metriken.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-02",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 3,
+      "question": "Welche drei Signale werden traditionell als Säulen der Observability bezeichnet? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 102,
+      "answers": [
+        {
+          "text": "Metriken, Logs, Traces",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-03",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Was zeigt eine Trace?",
+      "points": 1,
+      "sourceImage": 103,
+      "answers": [
+        {
+          "text": "Den Pfad einer einzelnen Anfrage durch alle beteiligten Dienste",
+          "correct": true
+        },
+        {
+          "text": "Die CPU-Auslastung eines Servers über die Zeit",
+          "correct": false
+        },
+        {
+          "text": "Die Liste aller Deployments",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-04",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Was ist OpenTelemetry?",
+      "points": 1,
+      "sourceImage": 104,
+      "answers": [
+        {
+          "text": "Ein herstellerneutraler Standard zur Erzeugung und Übertragung von Telemetriedaten",
+          "correct": true
+        },
+        {
+          "text": "Ein kommerzieller Überwachungsdienst",
+          "correct": false
+        },
+        {
+          "text": "Eine Kubernetes-Distribution",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-05",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 3,
+      "question": "Nennen Sie die vier goldenen Signale. Max. vier Wörter!",
+      "points": 4,
+      "sourceImage": 105,
+      "answers": [
+        {
+          "text": "Latenz, Verkehr, Fehler, Sättigung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-06",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 3,
+      "question": "Warum sollte die Latenz mit Perzentilen statt mit Durchschnittswerten gemessen werden? Max. sieben Wörter!",
+      "points": 6,
+      "sourceImage": 106,
+      "answers": [
+        {
+          "text": "Durchschnittswerte verbergen die Erfahrung der langsamsten Nutzer",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-07",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Was ist der Unterschied zwischen einem SLO und einem SLA?",
+      "points": 1,
+      "sourceImage": 107,
+      "answers": [
+        {
+          "text": "Ein SLO ist ein internes Ziel; ein SLA ist ein vertragliches Versprechen mit Konsequenzen",
+          "correct": true
+        },
+        {
+          "text": "Es gibt keinen Unterschied",
+          "correct": false
+        },
+        {
+          "text": "Ein SLA ist immer strenger als das SLO",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-08",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Wie viel Ausfallzeit erlaubt ein SLO von 99,9 % in 30 Tagen?",
+      "points": 1,
+      "sourceImage": 108,
+      "answers": [
+        {
+          "text": "Etwa 43 Minuten",
+          "correct": true
+        },
+        {
+          "text": "Etwa 4 Minuten",
+          "correct": false
+        },
+        {
+          "text": "Etwa 7 Stunden",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-09",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Was passiert gemäß einer Fehlerbudgetrichtlinie, wenn das Budget aufgebraucht ist?",
+      "points": 1,
+      "sourceImage": 109,
+      "answers": [
+        {
+          "text": "Der Fokus verlagert sich von neuen Funktionen auf Zuverlässigkeitsarbeit",
+          "correct": true
+        },
+        {
+          "text": "Das SLO wird automatisch gesenkt",
+          "correct": false
+        },
+        {
+          "text": "Alle Bereitstellungen erfolgen ohne Tests",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-10",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 2,
+      "question": "Welche zwei Rollen sind typisch im Incident-Management?",
+      "points": 2,
+      "sourceImage": 110,
+      "answers": [
+        {
+          "text": "Incident-Kommandant",
+          "correct": true
+        },
+        {
+          "text": "Kommunikationsleiter",
+          "correct": true
+        },
+        {
+          "text": "Release-Prüfer",
+          "correct": false
+        },
+        {
+          "text": "Budget-Kontrolleur",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "H1-11",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 3,
+      "question": "Wie nennt SRE manuelle, wiederkehrende Betriebsarbeit ohne dauerhaften Wert? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 111,
+      "answers": [
+        {
+          "text": "Toil//Routinearbeit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "H1-12",
+      "section": "H1",
+      "chapter": "H: Beobachtbarkeit und Site Reliability Engineering",
+      "topic": "Beobachtbarkeit und Site Reliability Engineering",
+      "questionType": 1,
+      "question": "Was ist der Zweck von Chaos-Engineering?",
+      "points": 1,
+      "sourceImage": 112,
+      "answers": [
+        {
+          "text": "Die Widerstandsfähigkeit durch absichtliches Einbringen von Fehlern unter kontrollierten Bedingungen zu prüfen",
+          "correct": true
+        },
+        {
+          "text": "Testumgebungen für Entwickler absichtlich instabil zu machen",
+          "correct": false
+        },
+        {
+          "text": "Die Überwachung zu ersetzen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I1-01",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welcher KPI misst, wie oft neue Versionen oder Änderungen in die Produktion bereitgestellt werden? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 113,
+      "answers": [
+        {
+          "text": "Bereitstellungsfrequenz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-02",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welcher KPI misst die Zeit vom Start einer Entwicklungsanfrage bis zur Bereitstellung in der Produktion? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 114,
+      "answers": [
+        {
+          "text": "Durchlaufzeit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-03",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche KPI misst die effiziente Nutzung von CPU-, Speicher- und Speicherressourcen? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 115,
+      "answers": [
+        {
+          "text": "Infrastrukturauslastung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-04",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche KPI misst die durchschnittliche Zeit zur Wiederherstellung eines Dienstes nach einem Vorfall oder Ausfall? Max. vier Wörter!",
+      "points": 4,
+      "sourceImage": 116,
+      "answers": [
+        {
+          "text": "Mittlere Zeit zur Wiederherstellung//MTTR//Wiederherstellungszeit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-05",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche KPI misst den Umfang, in dem Code- oder Systemkomponenten durch automatisierte Tests abgedeckt sind? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 117,
+      "answers": [
+        {
+          "text": "Testabdeckung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-06",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Was liefern Metriken, um den aktuellen Zustand von Prozessen, Leistung und Qualität zu verstehen? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 118,
+      "answers": [
+        {
+          "text": "Basisbewertung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-07",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 1,
+      "question": "Welchem Zweck dienen Metriken, um Schwachstellen zu identifizieren und die Produktivität zu verbessern?",
+      "points": 1,
+      "sourceImage": 119,
+      "answers": [
+        {
+          "text": "Diagnosewerkzeug",
+          "correct": true
+        },
+        {
+          "text": "Rückkopplungsschleife",
+          "correct": false
+        },
+        {
+          "text": "Teamausrichtung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I1-08",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche Art der Entscheidungsfindung unterstützen Metriken, statt sich auf Meinungen zu verlassen? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 120,
+      "answers": [
+        {
+          "text": "Datengetrieben//datenbasiert",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-09",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 2,
+      "question": "Welche zwei Vorteile bieten Metriken für die kontinuierliche Verbesserung?",
+      "points": 2,
+      "sourceImage": 121,
+      "answers": [
+        {
+          "text": "Rückkopplungsschleifen",
+          "correct": true
+        },
+        {
+          "text": "Fortschrittsverfolgung",
+          "correct": true
+        },
+        {
+          "text": "Leistungsvergleich",
+          "correct": false
+        },
+        {
+          "text": "Kostensenkung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I1-10",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Metriken fördern Verantwortlichkeit und was innerhalb von Teams? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 122,
+      "answers": [
+        {
+          "text": "Transparenz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-11",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche Technik stellt Metriken und Leistungsdaten grafisch dar, um Trends und Ausreißer zu erkennen? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 123,
+      "answers": [
+        {
+          "text": "Datenvisualisierung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-12",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche Technik ermittelt systematisch die zugrunde liegende Ursache eines Problems oder Engpasses? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 124,
+      "answers": [
+        {
+          "text": "Ursachenanalyse//RCA",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "I1-13",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 2,
+      "question": "Welche zwei Methoden werden verwendet, um die Wirkung von Änderungen oder Optimierungen kontrolliert zu bewerten?",
+      "points": 2,
+      "sourceImage": 125,
+      "answers": [
+        {
+          "text": "Experimente",
+          "correct": true
+        },
+        {
+          "text": "A/B-Tests",
+          "correct": true
+        },
+        {
+          "text": "Wirkungstests",
+          "correct": false
+        },
+        {
+          "text": "Optimierungstests",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I1-14",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 1,
+      "question": "Welches Werkzeug oder welche Technik hilft dabei, Engpässe zu identifizieren und Prozesse durch iterative Verbesserungen zu optimieren?",
+      "points": 1,
+      "sourceImage": 126,
+      "answers": [
+        {
+          "text": "Gantt-Diagramm",
+          "correct": false
+        },
+        {
+          "text": "Kanban",
+          "correct": true
+        },
+        {
+          "text": "Arbeitsstrukturgliederung (WBS)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "I1-15",
+      "section": "I1",
+      "chapter": "I: Metriken und kontinuierliche Verbesserung",
+      "topic": "Metriken und kontinuierliche Verbesserung",
+      "questionType": 3,
+      "question": "Welche Praxis beinhaltet das Echtzeittracking von Metriken und Leistungsdaten, um Anomalien oder Abweichungen zu erkennen? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 127,
+      "answers": [
+        {
+          "text": "Kontinuierliche Überwachung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "J1-01",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 1,
+      "question": "Wie laufen in GitLab CI/CD standardmäßig Stages und Jobs ab?",
+      "points": 1,
+      "sourceImage": 128,
+      "answers": [
+        {
+          "text": "Stages laufen sequentiell; Jobs innerhalb einer Stage laufen parallel",
+          "correct": true
+        },
+        {
+          "text": "Alle Jobs laufen sequentiell in alphabetischer Reihenfolge",
+          "correct": false
+        },
+        {
+          "text": "Stages laufen parallel; Jobs innerhalb einer Stage laufen sequentiell",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "J1-02",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 3,
+      "question": "Wie heißt die Datei, die eine GitLab-Pipeline definiert? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 129,
+      "answers": [
+        {
+          "text": ".gitlab-ci.yml",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "J1-03",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 1,
+      "question": "Was ist ein GitLab Runner?",
+      "points": 1,
+      "sourceImage": 130,
+      "answers": [
+        {
+          "text": "Ein Agent, der Jobs empfängt und ausführt",
+          "correct": true
+        },
+        {
+          "text": "Ein Dashboard für Pipeline-Statistiken",
+          "correct": false
+        },
+        {
+          "text": "Ein Plugin für Merge-Requests",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "J1-04",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 2,
+      "question": "Welche zwei Aussagen über Artefakte und Cache sind korrekt?",
+      "points": 2,
+      "sourceImage": 131,
+      "answers": [
+        {
+          "text": "Artefakte geben von einem Job erzeugte Dateien an spätere Jobs weiter",
+          "correct": true
+        },
+        {
+          "text": "Der Cache speichert Abhängigkeiten zwischen Pipeline-Durchläufen, um Zeit zu sparen",
+          "correct": true
+        },
+        {
+          "text": "Artefakte werden verwendet, um Geheimnisse zu speichern",
+          "correct": false
+        },
+        {
+          "text": "Der Cache ersetzt die Container-Registry",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "J1-05",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 3,
+      "question": "Welches Schlüsselwort verwendet die Konfiguration eines versteckten Jobs wieder? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 132,
+      "answers": [
+        {
+          "text": "extends",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "J1-06",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 3,
+      "question": "Was kennzeichnet einen Job als versteckten Job (Vorlage)? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 133,
+      "answers": [
+        {
+          "text": "Ein vorangestellter Punkt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "J1-07",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 1,
+      "question": "Welche vordefinierte Variable eignet sich ideal als Docker-Image-Tag?",
+      "points": 1,
+      "sourceImage": 134,
+      "answers": [
+        {
+          "text": "$CI_COMMIT_SHORT_SHA",
+          "correct": true
+        },
+        {
+          "text": "$CI_PIPELINE_SOURCE",
+          "correct": false
+        },
+        {
+          "text": "$CI_ENVIRONMENT_NAME",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "J1-08",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 2,
+      "question": "Welche zwei Einstellungen schützen geheime CI/CD-Variablen?",
+      "points": 2,
+      "sourceImage": 135,
+      "answers": [
+        {
+          "text": "Geschützt (nur auf geschützten Branches verfügbar)",
+          "correct": true
+        },
+        {
+          "text": "Maskiert (in Job-Protokollen versteckt)",
+          "correct": true
+        },
+        {
+          "text": "Öffentlich",
+          "correct": false
+        },
+        {
+          "text": "Inline in .gitlab-ci.yml",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "J1-09",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 1,
+      "question": "Was ermöglicht das Schlüsselwort needs:?",
+      "points": 1,
+      "sourceImage": 136,
+      "answers": [
+        {
+          "text": "Jobs starten, sobald ihre Abhängigkeiten beendet sind, unabhängig von der Phasenabfolge",
+          "correct": true
+        },
+        {
+          "text": "Jobs erfordern manuelle Genehmigung",
+          "correct": false
+        },
+        {
+          "text": "Jobs laufen nur auf dem Hauptzweig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "J1-10",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 3,
+      "question": "Was implementiert when: manual bei einem Deploy-Job? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 137,
+      "answers": [
+        {
+          "text": "Continuous Delivery//kontinuierliche Auslieferung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "J1-11",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 3,
+      "question": "Nennen Sie einen Vorteil von Review-Apps. Max. acht Wörter!",
+      "points": 8,
+      "sourceImage": 138,
+      "answers": [
+        {
+          "text": "Prüfer können Änderungen testen, bevor sie zusammengeführt werden",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "J1-12",
+      "section": "J1",
+      "chapter": "J: GitLab CI",
+      "topic": "GitLab CI",
+      "questionType": 3,
+      "question": "Welches Schlüsselwort teilt eine große Pipeline in mehrere Dateien? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 139,
+      "answers": [
+        {
+          "text": "include",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "K1-01",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 1,
+      "question": "Was unterscheidet einen KI-Coding-Agenten von einfacher Codevervollständigung?",
+      "points": 1,
+      "sourceImage": 140,
+      "answers": [
+        {
+          "text": "Er plant eine Aufgabe eigenständig, bearbeitet mehrere Dateien und führt Tests durch.",
+          "correct": true
+        },
+        {
+          "text": "Er vervollständigt nur die aktuelle Zeile.",
+          "correct": false
+        },
+        {
+          "text": "Er arbeitet ausschließlich ohne Internetverbindung.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "K1-02",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Wie wirkt KI laut DORA-Forschung typischerweise auf die bestehenden Stärken und Schwächen einer Organisation? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 141,
+      "answers": [
+        {
+          "text": "Verstärker",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "K1-03",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 2,
+      "question": "Welche zwei Leitplanken gelten für KI-generierten Code?",
+      "points": 2,
+      "sourceImage": 142,
+      "answers": [
+        {
+          "text": "Er durchläuft dieselben Tests und Überprüfungen wie anderer Code",
+          "correct": true
+        },
+        {
+          "text": "Neue Abhängigkeiten werden vor der Nutzung verifiziert",
+          "correct": true
+        },
+        {
+          "text": "Er wird direkt zusammengeführt, um Zeit zu sparen",
+          "correct": false
+        },
+        {
+          "text": "Er ist von Sicherheitsscans ausgenommen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "K1-04",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 1,
+      "question": "Was ist Slopsquatting?",
+      "points": 1,
+      "sourceImage": 143,
+      "answers": [
+        {
+          "text": "Registrierung bösartiger Pakete unter Namen, die KI-Modelle halluzinieren",
+          "correct": true
+        },
+        {
+          "text": "Erzeugung sehr langer Eingabeaufforderungen",
+          "correct": false
+        },
+        {
+          "text": "Überlastung eines KI-Dienstes mit Anfragen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "K1-05",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Was ist Prompt-Injektion? Max. acht Wörter!",
+      "points": 8,
+      "sourceImage": 144,
+      "answers": [
+        {
+          "text": "Versteckte Anweisungen im Inhalt, den ein KI-Modell verarbeitet",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "K1-06",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 2,
+      "question": "Welche zwei Aufgaben sind typisch für AIOps?",
+      "points": 2,
+      "sourceImage": 145,
+      "answers": [
+        {
+          "text": "Anomalieerkennung",
+          "correct": true
+        },
+        {
+          "text": "Alarmkorrelation",
+          "correct": true
+        },
+        {
+          "text": "Arbeitsverträge verfassen",
+          "correct": false
+        },
+        {
+          "text": "Server manuell bereitstellen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "K1-07",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Warum hängt AIOps von guter Observability ab? Max. acht Wörter!",
+      "points": 8,
+      "sourceImage": 146,
+      "answers": [
+        {
+          "text": "Ohne gute Telemetrie haben Modelle nichts zu analysieren",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "K1-08",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 1,
+      "question": "Was bedeutet Datendrift in MLOps?",
+      "points": 1,
+      "sourceImage": 147,
+      "answers": [
+        {
+          "text": "Reale Eingabedaten ändern sich, und Modellgenauigkeit nimmt ab",
+          "correct": true
+        },
+        {
+          "text": "Trainingsdaten werden versehentlich gelöscht",
+          "correct": false
+        },
+        {
+          "text": "Ein Modell wird auf einen anderen Server verschoben",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "K1-09",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 1,
+      "question": "Welches Tool wird häufig für Experimentverfolgung und Modellregister verwendet?",
+      "points": 1,
+      "sourceImage": 148,
+      "answers": [
+        {
+          "text": "MLflow",
+          "correct": true
+        },
+        {
+          "text": "Nagios",
+          "correct": false
+        },
+        {
+          "text": "Terraform",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "K1-10",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Warum reichen klassische Unit-Tests für LLM-Anwendungen nicht aus? Max. fünf Wörter!",
+      "points": 5,
+      "sourceImage": 149,
+      "answers": [
+        {
+          "text": "LLM-Ausgabe ist nicht deterministisch",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "K1-11",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 3,
+      "question": "Was verwenden LLM-Teams statt klassischer Unit-Tests zur Qualitätsprüfung? Max. zwei Wörter!",
+      "points": 2,
+      "sourceImage": 150,
+      "answers": [
+        {
+          "text": "Evaluationssuiten",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "K1-12",
+      "section": "K1",
+      "chapter": "K: DevOps und künstliche Intelligenz",
+      "topic": "DevOps und künstliche Intelligenz",
+      "questionType": 1,
+      "question": "Welche Berechtigungen sollte ein KI-Agent erhalten?",
+      "points": 1,
+      "sourceImage": 151,
+      "answers": [
+        {
+          "text": "Minimale Berechtigungen, ohne direkten Zugriff auf die Produktion",
+          "correct": true
+        },
+        {
+          "text": "Administratorrechte, damit er schneller arbeiten kann",
+          "correct": false
+        },
+        {
+          "text": "Die gleichen Berechtigungen wie das Root-Konto des CI/CD-Systems",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-01",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 3,
+      "question": "Nennen Sie einen typischen Grund, warum DevOps-Transformationen scheitern. Max. vier Wörter!",
+      "points": 4,
+      "sourceImage": 152,
+      "answers": [
+        {
+          "text": "Kein klares Ziel//konfliktierende Anreize//Mangel an Führungsunterstützung//unterschätzter Lernaufwand//Kopieren von anderen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "L1-02",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 1,
+      "question": "Was beschreibt die J-Kurve in einer Transformation?",
+      "points": 1,
+      "sourceImage": 153,
+      "answers": [
+        {
+          "text": "Produktivität sinkt oft zuerst, bevor sie steigt",
+          "correct": true
+        },
+        {
+          "text": "Kosten fallen linear über die Zeit",
+          "correct": false
+        },
+        {
+          "text": "Die Anzahl der Bereitstellungen sinkt dauerhaft",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-03",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 1,
+      "question": "Welche Kulturart sagt laut Westrum hohe Lieferleistung voraus?",
+      "points": 1,
+      "sourceImage": 154,
+      "answers": [
+        {
+          "text": "Generativ",
+          "correct": true
+        },
+        {
+          "text": "Bürokratisch",
+          "correct": false
+        },
+        {
+          "text": "Pathologisch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-04",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 3,
+      "question": "Was ist psychologische Sicherheit? Max. zehn Wörter!",
+      "points": 8,
+      "sourceImage": 155,
+      "answers": [
+        {
+          "text": "Die Überzeugung, dass es sicher ist, zwischenmenschliche Risiken einzugehen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "L1-05",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 1,
+      "question": "Was besagt das Conway-Gesetz?",
+      "points": 1,
+      "sourceImage": 156,
+      "answers": [
+        {
+          "text": "Systeme spiegeln die Kommunikationsstrukturen der Organisation wider, die sie erstellt",
+          "correct": true
+        },
+        {
+          "text": "Jedes System verdoppelt seine Komplexität alle zwei Jahre",
+          "correct": false
+        },
+        {
+          "text": "Teams sollten nie größer als fünf Personen sein",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-06",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 3,
+      "question": "Welcher Teamtyp sollte die meisten Teams in einer Organisation sein? Max. drei Wörter!",
+      "points": 3,
+      "sourceImage": 157,
+      "answers": [
+        {
+          "text": "Stream-aligned Team//streamausgerichtetes Team",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "L1-07",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 2,
+      "question": "Welche zwei sind Interaktionsmodi in Team Topologies?",
+      "points": 2,
+      "sourceImage": 158,
+      "answers": [
+        {
+          "text": "Zusammenarbeit",
+          "correct": true
+        },
+        {
+          "text": "X-as-a-Service",
+          "correct": true
+        },
+        {
+          "text": "Eskalation",
+          "correct": false
+        },
+        {
+          "text": "Delegation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-08",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 3,
+      "question": "Warum braucht ein Team ein Plattformteam, wenn seine kognitive Last zu hoch ist? Max. neun Wörter!",
+      "points": 8,
+      "sourceImage": 159,
+      "answers": [
+        {
+          "text": "Die Plattform reduziert, was das Team selbst verstehen muss",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "L1-09",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 1,
+      "question": "Was bedeutet „You build it, you run it“?",
+      "points": 1,
+      "sourceImage": 160,
+      "answers": [
+        {
+          "text": "Entwicklungsteams sind auch für den Betrieb ihrer Dienste verantwortlich",
+          "correct": true
+        },
+        {
+          "text": "Betriebsteams schreiben den Anwendungscode",
+          "correct": false
+        },
+        {
+          "text": "Jeder Entwickler baut seinen eigenen Server",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-10",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 3,
+      "question": "Welche Phase kommt zuerst in der Roadmap zur Einführung von DevOps? Max. ein Wort!",
+      "points": 1,
+      "sourceImage": 161,
+      "answers": [
+        {
+          "text": "Bewerten",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "L1-11",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 2,
+      "question": "Welche zwei sind DevOps-Antimuster?",
+      "points": 2,
+      "sourceImage": 162,
+      "answers": [
+        {
+          "text": "Bildung eines separaten DevOps-Siloteams",
+          "correct": true
+        },
+        {
+          "text": "Werkzeuggetriebene Transformation",
+          "correct": true
+        },
+        {
+          "text": "Messen der DORA-Kennzahlen",
+          "correct": false
+        },
+        {
+          "text": "Schuldfreie Nachbesprechungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "L1-12",
+      "section": "L1",
+      "chapter": "L: Einführung von DevOps in der Organisation",
+      "topic": "Einführung von DevOps in der Organisation",
+      "questionType": 1,
+      "question": "Was sollten Führungskräfte messen, um eine DevOps-Transformation zu unterstützen?",
+      "points": 1,
+      "sourceImage": 163,
+      "answers": [
+        {
+          "text": "Ergebnisse wie DORA-Metriken und Kundenwert",
+          "correct": true
+        },
+        {
+          "text": "Gearbeitete Stunden pro Entwickler",
+          "correct": false
+        },
+        {
+          "text": "Die Anzahl der gekauften Werkzeuge",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

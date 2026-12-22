@@ -12,7 +12,11 @@
   {
     "folder": "DevOps",
     "name": "DevOps",
-    "icon": "♾️"
+    "icon": "♾️",
+    "languages": [
+      "en",
+      "de"
+    ]
   },
   {
     "folder": "ProjectManagement",
