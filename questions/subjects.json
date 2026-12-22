@@ -1,14 +1,14 @@
 [
-
   {
-     "folder": "Agile",
+    "folder": "Agile",
     "name": "Agile Software Development"
-   
   },
   {
-      "folder": "Blockchain",
+    "folder": "Blockchain",
     "name": "Blockchain"
-   
+  },
+  {
+    "folder": "DevOps",
+    "name": "DevOps - From the DevOps Philosophy to GitOps and Platform Engineering"
   }
- 
 ]
