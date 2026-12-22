@@ -2,12 +2,20 @@
   {
     "folder": "Agile",
     "name": "Agile Software Development",
-    "icon": "🔄"
+    "icon": "🔄",
+    "languages": [
+      "en",
+      "de"
+    ]
   },
   {
     "folder": "Blockchain",
     "name": "Blockchain",
-    "icon": "⛓️"
+    "icon": "⛓️",
+    "languages": [
+      "en",
+      "de"
+    ]
   },
   {
     "folder": "DevOps",
@@ -24,7 +32,12 @@
     "icon": "📋",
     "languages": [
       "en",
-      "de"
+      "de",
+      "bg",
+      "es",
+      "pl",
+      "pt",
+      "pt-BR"
     ]
   }
 ]

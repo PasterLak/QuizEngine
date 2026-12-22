@@ -6,7 +6,7 @@
     "2": "multiple_choice",
     "3": "text_input"
   },
-  "questionCount": 109,
+  "questionCount": 110,
   "questions": [
     {
       "id": "A1-01",
@@ -668,6 +668,33 @@
         }
       ],
       "sourceImage": 31
+    },
+    {
+      "id": "B4-04",
+      "section": "B4",
+      "topic": "Secure access",
+      "questionType": 2,
+      "question": "What are the three pillars of secure access mentioned in the blockchain context?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Identification",
+          "correct": true
+        },
+        {
+          "text": "Authentication",
+          "correct": true
+        },
+        {
+          "text": "Encryption",
+          "correct": false
+        },
+        {
+          "text": "Authorization",
+          "correct": false
+        }
+      ],
+      "sourceImage": 32
     },
     {
       "id": "B4-05",

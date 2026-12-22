@@ -1,0 +1,2374 @@
+{
+  "title": "Blockchain Quiz Questions",
+  "language": "de",
+  "questionTypeDefinitions": {
+    "1": "single_choice",
+    "2": "multiple_choice",
+    "3": "text_input"
+  },
+  "questionCount": 110,
+  "questions": [
+    {
+      "id": "A1-01",
+      "section": "A1",
+      "topic": "Peer-to-Peer-Netzwerke",
+      "questionType": 1,
+      "question": "Was ist dran am Konzept der Peer-to-Peer-Netzwerke?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Peer-to-Peer-Anwendungen ermöglichen es ihren Benutzern zu steuern, wie viele Knotenverbindungen gleichzeitig gesucht oder zugelassen werden sollen.",
+          "correct": true
+        },
+        {
+          "text": "Ein Peer-to-Peer-Netzwerk ist ein zentralisiertes Kommunikationsmodell, das eine Kommunikation mit allen anderen Knoten herstellen kann.",
+          "correct": false
+        },
+        {
+          "text": "Die Computer einiger Benutzer sind sowohl Anbieter als auch Verbraucher von Ressourcen.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 1
+    },
+    {
+      "id": "A1-02",
+      "section": "A1",
+      "topic": "Peer-to-Peer-Netzwerke",
+      "questionType": 2,
+      "question": "Was sind die Vorteile von Peer-to-Peer-Netzwerken?",
+      "points": 2,
+      "sourceImage": 2,
+      "answers": [
+        {
+          "text": "Der Punkt des Versagens",
+          "correct": false
+        },
+        {
+          "text": "Wandlungsfähigkeit",
+          "correct": false
+        },
+        {
+          "text": "Geschwindigkeit",
+          "correct": true
+        },
+        {
+          "text": "Transparenz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "section": "A1",
+      "topic": "Verteiltes Hauptbuch",
+      "questionType": 2,
+      "question": "Was ist wahr an der Distributed-Ledger-Technologie?",
+      "points": 2,
+      "sourceImage": 3,
+      "answers": [
+        {
+          "text": "Distributed-Ledger-Technologien verlangsamen Transaktionen durch die Integration einer zentralen Instanz.",
+          "correct": false
+        },
+        {
+          "text": "Verteilte Hauptbücher neigen dazu, die Kosten pro Transaktion zu erhöhen.",
+          "correct": false
+        },
+        {
+          "text": "Die Distributed-Ledger-Technologie schafft ein System, das schwieriger zu manipulieren oder erfolgreich anzugreifen ist.",
+          "correct": true
+        },
+        {
+          "text": "Distributed Ledger verfügen weder über einen zentralen Datenspeicher noch über zentralisierte Verwaltungsfunktionen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "section": "A1",
+      "topic": "Blockchain",
+      "questionType": 1,
+      "question": "Was ist wahr an Blockchains?",
+      "points": 1,
+      "sourceImage": 4,
+      "answers": [
+        {
+          "text": "Aus der IP-Adresse des Benutzers wird eine alphanumerische Zeichenfolge namens „Hash“ erstellt (eine Art eindeutiger Fingerabdruck der Transaktion).",
+          "correct": false
+        },
+        {
+          "text": "Nachdem der erste Block erstellt wurde, verwendet jeder nachfolgende Block im Ledger den Zeitstempel des vorherigen Blocks, um seinen eigenen Zeitstempel zu berechnen.",
+          "correct": false
+        },
+        {
+          "text": "Durch Konsens wird sichergestellt, dass alle Kopien des verteilten Ledgers denselben Status verwenden.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "section": "A1",
+      "topic": "Blockchain",
+      "questionType": 3,
+      "question": "Was bedeutet SPOF im Kontext von Netzwerkarchitekturen? Maximal 5 Wörter!",
+      "points": 3,
+      "answers": [
+        {
+          "text": "Single-Point-of-Failure",
+          "correct": true
+        }
+      ],
+      "sourceImage": 5
+    },
+    {
+      "id": "A1-06",
+      "section": "A1",
+      "topic": "Dezentrale Systeme",
+      "questionType": 2,
+      "question": "Welche wesentlichen Vorteile haben dezentrale Systeme gegenüber zentralen?",
+      "points": 2,
+      "sourceImage": 6,
+      "answers": [
+        {
+          "text": "Höherer Koordinationsaufwand",
+          "correct": false
+        },
+        {
+          "text": "Geringere Sicherheitsbedenken",
+          "correct": false
+        },
+        {
+          "text": "Höhere Zuverlässigkeit",
+          "correct": true
+        },
+        {
+          "text": "Höhere Rechenleistung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "section": "A1",
+      "topic": "Verteiltes Hauptbuch",
+      "questionType": 3,
+      "question": "Erklären Sie die Distributed-Ledger-Technologie in wenigen Worten. Maximal 8 Wörter!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Dezentrale Datenspeicherung und Übertragung über vernetzte Computer.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 7
+    },
+    {
+      "id": "A1-08",
+      "section": "A1",
+      "topic": "Verteiltes Hauptbuch",
+      "questionType": 3,
+      "question": "Listen Sie mögliche Vorteile der Distributed-Ledger-Technologie auf. Maximal zehn Wörter!",
+      "points": 5,
+      "answers": [
+        {
+          "text": "Schnellere Transaktionen, geringere Kosten, erhöhte Sicherheit und verbesserte Transparenz.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 8
+    },
+    {
+      "id": "A1-09",
+      "section": "A1",
+      "topic": "Peer-to-Peer (P2P)-Netzwerke",
+      "questionType": 1,
+      "question": "Was ist ein Merkmal von Peer-to-Peer (P2P)-Netzwerken?",
+      "points": 1,
+      "sourceImage": 9,
+      "answers": [
+        {
+          "text": "Sie sind auf eine zentrale Koordinierungsstelle angewiesen.",
+          "correct": false
+        },
+        {
+          "text": "Sie haben eine strikte Benutzerkontrolle über die Netzwerkparameter.",
+          "correct": false
+        },
+        {
+          "text": "Jeder Knoten verfügt über die gleichen Fähigkeiten und kann mit allen anderen Knoten kommunizieren.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-10",
+      "section": "A1",
+      "topic": "Verteilte Systeme",
+      "questionType": 2,
+      "question": "Welche Nachteile haben verteilte Systeme gegenüber zentralen Einzelrechnern?",
+      "points": 2,
+      "sourceImage": 10,
+      "answers": [
+        {
+          "text": "Koordinationsaufwand",
+          "correct": true
+        },
+        {
+          "text": "Kommunikationsaufwand",
+          "correct": true
+        },
+        {
+          "text": "Geringere Sicherheitsbedenken",
+          "correct": false
+        },
+        {
+          "text": "Höhere Zuverlässigkeit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A1-11",
+      "section": "A1",
+      "topic": "Blockchain",
+      "questionType": 1,
+      "question": "Was ist ein Hauptmerkmal der Blockchain-Technologie?",
+      "points": 1,
+      "sourceImage": 11,
+      "answers": [
+        {
+          "text": "Es basiert auf einer zentralen Datenbank.",
+          "correct": false
+        },
+        {
+          "text": "Es gibt einen einzigen Fehlerpunkt.",
+          "correct": false
+        },
+        {
+          "text": "Es ermöglicht eine verteilte und manipulationssichere Datenverwaltung.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "A1-12",
+      "section": "A1",
+      "topic": "Blockchain",
+      "questionType": 3,
+      "question": "Beschreiben Sie die Hauptmerkmale von Blockchain oder Distributed Ledger. Max. 8 Wörter!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Dezentrale, manipulationssichere Datenspeicherung und -übertragung.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 12
+    },
+    {
+      "id": "A4-01",
+      "section": "A4",
+      "topic": "Vertrauen Sie auf Blockchains",
+      "questionType": 1,
+      "question": "Der Akteur, der das Hash-Rätsel löst, stellt die Mehrheit dar und darf somit eine Transaktion zur Veröffentlichung in der Blockchain vorschlagen. Wie heißt dieser Mechanismus?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Arbeitsnachweis",
+          "correct": true
+        },
+        {
+          "text": "Nachweis der Mehrheit",
+          "correct": false
+        },
+        {
+          "text": "Beweis der Ehrlichkeit",
+          "correct": false
+        }
+      ],
+      "sourceImage": 13
+    },
+    {
+      "id": "A4-02",
+      "section": "A4",
+      "topic": "Konsens",
+      "questionType": 2,
+      "question": "Die Wahl des zu verwendenden Konsensalgorithmus ist vielleicht der wichtigste Aspekt bei der Auswahl einer Blockchain-Plattform. Welche der folgenden sind gültige Standardmethoden?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Wortbeweis",
+          "correct": false
+        },
+        {
+          "text": "Zuverlässigkeitsnachweis",
+          "correct": false
+        },
+        {
+          "text": "Beweis der Ehrlichkeit",
+          "correct": true
+        },
+        {
+          "text": "Autoritätsnachweis",
+          "correct": true
+        }
+      ],
+      "sourceImage": 14
+    },
+    {
+      "id": "A4-03",
+      "section": "A4",
+      "topic": "Genehmigung",
+      "questionType": 1,
+      "question": "Welche Art von Blockchain erfordert eine explizite Zugriffsberechtigung?",
+      "points": 1,
+      "sourceImage": 15,
+      "answers": [
+        {
+          "text": "Öffentliche Blockchain",
+          "correct": false
+        },
+        {
+          "text": "Private Blockchain",
+          "correct": true
+        },
+        {
+          "text": "Alle Blockchains",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "A4-04",
+      "section": "A4",
+      "topic": "Kryptowährung",
+      "questionType": 2,
+      "question": "Was sind die Merkmale von Kryptowährungstransaktionen?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Sie können ohne digitale Geldbörse durchgeführt werden.",
+          "correct": false
+        },
+        {
+          "text": "Sie beinhalten Peer-to-Peer (P2P)-Netzwerküberwachung.",
+          "correct": true
+        },
+        {
+          "text": "Sie erfordern eine physische Darstellung der Währung.",
+          "correct": false
+        },
+        {
+          "text": "Sie verwenden stark verschlüsselte Hash-Codes.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 16
+    },
+    {
+      "id": "A4-05",
+      "section": "A4",
+      "topic": "Manipulation von Blockchains",
+      "questionType": 3,
+      "question": "Welche Konsequenzen hat die Änderung der Informationen eines Blocks in einer Blockchain? Max. sechs Wörter!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Unterbricht die Hash-Sequenz und stört den Konsens.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 17
+    },
+    {
+      "id": "A4-06",
+      "section": "A4",
+      "topic": "Konsens",
+      "questionType": 3,
+      "question": "Was passiert, wenn in einem Blockchain-Netzwerk kein Konsens erzielt wird? Max. zehn Worte!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Es werden keine neuen Blöcke hinzugefügt, bis das Problem behoben ist.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 18
+    },
+    {
+      "id": "A6-01",
+      "section": "A6",
+      "topic": "Verwaltung von Blockchain-Transaktionen",
+      "questionType": 1,
+      "question": "Was wird hauptsächlich zur Verwaltung von Blockchain-Transaktionsdaten und -Status verwendet?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Dezentrale Anwendungen",
+          "correct": false
+        },
+        {
+          "text": "Traditionelle Datenbanken",
+          "correct": false
+        },
+        {
+          "text": "Geschäftslogik",
+          "correct": true
+        }
+      ],
+      "sourceImage": 19
+    },
+    {
+      "id": "A6-02",
+      "section": "A6",
+      "topic": "Vorteile der Blockchain-Technologie",
+      "questionType": 2,
+      "question": "Als Mittel zur Verbesserung welcher der folgenden Bereiche wird die Blockchain-Technologie gesehen?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Transparenz in der Lieferkette",
+          "correct": true
+        },
+        {
+          "text": "Wahlsysteme",
+          "correct": true
+        },
+        {
+          "text": "Nachrichtenkanäle",
+          "correct": false
+        },
+        {
+          "text": "Nichts des oben Genannten",
+          "correct": false
+        }
+      ],
+      "sourceImage": 20
+    },
+    {
+      "id": "A6-03",
+      "section": "A6",
+      "topic": "Blockchain und Industrie",
+      "questionType": 3,
+      "question": "Warum bevorzugen viele Organisationen private Blockchain-Systeme? Maximal sechs Worte!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Kontrolle über Zugriff und Anpassung.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 21
+    },
+    {
+      "id": "A6-04",
+      "section": "A6",
+      "topic": "Blockchain und Industrie",
+      "questionType": 3,
+      "question": "Welchen grundlegenden Aspekt bietet die Blockchain für Geschäftstransaktionen?",
+      "points": 4,
+      "sourceImage": 22,
+      "answers": [
+        {
+          "text": "Vertrauen und robuste Transaktionsverarbeitung.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "section": "B2",
+      "topic": "Öffentliche und private Schlüssel",
+      "questionType": 1,
+      "question": "Welchem primären Ziel dient die Verwendung von Public/Private-Schlüsselpaaren in der Blockchain-Technologie?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Um die Transaktionsgeschwindigkeit zu erhöhen",
+          "correct": false
+        },
+        {
+          "text": "Um die Anonymität der Benutzer zu gewährleisten",
+          "correct": true
+        },
+        {
+          "text": "Um die Kommunikation mit Gleichaltrigen zu verbessern",
+          "correct": false
+        }
+      ],
+      "sourceImage": 23
+    },
+    {
+      "id": "B2-02",
+      "section": "B2",
+      "topic": "Das Problem der byzantinischen Generäle",
+      "questionType": 1,
+      "question": "Was veranschaulicht das Problem der byzantinischen Generäle im Kontext der Blockchain?",
+      "points": 1,
+      "sourceImage": 24,
+      "answers": [
+        {
+          "text": "Die Notwendigkeit gleichzeitiger Aktionen in einer Transaktion",
+          "correct": false
+        },
+        {
+          "text": "Die Herausforderungen bei der Konsensfindung unter verteilten Kollegen",
+          "correct": true
+        },
+        {
+          "text": "Die Bedeutung der Verschlüsselung in der Kommunikation",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "B2-03",
+      "section": "B2",
+      "topic": "Das Problem der byzantinischen Generäle",
+      "questionType": 3,
+      "question": "Warum ist das Problem der byzantinischen Generäle mit der Blockchain-Technologie verknüpft? Maximal ein Satz",
+      "points": 8,
+      "answers": [
+        {
+          "text": "Es zeigt, wie schwierig es ist, in einem dezentralisierten Umfeld einen Konsens zu erzielen, insbesondere wenn die Möglichkeit eines Verrats oder einer Fehlinformation unter Gleichgesinnten besteht.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 25
+    },
+    {
+      "id": "B2-04",
+      "section": "B2",
+      "topic": "Unveränderlichkeit des Ledgers",
+      "questionType": 3,
+      "question": "Wie wird die Unveränderlichkeit des Blockchain-Ledgers erreicht? Maximal ein Satz!",
+      "points": 6,
+      "answers": [
+        {
+          "text": "Das Hauptbuch ist manipulationssicher, d. h., kein Teilnehmer kann die Einträge nach der Speicherung ändern. Außerdem ist es immun gegen Angriffe.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 26
+    },
+    {
+      "id": "B2-05",
+      "section": "B2",
+      "topic": "Integrität in Blockchains",
+      "questionType": 2,
+      "question": "Welche Aspekte sind für die Aufrechterhaltung der Integrität von Blockchain-Systemen kritisch?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Kenntnis der Anzahl der Peers",
+          "correct": true
+        },
+        {
+          "text": "Wissen über die Vertrauenswürdigkeit von Kollegen",
+          "correct": true
+        },
+        {
+          "text": "Verwendung öffentlicher Hauptbücher",
+          "correct": false
+        },
+        {
+          "text": "Verwendung privater Schlüssel",
+          "correct": false
+        }
+      ],
+      "sourceImage": 27
+    },
+    {
+      "id": "B2-06",
+      "section": "B2",
+      "topic": "Integrität in Blockchains",
+      "questionType": 2,
+      "question": "Was sind die primären Bedrohungen für die Integrität von Peer-to-Peer-Blockchain-Systemen?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Verschlüsselungsschwachstellen",
+          "correct": false
+        },
+        {
+          "text": "Böswillige Akteure",
+          "correct": true
+        },
+        {
+          "text": "Technische Störungen",
+          "correct": true
+        },
+        {
+          "text": "Hohe Transaktionsgebühren",
+          "correct": false
+        }
+      ],
+      "sourceImage": 28
+    },
+    {
+      "id": "B4-01",
+      "section": "B4",
+      "topic": "Eigentum",
+      "questionType": 1,
+      "question": "Was ist für den Eigentumsnachweis bei der Blockchain-Technologie wesentlich?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Nur Identifizierung des Objekts",
+          "correct": false
+        },
+        {
+          "text": "Nur Zuordnung des Eigentümers zum Objekt",
+          "correct": false
+        },
+        {
+          "text": "Identifizierung des Eigentümers und des Objekts",
+          "correct": true
+        }
+      ],
+      "sourceImage": 29
+    },
+    {
+      "id": "B4-02",
+      "section": "B4",
+      "topic": "Doppelte Ausgaben",
+      "questionType": 3,
+      "question": "Wie verhindert Blockchain die doppelte Ausgabe digitaler Vermögenswerte? Max. 15 Wörter!",
+      "points": 6,
+      "answers": [
+        {
+          "text": "Durch die Synchronisierung von Hauptbüchern werden alle Transaktionen in Echtzeit aktualisiert und so unbefugte Wiederholungen verhindert.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 30
+    },
+    {
+      "id": "B4-03",
+      "section": "B4",
+      "topic": "Doppelte Ausgaben",
+      "questionType": 1,
+      "question": "Was nutzt Double Spending in Blockchain-Systemen aus?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Die Anonymität von Transaktionen",
+          "correct": false
+        },
+        {
+          "text": "Die physische Natur digitaler Vermögenswerte",
+          "correct": false
+        },
+        {
+          "text": "Die Zeitverzögerung bei der Aktualisierung und Synchronisierung von Transaktionsinformationen",
+          "correct": true
+        }
+      ],
+      "sourceImage": 31
+    },
+    {
+      "id": "B4-04",
+      "section": "B4",
+      "topic": "Sicherer Zugang",
+      "questionType": 2,
+      "question": "Welche drei Säulen des sicheren Zugriffs werden im Blockchain-Kontext erwähnt?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Identifikation",
+          "correct": true
+        },
+        {
+          "text": "Authentifizierung",
+          "correct": true
+        },
+        {
+          "text": "Verschlüsselung",
+          "correct": false
+        },
+        {
+          "text": "Genehmigung",
+          "correct": false
+        }
+      ],
+      "sourceImage": 32
+    },
+    {
+      "id": "B4-05",
+      "section": "B4",
+      "topic": "Designaspekte",
+      "questionType": 3,
+      "question": "Was sind die wichtigsten Designmerkmale von Ledgern in der Blockchain für nicht vertrauenswürdige Umgebungen? Max. 12 Wörter!",
+      "points": 6,
+      "answers": [
+        {
+          "text": "Ledger sind unveränderlich und verteilt und gewährleisten so sichere und gemeinsame Transaktionsverläufe.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 32
+    },
+    {
+      "id": "B4-06",
+      "section": "B4",
+      "topic": "Aufgaben einer Blockchain-Software",
+      "questionType": 2,
+      "question": "Welche Aufgaben muss eine Blockchain-Software in einer Peer-to-Peer-Umgebung bewältigen?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Verwalten der Interaktion zwischen Knoten",
+          "correct": false
+        },
+        {
+          "text": "Erfassung der Eigentumsübertragung",
+          "correct": true
+        },
+        {
+          "text": "Konflikte zwischen Transaktionsverläufen lösen",
+          "correct": true
+        },
+        {
+          "text": "Verbesserung der Geschwindigkeit der Transaktionsüberprüfung",
+          "correct": false
+        }
+      ],
+      "sourceImage": 33
+    },
+    {
+      "id": "B5-01",
+      "section": "B5",
+      "topic": "Korrektheit bei Transaktionen",
+      "questionType": 1,
+      "question": "Worauf konzentriert sich die semantische Korrektheit in der Transaktionsverarbeitung?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Der Zeitpunkt, zu dem eine Transaktion ausgeführt wird.",
+          "correct": false
+        },
+        {
+          "text": "Die beabsichtigte Wirkung von Transaktionsdaten.",
+          "correct": true
+        },
+        {
+          "text": "Die für die Ausführung einer Transaktion zu zahlende Gebühr.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 34
+    },
+    {
+      "id": "B5-02",
+      "section": "B5",
+      "topic": "Transaktionen hinzufügen",
+      "questionType": 2,
+      "question": "Welche der folgenden Kriterien gelten für das Hinzufügen von Transaktionsdaten zur Blockchain?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Formale Korrektheit.",
+          "correct": true
+        },
+        {
+          "text": "Semantische Korrektheit.",
+          "correct": true
+        },
+        {
+          "text": "Höhe der gezahlten Gebühr.",
+          "correct": false
+        },
+        {
+          "text": "Hash-Autorisierung.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 35
+    },
+    {
+      "id": "B5-03",
+      "section": "B5",
+      "topic": "Eigentum an Transaktionen",
+      "questionType": 3,
+      "question": "Was muss überprüft werden, um die korrekte Eigentumsübertragung bei Blockchain-Transaktionen sicherzustellen? Max. fünf Worte!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Zustimmung und Genehmigung des Eigentümers.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 36
+    },
+    {
+      "id": "C1-01",
+      "section": "C1",
+      "topic": "Datenstrukturen in Blockchains",
+      "questionType": 3,
+      "question": "Das Verbinden von Hash-Referenzen zu einem Baum ist sehr nützlich, um viele verschiedene, gleichzeitig verfügbare Daten zu gruppieren und über eine einzige Hash-Referenz zugänglich zu machen. Wie wird diese Baumstruktur in der Blockchain häufig genannt? Maximal zwei Wörter!",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Merkle-Baum",
+          "correct": true
+        }
+      ],
+      "sourceImage": 37
+    },
+    {
+      "id": "C1-02",
+      "section": "C1",
+      "topic": "Veränderungen in Blockchains erkennen",
+      "questionType": 2,
+      "question": "Der Vergleich von Hashwerten ist eine einfache und effiziente Methode, um Veränderungen festzustellen. Welche der folgenden Aussagen über Hashwerte sind korrekt?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Beim Hashing werden Daten verglichen, indem der Inhalt Stück für Stück verglichen wird.",
+          "correct": false
+        },
+        {
+          "text": "Wenn alle kryptographischen Hashwerte unterschiedlich sind, sind auch alle betrachteten Daten unterschiedlich.",
+          "correct": true
+        },
+        {
+          "text": "Wenn zwei oder mehr der kryptografischen Hashwerte identisch sind, sind auch ihre entsprechenden Eingabedaten identisch.",
+          "correct": true
+        },
+        {
+          "text": "Eine Manipulation der zugrundeliegenden Daten kann erkannt werden, da der Zeitstempel des Hashwertes abweicht.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 38
+    },
+    {
+      "id": "C1-03",
+      "section": "C1",
+      "topic": "Kryptografische Hashfunktionen",
+      "questionType": 2,
+      "question": "Welche der folgenden Aussagen über die Rolle kryptografischer Hash-Funktionen in der Blockchain-Sicherheit sind wahr?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Sie ermöglichen das Reverse Engineering der Originaldaten.",
+          "correct": false
+        },
+        {
+          "text": "Sie stellen sicher, dass keine zwei verschiedenen Datenteile denselben Hashwert haben können.",
+          "correct": true
+        },
+        {
+          "text": "Sie ermöglichen die schnelle Erstellung von Hash-Werten aus beliebigen Datentypen.",
+          "correct": true
+        },
+        {
+          "text": "Sie sagen den Hash-Wert auf Basis der Eingabedaten voraus.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 39
+    },
+    {
+      "id": "C1-04",
+      "section": "C1",
+      "topic": "Kryptografische Hashfunktionen",
+      "questionType": 3,
+      "question": "Welchen Zweck hat der Einsatz kryptografischer Hash-Funktionen für die Datensicherheit in Blockchains? Maximal zehn Wörter!",
+      "points": 6,
+      "answers": [
+        {
+          "text": "Um die Datenintegrität sicherzustellen und jegliche Änderungen zu erkennen.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 40
+    },
+    {
+      "id": "C2-01",
+      "section": "C2",
+      "topic": "Hash-Referenzen",
+      "questionType": 1,
+      "question": "Welche Hauptfunktion haben Hash-Referenzen bei der Aufrechterhaltung der Datenintegrität?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Um den Datenabruf zu beschleunigen",
+          "correct": false
+        },
+        {
+          "text": "Um sicherzustellen, dass die referenzierten Daten nicht verändert wurden",
+          "correct": true
+        },
+        {
+          "text": "Zur Erhöhung der Datenspeicherkapazität",
+          "correct": false
+        }
+      ],
+      "sourceImage": 41
+    },
+    {
+      "id": "C2-02",
+      "section": "C2",
+      "topic": "Hash-Referenzen",
+      "questionType": 3,
+      "question": "Warum sind Hash-Referenzen entscheidend für die Erkennung von Datenveränderungen in der Blockchain? Maximal ein Satz!",
+      "points": 6,
+      "answers": [
+        {
+          "text": "Sie bestätigen, dass die Daten, auf die sie verweisen, nicht geändert wurden; Jede Änderung macht die Referenz ungültig und signalisiert eine Änderung.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 42
+    },
+    {
+      "id": "C2-03",
+      "section": "C2",
+      "topic": "Nonce",
+      "questionType": 3,
+      "question": "Welche Herausforderungen bringt die Anforderung einer Nonce beim Lösen von Hash-Rätseln mit sich? Max. ein Satz!",
+      "points": 6,
+      "answers": [
+        {
+          "text": "Das Finden der richtigen Nonce erfordert Versuch und Irrtum und Raten, bis der Hash-Wert der kombinierten Daten den festgelegten Schwierigkeitsbeschränkungen entspricht.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 43
+    },
+    {
+      "id": "C2-04",
+      "section": "C2",
+      "topic": "Hash-Referenzen",
+      "questionType": 1,
+      "question": "Wie weisen beschädigte Hash-Referenzen auf Datenintegritätsprobleme hin?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Sie verbessern die Datenverschlüsselung.",
+          "correct": false
+        },
+        {
+          "text": "Sie deuten darauf hin, dass Daten geändert wurden, nachdem die Referenz erstellt wurde.",
+          "correct": true
+        },
+        {
+          "text": "Sie haben keinen Einfluss auf die Datenintegrität.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 44
+    },
+    {
+      "id": "C2-05",
+      "section": "C2",
+      "topic": "Hash-Funktionen",
+      "questionType": 2,
+      "question": "Welche Eigenschaften kryptografischer Hash-Funktionen sind für die Blockchain-Sicherheit wesentlich?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Deterministische Natur",
+          "correct": true
+        },
+        {
+          "text": "Reverse-Engineering-Fähigkeit",
+          "correct": false
+        },
+        {
+          "text": "Kollisionssichere Eigenschaften",
+          "correct": true
+        },
+        {
+          "text": "Vorhersagbarkeit von Hashwerten",
+          "correct": false
+        }
+      ],
+      "sourceImage": 45
+    },
+    {
+      "id": "C2-06",
+      "section": "C2",
+      "topic": "Dynamische Datensatzstruktur",
+      "questionType": 1,
+      "question": "Welche Bedeutung hat der Kopf der Kette in einer dynamischen Datensatzstruktur?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Für die Struktur ist es irrelevant.",
+          "correct": false
+        },
+        {
+          "text": "Es verweist auf den zuletzt hinzugefügten Datensatz.",
+          "correct": true
+        },
+        {
+          "text": "Es verschlüsselt die gesamte Datenkette.",
+          "correct": false
+        }
+      ],
+      "sourceImage": 46
+    },
+    {
+      "id": "C2-07",
+      "section": "C2",
+      "topic": "Hash-Referenzen",
+      "questionType": 1,
+      "question": "Was sind die Hauptfunktionen von Hash-Referenzen in der Blockchain-Technologie?",
+      "points": 1,
+      "answers": [
+        {
+          "text": "Gewährleistung der Datenintegrität",
+          "correct": true
+        },
+        {
+          "text": "Beschleunigung des Datenabrufs",
+          "correct": false
+        },
+        {
+          "text": "Datenverschlüsselung verhindern",
+          "correct": false
+        }
+      ],
+      "sourceImage": 47
+    },
+    {
+      "id": "C2-08",
+      "section": "C2",
+      "topic": "Hash-Rätsel",
+      "questionType": 3,
+      "question": "Beschreiben Sie die Rolle von Hash-Rätseln in der Blockchain. Max. drei Wörter!",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Arbeitsnachweis.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 48
+    },
+    {
+      "id": "C2-09",
+      "section": "C2",
+      "topic": "Merkle-Baum",
+      "questionType": 3,
+      "question": "Erklären Sie die Bedeutung von Merkle-Bäumen. Max. vier Worte!",
+      "points": 3,
+      "answers": [
+        {
+          "text": "Effiziente Gruppierung und Zugriff.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 49
+    },
+    {
+      "id": "C3-01",
+      "section": "C3",
+      "topic": "Verschlüsselung",
+      "questionType": 2,
+      "question": "Welche Eigenschaften besitzt ein Verschlüsselungsverfahren, das auf der paarweisen Verwendung zweier Schlüssel, einem privaten und einem öffentlichen Schlüssel, basiert? Mit dem privaten Schlüssel werden Daten verschlüsselt oder eine digitale Signatur erzeugt. Mit dem öffentlichen Schlüssel kann man Daten verschlüsseln und erzeugte Signaturen auf ihre Echtheit prüfen?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "asymmetrisch",
+          "correct": true
+        },
+        {
+          "text": "wird als Public-Key-Methode bezeichnet",
+          "correct": true
+        },
+        {
+          "text": "wird als Private-Key-Methode bezeichnet",
+          "correct": false
+        },
+        {
+          "text": "symmetrisch",
+          "correct": false
+        }
+      ],
+      "sourceImage": 50
+    },
+    {
+      "id": "C3-02",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 2,
+      "question": "Was unterscheidet die asymmetrische Kryptographie von der symmetrischen Kryptographie?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Dabei wird für die Ver- und Entschlüsselung derselbe Schlüssel verwendet.",
+          "correct": false
+        },
+        {
+          "text": "Es basiert auf einem einzigen Schlüssel für die Ver- und Entschlüsselung.",
+          "correct": false
+        },
+        {
+          "text": "Es verwendet zwei sich ergänzende Schlüssel zur Ver- und Entschlüsselung.",
+          "correct": true
+        },
+        {
+          "text": "Es verwendet komplexe Algorithmen zur Datenübertragung.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 51
+    },
+    {
+      "id": "C3-03",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 2,
+      "question": "Was sind die primären Funktionen von öffentlichen und privaten Schlüsseln in der asymmetrischen Kryptographie?",
+      "points": 2,
+      "answers": [
+        {
+          "text": "Identifizierung von Kontoinhabern und Entschlüsselung von Nachrichten.",
+          "correct": true
+        },
+        {
+          "text": "Verschlüsseln von Nachrichten und Sicherstellen der Datenintegrität.",
+          "correct": false
+        },
+        {
+          "text": "Erstellen digitaler Signaturen und Verschlüsseln von Daten.",
+          "correct": false
+        },
+        {
+          "text": "Nachrichten entschlüsseln und Transaktionen autorisieren.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 52
+    },
+    {
+      "id": "C3-04",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 3,
+      "question": "Beschreiben Sie die wichtigsten Schritte zur Erstellung einer digitalen Signatur in der asymmetrischen Kryptographie. Maximal vier Wörter!",
+      "points": 4,
+      "answers": [
+        {
+          "text": "Transaktion, Hash, Verschlüsselung, Link.",
+          "correct": true
+        }
+      ],
+      "sourceImage": 53
+    },
+    {
+      "id": "C3-06",
+      "section": "C3",
+      "topic": "Digitale Unterschrift",
+      "questionType": 3,
+      "question": "Erklären Sie kurz, wie digitale Signaturen die Echtheit von Nachrichten überprüfen. Maximal sechs Wörter!",
+      "points": 6,
+      "sourceImage": 54,
+      "answers": [
+        {
+          "text": "Hash erstellen, Signatur entschlüsseln, Hashes vergleichen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-07",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 1,
+      "question": "Was ist der primäre Zweck eines privaten Schlüssels in der asymmetrischen Kryptographie?",
+      "points": 1,
+      "sourceImage": 55,
+      "answers": [
+        {
+          "text": "Identifizieren von Kontoinhabern.",
+          "correct": false
+        },
+        {
+          "text": "Nachrichten verschlüsseln.",
+          "correct": false
+        },
+        {
+          "text": "Verschlüsselten Text entschlüsseln.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-08",
+      "section": "C3",
+      "topic": "Digitale Unterschrift",
+      "questionType": 1,
+      "question": "Welche Bedeutung hat die Erstellung einer digitalen Signatur für eine Transaktion in der Blockchain?",
+      "points": 1,
+      "sourceImage": 56,
+      "answers": [
+        {
+          "text": "Identifizierung des Empfängers der Transaktion.",
+          "correct": false
+        },
+        {
+          "text": "Überprüfung der Echtheit der Transaktion.",
+          "correct": true
+        },
+        {
+          "text": "Verschlüsselung der Transaktionsdaten.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C3-09",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 1,
+      "question": "Welche Rolle spielt der öffentliche Schlüssel bei der sicheren Kommunikation mittels asymmetrischer Kryptographie?",
+      "points": 1,
+      "sourceImage": 57,
+      "answers": [
+        {
+          "text": "Verschlüsseln von Nachrichten für den Absender.",
+          "correct": false
+        },
+        {
+          "text": "Entschlüsseln von Nachrichten für den Absender.",
+          "correct": false
+        },
+        {
+          "text": "Verschlüsseln von Nachrichten für den Empfänger.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-10",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 3,
+      "question": "Wie stellt asymmetrische Kryptographie den Eigentumsübergang bei Blockchain-Transaktionen sicher? Maximal sechs Wörter!",
+      "points": 4,
+      "sourceImage": 58,
+      "answers": [
+        {
+          "text": "Durch Unterzeichnen und Verifizieren von Transaktionen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C3-11",
+      "section": "C3",
+      "topic": "Kryptographie",
+      "questionType": 1,
+      "question": "Wie sorgt die asymmetrische Kryptografie für eine sichere Kommunikation zwischen den Parteien?",
+      "points": 1,
+      "sourceImage": 59,
+      "answers": [
+        {
+          "text": "Durch die Verwendung desselben Schlüssels für die Verschlüsselung und Entschlüsselung.",
+          "correct": false
+        },
+        {
+          "text": "Durch die Verschlüsselung von Nachrichten mit einem privaten Schlüssel.",
+          "correct": false
+        },
+        {
+          "text": "Indem sichergestellt wird, dass nur der Besitzer des privaten Schlüssels verschlüsselten Text entschlüsseln kann.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-01",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 3,
+      "question": "Beschreiben Sie die Konsequenzen einer Änderung einer Transaktion in der Blockchain. Max. vier Worte!",
+      "points": 3,
+      "sourceImage": 60,
+      "answers": [
+        {
+          "text": "Die gesamte Blockchain wird ungültig.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-02",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 1,
+      "question": "Was passiert, wenn eine Hash-Referenz innerhalb eines Blockheaders geändert wird?",
+      "points": 1,
+      "sourceImage": 61,
+      "answers": [
+        {
+          "text": "Nur der Blockheader wird ungültig.",
+          "correct": false
+        },
+        {
+          "text": "Der gesamte Block wird ungültig.",
+          "correct": true
+        },
+        {
+          "text": "Nur die referenzierte Transaktion wird ungültig.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-03",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 2,
+      "question": "Welche Auswirkungen haben Hash-Referenzänderungen auf die Integrität des Merkle-Baums?",
+      "points": 2,
+      "sourceImage": 62,
+      "answers": [
+        {
+          "text": "Die Wurzel des Merkle-Baums wird ungültig.",
+          "correct": true
+        },
+        {
+          "text": "Es ist nur der betroffene Zweig des Merkle-Baums betroffen.",
+          "correct": false
+        },
+        {
+          "text": "Die Merkle-Baumstruktur bleibt davon unberührt.",
+          "correct": false
+        },
+        {
+          "text": "Die Blockchain-Datenstruktur wird ungültig.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-04",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 2,
+      "question": "Was passiert, wenn eine Transaktion innerhalb der Blockchain ersetzt wird?",
+      "points": 2,
+      "sourceImage": 63,
+      "answers": [
+        {
+          "text": "Die gesamte Merkle-Baumstruktur ist ungültig.",
+          "correct": true
+        },
+        {
+          "text": "Nur die ersetzte Transaktion wird ungültig.",
+          "correct": false
+        },
+        {
+          "text": "Der Block, der die ersetzte Transaktion enthält, wird ungültig.",
+          "correct": true
+        },
+        {
+          "text": "Die Blockchain bleibt intakt.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-05",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 3,
+      "question": "Erläutern Sie den Prozess zur Gewährleistung der Datenintegrität beim Ändern von Transaktionen. Max. sechs Wörter!",
+      "points": 4,
+      "sourceImage": 64,
+      "answers": [
+        {
+          "text": "Aktualisieren Sie alle Hash-Referenzen nacheinander.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "C4-06",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 1,
+      "question": "Was ist die größte Herausforderung bei der Aufrechterhaltung der Datenintegrität in der Blockchain?",
+      "points": 1,
+      "sourceImage": 65,
+      "answers": [
+        {
+          "text": "Gewährleistung einer schnellen Transaktionsabwicklung.",
+          "correct": false
+        },
+        {
+          "text": "Bewahrung der Transaktionsreihenfolge.",
+          "correct": true
+        },
+        {
+          "text": "Verwalten der Netzwerkskalierbarkeit.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "C4-07",
+      "section": "C4",
+      "topic": "Transaktionen ändern",
+      "questionType": 1,
+      "question": "Wie erkennt und verhindert die Blockchain Transaktionsmanipulationen durch Erneuerung der Hash-Referenz?",
+      "points": 1,
+      "sourceImage": 66,
+      "answers": [
+        {
+          "text": "Durch die Verschlüsselung aller Transaktionsdaten.",
+          "correct": false
+        },
+        {
+          "text": "Durch kontinuierliche Überwachung des Netzwerkverkehrs.",
+          "correct": false
+        },
+        {
+          "text": "Durch Erneuerung aller von Änderungen betroffenen Hash-Referenzen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-01",
+      "section": "D1",
+      "topic": "Korrektheit der Transaktionen",
+      "questionType": 2,
+      "question": "Nachdem der Akteur bestimmt wurde, der berechtigt ist, eine Transaktion zur Buchung vorzuschlagen, übernehmen alle anderen Akteure im System die Rolle von Validierern, die die Richtigkeit der Transaktionen prüfen. Welche der folgenden Arten von Richtigkeit werden von den Validierern geprüft?",
+      "points": 2,
+      "sourceImage": 67,
+      "answers": [
+        {
+          "text": "Semantische Korrektheit",
+          "correct": true
+        },
+        {
+          "text": "Richtigkeit der Autorisierung",
+          "correct": true
+        },
+        {
+          "text": "Richtigkeit der Authentifizierung",
+          "correct": false
+        },
+        {
+          "text": "Überprüfung der Richtigkeit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-02",
+      "section": "D1",
+      "topic": "Das Rätsel lösen",
+      "questionType": 1,
+      "question": "Die Arbeit zur Lösung des Rätsels wird angemessen vergütet. Diese Vergütung soll die aufgewendete Energie (und den Einsatz spezieller Hardware) kompensieren und zudem einen Gewinn ermöglichen. Wie nennt man diese Vergütung?",
+      "points": 1,
+      "sourceImage": 68,
+      "answers": [
+        {
+          "text": "Blockbelohnung",
+          "correct": true
+        },
+        {
+          "text": "Bergbaubelohnung",
+          "correct": false
+        },
+        {
+          "text": "Beweisbelohnung",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-03",
+      "section": "D1",
+      "topic": "Bestätigung der Echtheit",
+      "questionType": 3,
+      "question": "Anstelle einer zentralen Instanz bestätigen alle Akteure im Peer-to-Peer-Netzwerk der Blockchain-Anwendung die Authentizität ihrer Austauschaktionen. Wie heißt diese gemeinsame Bestätigung? Maximal ein Wort!",
+      "points": 2,
+      "sourceImage": 69,
+      "answers": [
+        {
+          "text": "Konsens",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-04",
+      "section": "D1",
+      "topic": "Bestätigung der Autorität",
+      "questionType": 3,
+      "question": "Welches Konzept wird hier beschrieben: „Die Kommunikation zwischen Individuen, bei der sich die Frage stellt, unter welchen Umständen Signale ehrlich oder unehrlich sein können.“ Der Kandidat muss etwas Kostspieliges und Schwieriges tun, etwa einen Laden überfallen oder sich ein Gangsymbol tätowieren lassen. Dann sie oder er gilt als vertrauenswürdig.“ Max. zwei Wörter!",
+      "points": 3,
+      "sourceImage": 70,
+      "answers": [
+        {
+          "text": "Kostspielige Signalisierung/kostspielige Signalisierung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-05",
+      "section": "D1",
+      "topic": "Validatoren in der Blockchain",
+      "questionType": 1,
+      "question": "Welche Rolle spielen Validatoren in einer Blockchain?",
+      "points": 1,
+      "sourceImage": 71,
+      "answers": [
+        {
+          "text": "Um neue Transaktionen vorzuschlagen",
+          "correct": false
+        },
+        {
+          "text": "Um kryptografische Rätsel zu lösen",
+          "correct": false
+        },
+        {
+          "text": "Zur Überprüfung der Korrektheit von Transaktionen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-06",
+      "section": "D1",
+      "topic": "Consesus-Mechanismus",
+      "questionType": 1,
+      "question": "Welcher Konsensmechanismus kombiniert Proof of Work (PoW) mit Proof of Stake (PoS)?",
+      "points": 1,
+      "sourceImage": 72,
+      "answers": [
+        {
+          "text": "Wichtigkeitsnachweis (PoI)",
+          "correct": false
+        },
+        {
+          "text": "Aktivitätsnachweis (PoAc)",
+          "correct": true
+        },
+        {
+          "text": "Nachweis des Einsatzes (PoS)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-07",
+      "section": "D1",
+      "topic": "Integrität",
+      "questionType": 1,
+      "question": "Wie können Akteure, die die Integrität der Blockchain kompromittieren, bestraft werden?",
+      "points": 1,
+      "sourceImage": 73,
+      "answers": [
+        {
+          "text": "Belohnen Sie sie mit zusätzlichen Token",
+          "correct": false
+        },
+        {
+          "text": "Rückforderung der Belohnung für ungültige Blöcke",
+          "correct": true
+        },
+        {
+          "text": "Erhöhung ihrer Auswahlchancen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D1-08",
+      "section": "D1",
+      "topic": "Integrität",
+      "questionType": 1,
+      "question": "Welches Merkmal unterscheidet Proof of Importance (PoI) von Proof of Stake (PoS)?",
+      "points": 1,
+      "sourceImage": 74,
+      "answers": [
+        {
+          "text": "Reichtum der Schauspieler",
+          "correct": false
+        },
+        {
+          "text": "Zufällige Auswahl der Validierer",
+          "correct": false
+        },
+        {
+          "text": "Aktive Mitarbeit im Netzwerk",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-09",
+      "section": "D1",
+      "topic": "Konsens",
+      "questionType": 3,
+      "question": "Erklären Sie das Konzept des Konsenses in einer Blockchain. Maximal zehn Wörter!",
+      "points": 6,
+      "sourceImage": 75,
+      "answers": [
+        {
+          "text": "Einigung der Netzwerkteilnehmer über die Gültigkeit von Transaktionen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D1-10",
+      "section": "D1",
+      "topic": "Konsens",
+      "questionType": 3,
+      "question": "Was ist der Hauptnachteil des Proof of Work (PoW) Konsensmechanismus? Maximal sechs Wörter!",
+      "points": 6,
+      "sourceImage": 76,
+      "answers": [
+        {
+          "text": "Hoher Energieverbrauch und Rechenintensität.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-01",
+      "section": "D2",
+      "topic": "Autorisierung von Transaktionsketten",
+      "questionType": 3,
+      "question": "Wer entscheidet, welcher Zweig einer Blockchain erweitert wird, wenn es eine Abzweigung gibt? Max. ein Satz!",
+      "points": 4,
+      "sourceImage": 77,
+      "answers": [
+        {
+          "text": "Der Schauspieler, der als Erster das Rätsel eines neuen Blocks löst.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-02",
+      "section": "D2",
+      "topic": "Manipulationsprävention",
+      "questionType": 2,
+      "question": "Nach welchen Kriterien wird die gültige Transaktionsreihenfolge in einer Blockchain ermittelt?",
+      "points": 2,
+      "sourceImage": 78,
+      "answers": [
+        {
+          "text": "Das Kriterium der längsten Kette",
+          "correct": true
+        },
+        {
+          "text": "Das Kriterium der schwersten Kette",
+          "correct": true
+        },
+        {
+          "text": "Zufällige Auswahl",
+          "correct": false
+        },
+        {
+          "text": "Konsens aller Akteure",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D2-03",
+      "section": "D2",
+      "topic": "Gültige Transaktionen",
+      "questionType": 1,
+      "question": "Was bestimmt, welcher Zweig einer Blockchain erweitert wird, wenn es einen Fork gibt?",
+      "points": 1,
+      "sourceImage": 79,
+      "answers": [
+        {
+          "text": "Zufall",
+          "correct": false
+        },
+        {
+          "text": "Konsens aller Akteure",
+          "correct": true
+        },
+        {
+          "text": "Zufällige Auswahl",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D2-04",
+      "section": "D2",
+      "topic": "Verwaiste Blöcke",
+      "questionType": 1,
+      "question": "Was passiert mit verwaisten Blöcken in einer Blockchain?",
+      "points": 1,
+      "sourceImage": 80,
+      "answers": [
+        {
+          "text": "Sie werden zur Vergütung zurückgefordert",
+          "correct": false
+        },
+        {
+          "text": "Sie werden verarbeitet, um Teil der autorisierten Historie zu werden",
+          "correct": false
+        },
+        {
+          "text": "Sie werden von den Schauspielern verlassen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-05",
+      "section": "D2",
+      "topic": "Manipulationsprävention",
+      "questionType": 1,
+      "question": "Wie sorgt die Blockchain für Manipulationssicherheit?",
+      "points": 1,
+      "sourceImage": 81,
+      "answers": [
+        {
+          "text": "Durch Mehrheitskontrolle der Rechenleistung",
+          "correct": true
+        },
+        {
+          "text": "Durch zufällige Auswahl von Blöcken",
+          "correct": false
+        },
+        {
+          "text": "Durch die Durchsetzung strenger Konsensregeln",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D2-06",
+      "section": "D2",
+      "topic": "Verwaiste Blöcke",
+      "questionType": 2,
+      "question": "Wie werden verwaiste Blöcke in einer Blockchain behandelt?",
+      "points": 2,
+      "sourceImage": 82,
+      "answers": [
+        {
+          "text": "Sie werden von den Schauspielern verlassen",
+          "correct": true
+        },
+        {
+          "text": "Sie werden zur Vergütung zurückgefordert",
+          "correct": true
+        },
+        {
+          "text": "Sie werden verarbeitet, um Teil der autorisierten Historie zu werden",
+          "correct": false
+        },
+        {
+          "text": "Sie dienen der Erweiterung der Blockchain",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D2-07",
+      "section": "D2",
+      "topic": "Authorizing chains of transactions",
+      "questionType": 2,
+      "question": "Welche Konsequenzen hat die Auswahl einer Kette als maßgebliche Version der Transaktionsdaten?",
+      "points": 2,
+      "sourceImage": 83,
+      "answers": [
+        {
+          "text": "Verwaiste Blöcke",
+          "correct": true
+        },
+        {
+          "text": "Zurückgeforderte Vergütung",
+          "correct": false
+        },
+        {
+          "text": "Klärung der Eigentumsverhältnisse",
+          "correct": true
+        },
+        {
+          "text": "Vorbereitung von Transaktionen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "D2-08",
+      "section": "D2",
+      "topic": "Autorisierung von Transaktionsketten",
+      "questionType": 3,
+      "question": "Welchen Zweck hat die Wahl der längsten bzw. schwersten Kette?",
+      "points": 6,
+      "sourceImage": 84,
+      "answers": [
+        {
+          "text": "Um die maßgebliche Version des Transaktionsverlaufs zu ermitteln.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "D2-09",
+      "section": "D2",
+      "topic": "Autorisierung von Transaktionsketten",
+      "questionType": 2,
+      "question": "Was bestimmt, welcher Block einer Blockchain hinzugefügt wird, wenn widersprüchliche Zweige vorhanden sind?",
+      "points": 2,
+      "sourceImage": 85,
+      "answers": [
+        {
+          "text": "Zufall",
+          "correct": true
+        },
+        {
+          "text": "Mehrheitliche Zustimmung unter den Akteuren",
+          "correct": false
+        },
+        {
+          "text": "Zufällige Auswahl",
+          "correct": false
+        },
+        {
+          "text": "Konsens aller Akteure",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-01",
+      "section": "E1",
+      "topic": "Smart Contract",
+      "questionType": 3,
+      "question": "Was ist ein Smart Contract? Geben Sie eine kurze Definition (maximal eine Phrase).",
+      "points": 4,
+      "sourceImage": 86,
+      "answers": [
+        {
+          "text": "Ein Smart Contract ist ein Computerprotokoll, das die Interaktionen zwischen Akteuren in jeder Art von Blockchain bestimmt.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-02",
+      "section": "E1",
+      "topic": "Smart Contracts",
+      "questionType": 1,
+      "question": "Was ist die Kernfunktion eines Smart Contracts?",
+      "points": 1,
+      "sourceImage": 87,
+      "answers": [
+        {
+          "text": "Bestimmt die Blockchain-Architektur",
+          "correct": false
+        },
+        {
+          "text": "Verwaltet die Netzwerksicherheit",
+          "correct": false
+        },
+        {
+          "text": "Regelt Transaktionsdetails",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-03",
+      "section": "E1",
+      "topic": "Sicherheitsaspekte",
+      "questionType": 3,
+      "question": "Was unterscheidet öffentliche und private Blockchains? Max. fünf Worte!",
+      "points": 4,
+      "sourceImage": 88,
+      "answers": [
+        {
+          "text": "Zugriffsberechtigungen und Konsensmechanismen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-04",
+      "section": "E1",
+      "topic": "Öffentliche und private Blockchains",
+      "questionType": 1,
+      "question": "Was unterscheidet öffentliche und private Blockchains?",
+      "points": 1,
+      "sourceImage": 89,
+      "answers": [
+        {
+          "text": "Netzwerkgröße",
+          "correct": false
+        },
+        {
+          "text": "Zugriffsberechtigungen",
+          "correct": true
+        },
+        {
+          "text": "Verschlüsselungsalgorithmen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-05",
+      "section": "E1",
+      "topic": "Entwurfsüberlegungen",
+      "questionType": 2,
+      "question": "Welche Designparameter sollten bei der Entwicklung von Blockchain-Anwendungen berücksichtigt werden?",
+      "points": 2,
+      "sourceImage": 90,
+      "answers": [
+        {
+          "text": "Öffentliche vs. private Blockchain",
+          "correct": true
+        },
+        {
+          "text": "Transparenz vs. Privatsphäre",
+          "correct": true
+        },
+        {
+          "text": "Netzwerkgeschwindigkeit",
+          "correct": false
+        },
+        {
+          "text": "Proof-of-Work im Vergleich zu Proof-of-Stake",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-06",
+      "section": "E1",
+      "topic": "Datenprivatsphäre",
+      "questionType": 2,
+      "question": "Welche Ansätze werden verwendet, um Sicherheit und Geschwindigkeit in Blockchain-Systemen auszubalancieren?",
+      "points": 2,
+      "sourceImage": 91,
+      "answers": [
+        {
+          "text": "Public-Key-Verschlüsselung",
+          "correct": false
+        },
+        {
+          "text": "Arbeitsnachweis (PoW)",
+          "correct": true
+        },
+        {
+          "text": "Berechtigungsbasierte Blockchains",
+          "correct": true
+        },
+        {
+          "text": "Datenverschleierungstechniken",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-07",
+      "section": "E1",
+      "topic": "Öffentliche und private Blockchains",
+      "questionType": 1,
+      "question": "Welcher Konsensmechanismus eignet sich für private Blockchains mit einer zentralen Autorität?",
+      "points": 1,
+      "sourceImage": 92,
+      "answers": [
+        {
+          "text": "Autoritätsnachweis (PoA)",
+          "correct": true
+        },
+        {
+          "text": "Arbeitsnachweis (PoW)",
+          "correct": false
+        },
+        {
+          "text": "Proof-of-Stake (PoS)",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-08",
+      "section": "E1",
+      "topic": "Öffentliche und private Blockchains",
+      "questionType": 1,
+      "question": "Welche Rolle spielt der private Schlüssel bei der Blockchain-Sicherheit?",
+      "points": 1,
+      "sourceImage": 93,
+      "answers": [
+        {
+          "text": "Verifiziert Netzwerkknoten",
+          "correct": false
+        },
+        {
+          "text": "Erzeugt neue Blöcke",
+          "correct": false
+        },
+        {
+          "text": "Autorisiert Eigentum und Transaktionen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-09",
+      "section": "E1",
+      "topic": "Blockchain-Skalierbarkeit",
+      "questionType": 1,
+      "question": "Welche Herausforderungen stellen die Skalierbarkeit der Blockchain dar?",
+      "points": 1,
+      "sourceImage": 94,
+      "answers": [
+        {
+          "text": "Hash-Rätsel lösen",
+          "correct": true
+        },
+        {
+          "text": "Konsensmechanismen",
+          "correct": false
+        },
+        {
+          "text": "Netzwerk-Latenz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-10",
+      "section": "E1",
+      "topic": "Smart Contracts",
+      "questionType": 2,
+      "question": "Wie unterscheidet sich ein Smart Contract von einem herkömmlichen Rechtsvertrag?",
+      "points": 2,
+      "sourceImage": 95,
+      "answers": [
+        {
+          "text": "Menschliche Interpretation",
+          "correct": false
+        },
+        {
+          "text": "Notarielle Genehmigung erforderlich",
+          "correct": false
+        },
+        {
+          "text": "Protokollbasiert",
+          "correct": true
+        },
+        {
+          "text": "Automatisierte Ausführung",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-11",
+      "section": "E1",
+      "topic": "Datenprivatsphäre",
+      "questionType": 2,
+      "question": "Was sind die Herausforderungen bei der Gewährleistung des Datenschutzes in Blockchains?",
+      "points": 2,
+      "sourceImage": 96,
+      "answers": [
+        {
+          "text": "Konformität mit gesetzlichen Vorschriften",
+          "correct": true
+        },
+        {
+          "text": "Netzüberlastung",
+          "correct": false
+        },
+        {
+          "text": "Mangelnde Flexibilität",
+          "correct": true
+        },
+        {
+          "text": "Effizienz des Konsensmechanismus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E1-12",
+      "section": "E1",
+      "topic": "Sicherheitsaspekte",
+      "questionType": 3,
+      "question": "Welche Rolle spielt ein privater Schlüssel bei der Blockchain-Sicherheit? Max. vier Worte!",
+      "points": 4,
+      "sourceImage": 97,
+      "answers": [
+        {
+          "text": "Autorisiert Eigentum und Transaktionen.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E1-13",
+      "section": "E1",
+      "topic": "Konsensalgorithmus",
+      "questionType": 1,
+      "question": "Der Konsensalgorithmus beinhaltet das sogenannte Trilemma. Sicherheit und Dezentralisierung sind zwei Aspekte des Trilemmas. Was ist der dritte?",
+      "points": 1,
+      "sourceImage": 98,
+      "answers": [
+        {
+          "text": "Benutzerfreundlichkeit",
+          "correct": false
+        },
+        {
+          "text": "Skalierbarkeit",
+          "correct": true
+        },
+        {
+          "text": "Interoperabilität",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-01",
+      "section": "E3",
+      "topic": "Mikrotransaktionen",
+      "questionType": 3,
+      "question": "Smart Contracts können Mikrotransaktionen für verschiedene Abrechnungsarten ermöglichen. Sie könnten beispielsweise zur Ausgabenkontrolle eingesetzt werden: Sie können Ihrer Tochter/Ihrem Sohn 20 Euro geben, mit der Bedingung, dass das Geld nicht für Fast Food ausgegeben werden kann und für Kinokarten nur dann, wenn die Vorführung nicht nachmittags stattfindet, wenn sie /er sollte eigentlich ihre/seine Hausaufgaben machen. Welche Art von Instrument wird hier erwähnt, um das durch die Mikrotransaktion abgewickelte Geld zu speichern? Max. zwei Wörter.",
+      "points": 2,
+      "sourceImage": 99,
+      "answers": [
+        {
+          "text": "Digitale Geldbörse",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-02",
+      "section": "E3",
+      "topic": "Blockchain und Industrie",
+      "questionType": 1,
+      "question": "Wie können Smart Contracts der Gesundheitsbranche zugute kommen?",
+      "points": 1,
+      "sourceImage": 100,
+      "answers": [
+        {
+          "text": "Durch die Regulierung des Energieverbrauchs",
+          "correct": false
+        },
+        {
+          "text": "Durch die Automatisierung von Immobilientransaktionen",
+          "correct": false
+        },
+        {
+          "text": "Durch die Verhinderung von Fehlzahlungen und Betrug",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-03",
+      "section": "E3",
+      "topic": "Blockchain und Industrie",
+      "questionType": 2,
+      "question": "Welche Herausforderungen sind mit dem Konsensmechanismus beim Blockchain-Design verbunden?",
+      "points": 2,
+      "sourceImage": 101,
+      "answers": [
+        {
+          "text": "Ausgewogenheit zwischen Sicherheit, Skalierbarkeit und Dezentralisierung",
+          "correct": true
+        },
+        {
+          "text": "Gewährleistung des Datenschutzes",
+          "correct": false
+        },
+        {
+          "text": "Umweltauswirkungen berücksichtigen",
+          "correct": true
+        },
+        {
+          "text": "Bewältigung von Netzwerküberlastungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-04",
+      "section": "E3",
+      "topic": "Blockchain und Industrie",
+      "questionType": 3,
+      "question": "Wie kann die Blockchain-Technologie die Transparenz und Effizienz in Lieferketten verbessern? Max. ein Satz!",
+      "points": 6,
+      "sourceImage": 102,
+      "answers": [
+        {
+          "text": "Durch die Bereitstellung einer sicheren und transparenten Nachverfolgung von Lieferkettendaten für alle Beteiligten.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-05",
+      "section": "E3",
+      "topic": "Blockchain und Industrie",
+      "questionType": 1,
+      "question": "Was ist ein wesentlicher Vorteil des Einsatzes von Blockchain in der Automobilindustrie?",
+      "points": 1,
+      "sourceImage": 103,
+      "answers": [
+        {
+          "text": "Speichern leicht zugänglicher Informationen zur Fahrzeugwartung und zum Besitzverlauf",
+          "correct": true
+        },
+        {
+          "text": "Reduzierung der Herstellungskosten",
+          "correct": false
+        },
+        {
+          "text": "Verbesserung der Kraftstoffeffizienz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-06",
+      "section": "E3",
+      "topic": "Blockchain-Integration",
+      "questionType": 2,
+      "question": "Welche praktischen Überlegungen sind bei der Blockchain-Integration wichtig?",
+      "points": 2,
+      "sourceImage": 104,
+      "answers": [
+        {
+          "text": "Erreichen hoher Netzwerkgeschwindigkeiten",
+          "correct": false
+        },
+        {
+          "text": "Gewährleistung der Datensicherheit und -integrität",
+          "correct": true
+        },
+        {
+          "text": "Anstreben der Interoperabilität mit bestehenden Systemen",
+          "correct": true
+        },
+        {
+          "text": "Minimierung gesetzlicher Compliance-Anforderungen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-07",
+      "section": "E3",
+      "topic": "Konsensmechanismen",
+      "questionType": 2,
+      "question": "Wie wirken sich unterschiedliche Konsensmechanismen auf die Blockchain-Leistung aus?",
+      "points": 2,
+      "sourceImage": 105,
+      "answers": [
+        {
+          "text": "Proof of Stake (PoS) ermöglicht schnellere Transaktionen auf Kosten der Sicherheit",
+          "correct": true
+        },
+        {
+          "text": "Proof of Authority (PoA) sorgt für Dezentralisierung mit langsameren Transaktionsgeschwindigkeiten",
+          "correct": false
+        },
+        {
+          "text": "Proof of Work (PoW) bietet Sicherheit, beeinträchtigt aber die Skalierbarkeit",
+          "correct": true
+        },
+        {
+          "text": "Proof of Honesty (PoH) bietet eine höhere Skalierbarkeit, aber geringere Transaktionsgeschwindigkeiten",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-08",
+      "section": "E3",
+      "topic": "Blockchain-Integration",
+      "questionType": 3,
+      "question": "Welche Herausforderungen sind mit der Integration der Blockchain in aktuelle Unternehmenssysteme verbunden? Max. ein Satz!",
+      "points": 6,
+      "sourceImage": 106,
+      "answers": [
+        {
+          "text": "Gewährleistung der Interoperabilität und Einhaltung gesetzlicher Rahmenbedingungen bei gleichzeitiger Wahrung der Datenintegrität.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "E3-09",
+      "section": "E3",
+      "topic": "Smart Contracts",
+      "questionType": 1,
+      "question": "Welche Art von Transaktionen können Smart Contracts ermöglichen?",
+      "points": 1,
+      "sourceImage": 107,
+      "answers": [
+        {
+          "text": "Mikrotransaktionen für verschiedene Abrechnungsarten",
+          "correct": true
+        },
+        {
+          "text": "Makrotransaktionen für Großinvestitionen",
+          "correct": false
+        },
+        {
+          "text": "Transaktionsverträge für Regierungsprojekte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-10",
+      "section": "E3",
+      "topic": "Design von Blockchains",
+      "questionType": 1,
+      "question": "Welcher Parameter stellt eine Herausforderung beim Design von Blockchain-Anwendungen dar?",
+      "points": 1,
+      "sourceImage": 108,
+      "answers": [
+        {
+          "text": "Ausgewogenheit zwischen Sicherheit, Skalierbarkeit und Dezentralisierung",
+          "correct": true
+        },
+        {
+          "text": "Erreichen hoher Netzwerkgeschwindigkeiten",
+          "correct": false
+        },
+        {
+          "text": "Minimierung des Energieverbrauchs",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "E3-11",
+      "section": "E3",
+      "topic": "Blockchain und Industrie",
+      "questionType": 3,
+      "question": "Wie kann die Blockchain-Technologie das Personalmanagement stärken? Max. ein Satz!",
+      "points": 6,
+      "sourceImage": 109,
+      "answers": [
+        {
+          "text": "Durch die Verwendung intelligenter Verträge zur Automatisierung der Gehaltsabrechnung, der Sozialleistungen und der Leistungsanreize werden Transparenz und Effizienz verbessert.",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}
