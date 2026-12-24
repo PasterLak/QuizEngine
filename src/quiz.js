@@ -1,5 +1,5 @@
 import { store, storage } from './store.js';
-import { calculateSimilarity, getWordCount } from './utils.js';
+import { getAnswerSimilarity, getWordCount } from './utils.js';
 
 function getQuestionPoints(q) {
     if (q.points !== undefined && q.points !== null) return Number(q.points);
@@ -15,7 +15,7 @@ function renderTextFeedback(q) {
     const isCorrect = ansState.isCorrect;
     const textVal = ansState.selected || '';
     const correctAnswer = q.answers[0].text;
-    const sim = calculateSimilarity(textVal, correctAnswer);
+    const sim = getAnswerSimilarity(textVal, correctAnswer);
     
     let btnClass = isCorrect ? 'correct-override' : 'incorrect-override';
     let btnText = isCorrect ? 'Correct ✓' : 'Incorrect ✗';
@@ -412,7 +412,7 @@ export function submitAnswer() {
         const textAnswerEl = document.getElementById('text-answer');
         const textVal = textAnswerEl.value.trim();
         const correctAnswer = q.answers[0].text;
-        const sim = calculateSimilarity(textVal, correctAnswer);
+        const sim = getAnswerSimilarity(textVal, correctAnswer);
         
         isCorrect = sim >= 80;
     }
