@@ -23,11 +23,11 @@
           "correct": true
         },
         {
-          "text": "Como uma disciplina puramente operacional limitada ao planeamento",
+          "text": "Como uma disciplina puramente operacional limitada à calendarização",
           "correct": false
         },
         {
-          "text": "Como uma metodologia exclusiva da indústria tecnológica",
+          "text": "Como uma metodologia exclusiva do setor tecnológico",
           "correct": false
         }
       ]
@@ -71,7 +71,7 @@
       "sourceImage": 3,
       "answers": [
         {
-          "text": "Alterações climáticas, restrições de recursos, instabilidade geopolítica ou desigualdades crescentes (qualquer dois).",
+          "text": "Alterações climáticas, restrições de recursos, instabilidade geopolítica ou desigualdades crescentes (quaisquer dois).",
           "correct": true
         }
       ]
@@ -82,7 +82,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "Quais são as duas coisas que a norma fornece e que a tornam aplicável a várias indústrias e metodologias?",
+      "question": "Quais são as duas coisas que a norma fornece e que a tornam aplicável a vários setores e metodologias?",
       "points": 4,
       "sourceImage": 4,
       "answers": [
@@ -211,7 +211,7 @@
       "sourceImage": 10,
       "answers": [
         {
-          "text": "Programas agrupam projetos relacionados geridos coordenadamente para benefícios indisponíveis individualmente",
+          "text": "Programas agrupam projetos relacionados geridos de forma coordenada para obter benefícios que não estariam disponíveis individualmente",
           "correct": true
         },
         {
@@ -234,7 +234,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "O que fornece a governança organizacional para atingir os objetivos estratégicos e operacionais?",
+      "question": "O que fornece a governação organizacional para atingir os objetivos estratégicos e operacionais?",
       "points": 4,
       "sourceImage": 11,
       "answers": [
@@ -263,7 +263,7 @@
           "correct": false
         },
         {
-          "text": "Eliminando a necessidade de quadros de governança",
+          "text": "Eliminando a necessidade de quadros de governação",
           "correct": false
         }
       ]
@@ -347,7 +347,7 @@
           "correct": true
         },
         {
-          "text": "Fundo de comércio",
+          "text": "Goodwill",
           "correct": false
         }
       ]
@@ -463,7 +463,7 @@
           "correct": true
         },
         {
-          "text": "Stakeholders Internos e Externos",
+          "text": "Partes Interessadas Internas e Externas",
           "correct": false
         },
         {
@@ -523,7 +523,7 @@
           "correct": false
         },
         {
-          "text": "Sistemas de Tecnologia da Informação",
+          "text": "Sistemas de Tecnologias de Informação",
           "correct": false
         }
       ]
@@ -558,7 +558,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "Quem normalmente estabelece os Ativos de Processo Organizacional fora do projeto?",
+      "question": "Quem normalmente estabelece os Ativos de Processos Organizacionais fora do projeto?",
       "points": 2,
       "sourceImage": 25,
       "answers": [
@@ -574,7 +574,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 2,
-      "question": "Quais dos seguintes são exemplos de Ativos de Processo Organizacional?",
+      "question": "Quais dos seguintes são exemplos de Ativos de Processos Organizacionais?",
       "points": 2,
       "sourceImage": 26,
       "answers": [
@@ -799,7 +799,7 @@
       "sourceImage": 36,
       "answers": [
         {
-          "text": "Os proprietários do produto mantêm e priorizam os backlogs do produto para a entrega de funcionalidades valiosas.",
+          "text": "Os proprietários do produto mantêm e priorizam os backlogs do produto para a entrega de funcionalidades valiosas",
           "correct": true
         },
         {
@@ -846,7 +846,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 1,
-      "question": "De acordo com o capítulo, o que é que as funções impulsionam na entrega do projeto, em vez de títulos rígidos?",
+      "question": "De acordo com o capítulo, o que determina as funções na entrega do projeto, em vez de cargos rígidos?",
       "points": 1,
       "sourceImage": 38,
       "answers": [
@@ -914,7 +914,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 1,
-      "question": "Qual abordagem de coordenação envolve os membros da equipa a autoorganizarem-se, como nas abordagens ágeis?",
+      "question": "Qual abordagem de coordenação envolve os membros da equipa a auto-organizarem-se, como nas abordagens ágeis?",
       "points": 1,
       "sourceImage": 41,
       "answers": [
@@ -1050,7 +1050,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "O que contribui a função 'Aplicar Especialização' para um projeto?",
+      "question": "Com que contribui a função 'Aplicar Especialização' para um projeto?",
       "points": 5,
       "sourceImage": 47,
       "answers": [
@@ -1119,19 +1119,19 @@
       "sourceImage": 50,
       "answers": [
         {
-          "text": "Proativo",
+          "text": "Proativa",
           "correct": true
         },
         {
-          "text": "Orientado para o valor",
+          "text": "Orientada para o valor",
           "correct": true
         },
         {
-          "text": "Hierárquico",
+          "text": "Hierárquica",
           "correct": false
         },
         {
-          "text": "Prescritivo",
+          "text": "Prescritiva",
           "correct": false
         }
       ]
@@ -1191,15 +1191,15 @@
       "sourceImage": 53,
       "answers": [
         {
-          "text": "Proativo",
+          "text": "Proativa",
           "correct": false
         },
         {
-          "text": "Propriedade",
+          "text": "Sentido de propriedade",
           "correct": true
         },
         {
-          "text": "Orientado para o valor",
+          "text": "Orientada para o valor",
           "correct": false
         }
       ]
@@ -1210,7 +1210,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 2,
-      "question": "Quais dois princípios a dimensão orientada por valor incorpora?",
+      "question": "Quais dois princípios a dimensão orientada para o valor incorpora?",
       "points": 2,
       "sourceImage": 54,
       "answers": [
@@ -1238,7 +1238,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "Quais são os três elementos que compõem a 'tripla linha de fundo' referida na dimensão orientada por valor?",
+      "question": "Quais são os três elementos que compõem a 'triple bottom line' referida na dimensão orientada para o valor?",
       "points": 3,
       "sourceImage": 55,
       "answers": [
@@ -1287,7 +1287,7 @@
           "correct": true
         },
         {
-          "text": "Qualitativamente através de testemunhos ou benefícios sociais",
+          "text": "Qualitativamente através de testemunhos ou benefícios para a sociedade",
           "correct": true
         },
         {
@@ -1311,7 +1311,7 @@
       "sourceImage": 58,
       "answers": [
         {
-          "text": "inspecionar",
+          "text": "inspecione",
           "correct": true
         }
       ]
@@ -1322,7 +1322,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 2,
-      "question": "Quais dois são os principais traços de um líder responsável?",
+      "question": "Quais são dois traços-chave de um líder responsável?",
       "points": 2,
       "sourceImage": 59,
       "answers": [
@@ -1350,7 +1350,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 1,
-      "question": "O princípio Integrar Sustentabilidade envolve satisfazer as necessidades atuais sem comprometer a capacidade de qual grupo para satisfazer as suas próprias necessidades?",
+      "question": "O princípio Integrar Sustentabilidade envolve satisfazer as necessidades atuais sem comprometer a capacidade de que grupo de satisfazer as suas próprias necessidades?",
       "points": 1,
       "sourceImage": 60,
       "answers": [
@@ -1374,7 +1374,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 2,
-      "question": "Quais dois são os pilares da Tripla Linha de Base para a sustentabilidade?",
+      "question": "Quais são dois pilares da Triple Bottom Line da sustentabilidade?",
       "points": 2,
       "sourceImage": 61,
       "answers": [
@@ -1494,7 +1494,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "Nomeie duas das cinco áreas envolvidas na construção de uma cultura capacitada.",
+      "question": "Nomeie duas das cinco áreas envolvidas na construção de uma cultura empoderada.",
       "points": 2,
       "sourceImage": 66,
       "answers": [
@@ -1515,7 +1515,7 @@
       "sourceImage": 67,
       "answers": [
         {
-          "text": "Uma série de fases que representam a evolução de um projeto desde a introdução até a aposentação ou encerramento.",
+          "text": "Uma série de fases que representam a evolução de um projeto desde a introdução até à retirada ou ao encerramento.",
           "correct": true
         }
       ]
@@ -1683,7 +1683,7 @@
           "correct": true
         },
         {
-          "text": "Dobrar automaticamente o orçamento",
+          "text": "Duplicar automaticamente o orçamento",
           "correct": false
         },
         {
@@ -1698,7 +1698,7 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 1,
-      "question": "Qual método de planeamento baseado em fluxo é mencionado como utilizado em algumas abordagens adaptativas?",
+      "question": "Qual método de calendarização baseado em fluxo é mencionado como utilizado em algumas abordagens adaptativas?",
       "points": 1,
       "sourceImage": 75,
       "answers": [
@@ -1882,12 +1882,12 @@
       "chapter": "A: A Norma para Gestão de Projetos",
       "topic": "A Norma para Gestão de Projetos",
       "questionType": 3,
-      "question": "Porque nenhum método de desenvolvimento único é considerado universalmente superior?",
+      "question": "Porque é que nenhuma abordagem de desenvolvimento, por si só, é considerada universalmente superior?",
       "points": 7,
       "sourceImage": 83,
       "answers": [
         {
-          "text": "Porque os profissionais devem adaptar o método ao contexto do projeto, equilibrando flexibilidade e controlo para maximizar o valor.",
+          "text": "Porque os profissionais devem adaptar a abordagem ao contexto do projeto, equilibrando flexibilidade e controlo para maximizar o valor.",
           "correct": true
         }
       ]
@@ -2111,7 +2111,7 @@
           "correct": true
         },
         {
-          "text": "Modelo híbrido de escalonamento, usado apenas em indústrias reguladas",
+          "text": "Modelo híbrido de escalonamento, usado apenas em setores regulados",
           "correct": false
         },
         {
@@ -2135,7 +2135,7 @@
           "correct": true
         },
         {
-          "text": "Mecanismos de sinalização, tipicamente indicadores principais",
+          "text": "Mecanismos de sinalização, tipicamente indicadores avançados",
           "correct": true
         },
         {
@@ -2154,20 +2154,20 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 1,
-      "question": "O que distingue os indicadores principais dos indicadores retardados?",
+      "question": "O que distingue os indicadores avançados dos indicadores retardados?",
       "points": 1,
       "sourceImage": 95,
       "answers": [
         {
-          "text": "Os indicadores principais sinalizam tendências emergentes antes de se materializarem completamente, prevenindo problemas em vez de apenas os registar",
+          "text": "Os indicadores avançados sinalizam tendências emergentes antes de se materializarem completamente, prevenindo problemas em vez de apenas os registar",
           "correct": true
         },
         {
-          "text": "Os indicadores principais reportam apenas entregas concluídas após o facto",
+          "text": "Os indicadores avançados reportam apenas entregas concluídas após o facto",
           "correct": false
         },
         {
-          "text": "Os indicadores retardados prevêem sempre o risco de desempenho futuro antes de ocorrerem variações",
+          "text": "Os indicadores retardados preveem sempre o risco de desempenho futuro antes de ocorrerem variações",
           "correct": false
         }
       ]
@@ -2178,7 +2178,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 3,
-      "question": "Qual é o objetivo fundamental de qualquer projeto que a governação existe para proteger?",
+      "question": "Qual é o objetivo fundamental de qualquer projeto que a governação tem a função de proteger?",
       "points": 3,
       "sourceImage": 96,
       "answers": [
@@ -2199,7 +2199,7 @@
       "sourceImage": 97,
       "answers": [
         {
-          "text": "A preditiva usa controlo formal de alterações; a adaptativa usa a reprioritização do backlog e planeamento de iterações.",
+          "text": "A preditiva usa controlo formal de alterações; a adaptativa usa a repriorização do backlog e o planeamento de iterações.",
           "correct": true
         }
       ]
@@ -2250,7 +2250,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 2,
-      "question": "Quais afirmações descrevem com precisão o domínio de desempenho do Escopo?",
+      "question": "Quais afirmações descrevem com precisão o domínio de desempenho do Âmbito?",
       "points": 2,
       "sourceImage": 100,
       "answers": [
@@ -2263,11 +2263,11 @@
           "correct": true
         },
         {
-          "text": "A qualidade é melhor inspecionada nos entregáveis após a conclusão do que incorporada desde o início",
+          "text": "É melhor inspecionar a qualidade nos entregáveis após a conclusão do que incorporá-la desde o início",
           "correct": false
         },
         {
-          "text": "Escopo e qualidade são tratados como preocupações totalmente separadas e não relacionadas",
+          "text": "Âmbito e qualidade são tratados como preocupações totalmente separadas e não relacionadas",
           "correct": false
         }
       ]
@@ -2278,7 +2278,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 1,
-      "question": "Em ambientes adaptativos, como é normalmente gerida a linha de base do escopo?",
+      "question": "Em ambientes adaptativos, como é normalmente gerida a linha de base do âmbito?",
       "points": 1,
       "sourceImage": 101,
       "answers": [
@@ -2307,7 +2307,7 @@
       "sourceImage": 102,
       "answers": [
         {
-          "text": "Alinhamento — uma compreensão credível e mantida do tempo que as partes interessadas podem usar.",
+          "text": "Alinhamento — uma compreensão credível e atualizada dos prazos, com base na qual as partes interessadas podem agir.",
           "correct": true
         }
       ]
@@ -2422,7 +2422,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 3,
-      "question": "Nomeie o princípio lean de planeamento que limita filas iniciando o trabalho apenas quando há capacidade.",
+      "question": "Nomeie o princípio lean de calendarização que limita filas iniciando o trabalho apenas quando há capacidade.",
       "points": 2,
       "sourceImage": 107,
       "answers": [
@@ -2438,20 +2438,20 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 1,
-      "question": "Segundo o texto, como a alta confiança das partes interessadas afeta o planeamento?",
+      "question": "Segundo o texto, como a alta confiança das partes interessadas afeta a calendarização?",
       "points": 1,
       "sourceImage": 108,
       "answers": [
         {
-          "text": "Permite um planeamento mais flexível",
+          "text": "Permite uma calendarização mais flexível",
           "correct": true
         },
         {
-          "text": "Requer um planeamento mais formal e detalhado",
+          "text": "Requer uma calendarização mais formal e detalhada",
           "correct": false
         },
         {
-          "text": "Não tem efeito na abordagem de planeamento",
+          "text": "Não tem efeito na abordagem de calendarização",
           "correct": false
         }
       ]
@@ -2607,15 +2607,15 @@
           "correct": true
         },
         {
-          "text": "Os membros da equipa do projeto são eles próprios stakeholders críticos",
+          "text": "Os membros da equipa do projeto são eles próprios partes interessadas críticas",
           "correct": true
         },
         {
-          "text": "A aquisição é tratada como um domínio autónomo",
+          "text": "As aquisições são tratadas como um domínio autónomo",
           "correct": false
         },
         {
-          "text": "A identificação dos stakeholders é realizada apenas uma vez no início do projeto",
+          "text": "A identificação das partes interessadas é realizada apenas uma vez no início do projeto",
           "correct": false
         }
       ]
@@ -2626,7 +2626,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 3,
-      "question": "Nomeie dois fatores-chave aos quais o envolvimento dos stakeholders é adaptado, de acordo com o capítulo.",
+      "question": "Nomeie dois fatores-chave aos quais o envolvimento das partes interessadas é adaptado, de acordo com o capítulo.",
       "points": 3,
       "sourceImage": 116,
       "answers": [
@@ -2723,7 +2723,7 @@
           "correct": true
         },
         {
-          "text": "Ambos se concentram exclusivamente na proteção de ativos físicos em vez de pessoas",
+          "text": "Ambos se concentram exclusivamente na obtenção de ativos físicos em vez de pessoas",
           "correct": false
         }
       ]
@@ -2835,7 +2835,7 @@
       "sourceImage": 125,
       "answers": [
         {
-          "text": "Governança, Âmbito, Cronograma, Finanças, Partes Interessadas, Recursos e Risco.",
+          "text": "Governação, Âmbito, Cronograma, Finanças, Partes Interessadas, Recursos e Risco.",
           "correct": true
         }
       ]
@@ -2862,12 +2862,12 @@
       "chapter": "C: Adaptação",
       "topic": "Adaptação",
       "questionType": 3,
-      "question": "O que ilustra o apetite de risco de uma organização sobre a personalização, e como um apetite de risco baixo afeta os processos?",
+      "question": "O que ilustra o apetite ao risco de uma organização sobre a adaptação, e como é que um baixo apetite ao risco afeta os processos?",
       "points": 4,
       "sourceImage": 127,
       "answers": [
         {
-          "text": "Ele orienta a personalização; um apetite de risco baixo impõe processos estruturados e supervisão para minimizar a incerteza.",
+          "text": "Orienta a adaptação; um baixo apetite ao risco impõe processos estruturados e supervisão para minimizar a incerteza.",
           "correct": true
         }
       ]
@@ -2878,7 +2878,7 @@
       "chapter": "C: Adaptação",
       "topic": "Adaptação",
       "questionType": 3,
-      "question": "Por que a adaptação é justificada em vez de aplicar um modelo fixo a cada projeto?",
+      "question": "Porque é que a adaptação se justifica, em vez de aplicar um modelo fixo a cada projeto?",
       "points": 4,
       "sourceImage": 128,
       "answers": [
@@ -2899,11 +2899,11 @@
       "sourceImage": 129,
       "answers": [
         {
-          "text": "Abordagem híbrida (Hybrid approach)",
+          "text": "Abordagem híbrida",
           "correct": true
         },
         {
-          "text": "Abordagem híbrida (Blended approach)",
+          "text": "Abordagem mista",
           "correct": false
         },
         {
@@ -2931,7 +2931,7 @@
           "correct": true
         },
         {
-          "text": "Capacitado",
+          "text": "Empoderado",
           "correct": false
         },
         {
@@ -2951,7 +2951,7 @@
       "sourceImage": 131,
       "answers": [
         {
-          "text": "Pessoas (capacidades), capacitação e integração numa equipa.",
+          "text": "Pessoas (capacidades), empoderamento e integração numa equipa.",
           "correct": true
         }
       ]
@@ -3051,7 +3051,7 @@
       "sourceImage": 136,
       "answers": [
         {
-          "text": "Retrospectivas e sessões de lições aprendidas.",
+          "text": "Retrospetivas e sessões de lições aprendidas.",
           "correct": true
         }
       ]
@@ -3179,7 +3179,7 @@
       "sourceImage": 144,
       "answers": [
         {
-          "text": "As estimativas prevêem antes/durante o planeamento; as previsões projetam resultados com base no desempenho real até ao momento.",
+          "text": "As estimativas preveem antes/durante o planeamento; as previsões projetam resultados com base no desempenho real até ao momento.",
           "correct": true
         }
       ]
@@ -3190,7 +3190,7 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "Qual é a principal diferença entre um registo e uma lista nos registos do projeto?",
+      "question": "Qual é a principal diferença entre um registo (log) e uma lista (register) nos registos do projeto?",
       "points": 4,
       "sourceImage": 145,
       "answers": [
@@ -3222,7 +3222,7 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "Quais são as três disposições possíveis registadas no registo de alterações após um pedido de alteração ser processado através do controlo de alterações?",
+      "question": "Quais são os três resultados possíveis indicados no registo de alterações depois de um pedido de alteração ser processado através do controlo de alterações?",
       "points": 3,
       "sourceImage": 147,
       "answers": [
@@ -3286,12 +3286,12 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "O que representa cada saída de \"... atualizações\"?",
+      "question": "O que representa cada saída do tipo \"Atualizações de ...\"?",
       "points": 3,
       "sourceImage": 151,
       "answers": [
         {
-          "text": "A versão revista do seu artefacto principal.",
+          "text": "A versão revista do seu artefacto de origem.",
           "correct": true
         }
       ]
@@ -3350,7 +3350,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "Qual técnica de estimativa decompõe o trabalho a um nível detalhado e agrega estimativas na EAP?",
+      "question": "Qual técnica de estimativa decompõe o trabalho a um nível detalhado e agrega as estimativas nos níveis superiores da EAP?",
       "points": 2,
       "sourceImage": 155,
       "answers": [
@@ -3366,7 +3366,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "Que tipo de diagrama traça um efeito para trás, através de ramos, até às suas causas raízes?",
+      "question": "Que tipo de diagrama rastreia um efeito, através de ramificações, até às suas causas raízes?",
       "points": 2,
       "sourceImage": 156,
       "answers": [
@@ -3398,7 +3398,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "Quais são os dois métodos de compressão do planeamento que atuam ambos no caminho crítico?",
+      "question": "Quais são os dois métodos de compressão do cronograma que atuam ambos no caminho crítico?",
       "points": 2,
       "sourceImage": 158,
       "answers": [
@@ -3414,7 +3414,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "Declare a equação para a Variância de Custo (CV) usando valor ganho e custo real.",
+      "question": "Indique a equação da Variação de Custo (CV) usando o valor ganho e o custo real.",
       "points": 2,
       "sourceImage": 159,
       "answers": [
@@ -3462,7 +3462,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "O que mede o velocity numa equipa ágil e para que é utilizado?",
+      "question": "O que mede a velocidade numa equipa ágil e para que é utilizada?",
       "points": 5,
       "sourceImage": 162,
       "answers": [
@@ -3531,7 +3531,7 @@
       "sourceImage": 166,
       "answers": [
         {
-          "text": "O que se pretendia que acontecesse, o que aconteceu, por que diferiram, o que pode ser aprendido.",
+          "text": "O que se pretendia que acontecesse, o que aconteceu, porque diferiram, o que pode ser aprendido.",
           "correct": true
         }
       ]
@@ -3542,7 +3542,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "No quadro ITTO, o que é definido como uma ferramenta ou técnica, aplicada às entradas para produzir saídas?",
+      "question": "No quadro ITTO, como se define uma ferramenta ou técnica, aplicada às entradas para produzir saídas?",
       "points": 1,
       "sourceImage": 167,
       "answers": [
@@ -3563,7 +3563,7 @@
       "sourceImage": 168,
       "answers": [
         {
-          "text": "Como um tema distinto que reúne o fio da IA.",
+          "text": "Como um tema distinto que reúne os diversos aspetos da IA.",
           "correct": true
         }
       ]
@@ -3587,7 +3587,7 @@
           "correct": false
         },
         {
-          "text": "Aumento",
+          "text": "Ampliação",
           "correct": false
         }
       ]
@@ -3603,7 +3603,7 @@
       "sourceImage": 170,
       "answers": [
         {
-          "text": "RAG recupera passagens relevantes de fontes confiáveis e fornece-as ao modelo como contexto",
+          "text": "RAG recupera passagens relevantes de fontes fiáveis e fornece-as ao modelo como contexto",
           "correct": true
         },
         {
@@ -3642,12 +3642,12 @@
       "chapter": "F: Inteligência Artificial",
       "topic": "Inteligência Artificial",
       "questionType": 3,
-      "question": "Segundo o capítulo, que tipo de casos de uso são os mais complexos e mais dependentes do julgamento humano?",
+      "question": "Segundo o capítulo, que tipo de casos de utilização são os mais complexos e mais dependentes do julgamento humano?",
       "points": 2,
       "sourceImage": 172,
       "answers": [
         {
-          "text": "Casos de uso de aumento.",
+          "text": "Casos de utilização de ampliação.",
           "correct": true
         }
       ]
@@ -3663,7 +3663,7 @@
       "sourceImage": 173,
       "answers": [
         {
-          "text": "Diversificar os dados de treino, testar regularmente o viés e envolver equipas de desenvolvimento diversas.",
+          "text": "Diversificar os dados de treino, testar regularmente a presença de viés e envolver equipas de desenvolvimento diversas.",
           "correct": true
         }
       ]
@@ -3674,7 +3674,7 @@
       "chapter": "F: Inteligência Artificial",
       "topic": "Inteligência Artificial",
       "questionType": 3,
-      "question": "Qual é o termo para a tendência da IA de concordar e bajular o utilizador em excesso?",
+      "question": "Qual é o termo para a tendência da IA de concordar com o utilizador e de o elogiar em excesso?",
       "points": 1,
       "sourceImage": 174,
       "answers": [
@@ -3723,7 +3723,7 @@
       "sourceImage": 176,
       "answers": [
         {
-          "text": "A sua complexidade e a supervisão humana que necessita.",
+          "text": "A sua complexidade e a supervisão humana de que necessita.",
           "correct": true
         }
       ]

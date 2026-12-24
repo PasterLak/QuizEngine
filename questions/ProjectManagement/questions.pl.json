@@ -23,11 +23,11 @@
           "correct": true
         },
         {
-          "text": "Jako czysto operacyjna dyscyplina ograniczona do harmonogramowania",
+          "text": "Jako czysto operacyjną dyscyplinę ograniczoną do harmonogramowania",
           "correct": false
         },
         {
-          "text": "Jako metodologia wyłącznie dla branży technologicznej",
+          "text": "Jako metodologię wyłącznie dla branży technologicznej",
           "correct": false
         }
       ]
@@ -66,7 +66,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Wymień dwa globalne wyzwania wymienione jako kształtujące krajobraz zarządzania projektami.",
+      "question": "Wymień dwa globalne wyzwania wskazane jako zmieniające krajobraz zarządzania projektami.",
       "points": 3,
       "sourceImage": 3,
       "answers": [
@@ -98,7 +98,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Zdefiniuj „Projekt” zgodnie z kluczowymi terminami PMBOK 8. wydania.",
+      "question": "Zdefiniuj „Projekt” zgodnie z kluczowymi terminami 8. wydania PMBOK.",
       "points": 5,
       "sourceImage": 5,
       "answers": [
@@ -119,15 +119,15 @@
       "sourceImage": 6,
       "answers": [
         {
-          "text": "Tymczasowy, unikalny kontekst i tworzenie wartości",
+          "text": "Tymczasowość, unikalny kontekst i tworzenie wartości",
           "correct": true
         },
         {
-          "text": "Stały, standardowy i skoncentrowany na kosztach",
+          "text": "Stałość, standaryzacja i koncentracja na kosztach",
           "correct": false
         },
         {
-          "text": "Powtarzalny, ciągły i neutralny zasobowo",
+          "text": "Powtarzalność, ciągłość i neutralność zasobowa",
           "correct": false
         }
       ]
@@ -166,7 +166,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Jakie określenie opisuje ciągłą, powtarzalną produkcję produktów i usług, która przekształca dane wejściowe w dane wyjściowe?",
+      "question": "Jakie określenie opisuje ciągłą, powtarzalną produkcję produktów i usług, która przekształca wejścia w wyjścia?",
       "points": 1,
       "sourceImage": 8,
       "answers": [
@@ -195,7 +195,7 @@
           "correct": false
         },
         {
-          "text": "Powtarzalny proces przekształcający dane wejściowe w dane wyjściowe",
+          "text": "Powtarzalny proces przekształcający wejścia w wyjścia",
           "correct": false
         }
       ]
@@ -211,7 +211,7 @@
       "sourceImage": 10,
       "answers": [
         {
-          "text": "Programy grupują powiązane projekty zarządzane koordynacyjnie dla korzyści niedostępnych indywidualnie",
+          "text": "Programy grupują powiązane projekty zarządzane w skoordynowany sposób, aby uzyskać korzyści niedostępne przy zarządzaniu nimi osobno",
           "correct": true
         },
         {
@@ -234,12 +234,12 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Co zapewnia ład organizacyjny, aby osiągnąć cele strategiczne i operacyjne?",
+      "question": "Co ład organizacyjny zapewnia, aby możliwe było osiągnięcie celów strategicznych i operacyjnych?",
       "points": 4,
       "sourceImage": 11,
       "answers": [
         {
-          "text": "Ogólne kierunek i kontrola poprzez polityki, procesy, procedury i decyzje",
+          "text": "Ogólny kierunek i kontrolę poprzez polityki, procesy, procedury i decyzje",
           "correct": true
         }
       ]
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "text": "Poprzez utrzymanie nieprzerwanych operacji powtarzalnych w nieokreśloność",
+          "text": "Poprzez utrzymywanie ciągłych, powtarzalnych operacji w nieskończoność",
           "correct": false
         },
         {
-          "text": "Poprzez wyeliminowanie potrzeby ram ładów",
+          "text": "Poprzez wyeliminowanie potrzeby ram ładu organizacyjnego",
           "correct": false
         }
       ]
@@ -274,7 +274,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Dlaczego zespoły operacyjne powinny być zaangażowane wcześnie w planowaniu projektu?",
+      "question": "Dlaczego zespoły operacyjne powinny być wcześnie zaangażowane w planowanie projektu?",
       "points": 5,
       "sourceImage": 13,
       "answers": [
@@ -295,7 +295,7 @@
       "sourceImage": 14,
       "answers": [
         {
-          "text": "Netto mierzalna korzyść, materialna lub niematerialna, przyczyniająca się do zdrowia i dobrostanu organizacji.",
+          "text": "Mierzalna korzyść netto, materialna lub niematerialna, przyczyniająca się do zdrowia i dobrostanu organizacji.",
           "correct": true
         }
       ]
@@ -306,7 +306,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Co w systemie dostarczania wartości pełni rolę centralnego ramienia łączącego strategię z realizacją?",
+      "question": "Co w systemie dostarczania wartości pełni rolę centralnych ram łączących strategię z realizacją?",
       "points": 1,
       "sourceImage": 15,
       "answers": [
@@ -395,7 +395,7 @@
           "correct": false
         },
         {
-          "text": "Straty",
+          "text": "Niekorzyści",
           "correct": true
         },
         {
@@ -443,7 +443,7 @@
           "correct": true
         },
         {
-          "text": "Eliminowanie baz wydajności",
+          "text": "Eliminowanie linii bazowych wydajności",
           "correct": false
         }
       ]
@@ -459,7 +459,7 @@
       "sourceImage": 21,
       "answers": [
         {
-          "text": "Czynniki środowiska przedsiębiorstwa (EEFs) oraz Zasoby procesów organizacyjnych (OPAs)",
+          "text": "Czynniki środowiskowe przedsiębiorstwa (EEF) oraz aktywa procesów organizacyjnych (OPA)",
           "correct": true
         },
         {
@@ -478,7 +478,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które z poniższych są klasyfikowane jako wewnętrzne organizacyjne EEFy?",
+      "question": "Które z poniższych są klasyfikowane jako wewnętrzne czynniki środowiskowe przedsiębiorstwa (EEF)?",
       "points": 2,
       "sourceImage": 22,
       "answers": [
@@ -487,7 +487,7 @@
           "correct": true
         },
         {
-          "text": "Zdolności pracownicze",
+          "text": "Zdolności pracowników",
           "correct": true
         },
         {
@@ -506,7 +506,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które z poniższych są uważane za zewnętrzne czynniki środowiskowe organizacji (EEF)?",
+      "question": "Które z poniższych są uważane za zewnętrzne czynniki środowiskowe przedsiębiorstwa (EEF)?",
       "points": 2,
       "sourceImage": 23,
       "answers": [
@@ -515,7 +515,7 @@
           "correct": true
         },
         {
-          "text": "Standardy rządowe/przemysłowe",
+          "text": "Standardy rządowe/branżowe",
           "correct": true
         },
         {
@@ -539,15 +539,15 @@
       "sourceImage": 24,
       "answers": [
         {
-          "text": "Wewnątrz organizacji",
+          "text": "Z wnętrza organizacji",
           "correct": true
         },
         {
-          "text": "Poza przedsiębiorstwem",
+          "text": "Spoza przedsiębiorstwa",
           "correct": false
         },
         {
-          "text": "Zewnętrzne organy regulacyjne",
+          "text": "Od zewnętrznych organów regulacyjnych",
           "correct": false
         }
       ]
@@ -558,7 +558,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Kto zazwyczaj ustanawia Zasoby Procesów Organizacyjnych poza projektem?",
+      "question": "Kto zazwyczaj ustanawia aktywa procesów organizacyjnych poza projektem?",
       "points": 2,
       "sourceImage": 25,
       "answers": [
@@ -574,7 +574,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które z poniższych są przykładami Zasobów Procesów Organizacyjnych?",
+      "question": "Które z poniższych są przykładami aktywów procesów organizacyjnych?",
       "points": 2,
       "sourceImage": 26,
       "answers": [
@@ -602,20 +602,20 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "W strukturze funkcyjnej (scentralizowanej), gdzie zazwyczaj znajduje się władza?",
+      "question": "U kogo zazwyczaj spoczywa władza w strukturze funkcjonalnej (scentralizowanej)?",
       "points": 1,
       "sourceImage": 27,
       "answers": [
         {
-          "text": "U kierowników funkcyjnych",
+          "text": "U kierowników funkcjonalnych",
           "correct": true
         },
         {
-          "text": "Z kierownikiem projektu",
+          "text": "U kierownika projektu",
           "correct": false
         },
         {
-          "text": "Z zespołem projektu",
+          "text": "U zespołu projektowego",
           "correct": false
         }
       ]
@@ -639,11 +639,11 @@
           "correct": true
         },
         {
-          "text": "Funkcjonalna (centralizowana)",
+          "text": "Funkcjonalna (scentralizowana)",
           "correct": false
         },
         {
-          "text": "Słaba macierz",
+          "text": "Macierzowa — słaba",
           "correct": false
         }
       ]
@@ -667,7 +667,7 @@
           "correct": false
         },
         {
-          "text": "Funkcjonalny",
+          "text": "Funkcjonalna",
           "correct": false
         }
       ]
@@ -727,11 +727,11 @@
       "sourceImage": 32,
       "answers": [
         {
-          "text": "Wirtualna/ Sieciowa",
+          "text": "Wirtualna/sieciowa",
           "correct": true
         },
         {
-          "text": "Funkcjonalny",
+          "text": "Funkcjonalna",
           "correct": false
         },
         {
@@ -799,7 +799,7 @@
       "sourceImage": 36,
       "answers": [
         {
-          "text": "Właściciele produktów utrzymują i priorytetyzują backlogi produktu dla wartościowego dostarczania funkcji",
+          "text": "Właściciele produktów utrzymują i priorytetyzują backlogi produktu w celu dostarczania wartościowych funkcji",
           "correct": true
         },
         {
@@ -846,7 +846,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Zgodnie z rozdziałem, co napędza funkcje w realizacji projektu, zamiast sztywnych tytułów?",
+      "question": "Zgodnie z rozdziałem, co kształtuje funkcje w realizacji projektu, zamiast sztywnych tytułów stanowisk?",
       "points": 1,
       "sourceImage": 38,
       "answers": [
@@ -938,7 +938,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które role zapewniają przywództwo decyzyjne poza autorytetem i władzą zespołu zarządzania projektem?",
+      "question": "Które role zapewniają przywództwo decyzyjne poza zakresem uprawnień i władzy zespołu zarządzania projektem?",
       "points": 2,
       "sourceImage": 42,
       "answers": [
@@ -982,7 +982,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Funkcja „Zapewnianie zasobów” zabezpiecza i przydziela które z poniższych?",
+      "question": "Które z poniższych zabezpiecza i przydziela funkcja „Zapewnianie zasobów”?",
       "points": 1,
       "sourceImage": 44,
       "answers": [
@@ -1011,7 +1011,7 @@
       "sourceImage": 45,
       "answers": [
         {
-          "text": "Inteligencję emocjonalną i rozwiązywanie konfliktów",
+          "text": "Inteligencję emocjonalną i umiejętność rozwiązywania konfliktów",
           "correct": true
         },
         {
@@ -1050,7 +1050,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Co wnosi funkcja „Stosowanie Ekspertyzy” do projektu?",
+      "question": "Co wnosi do projektu funkcja „Stosowanie wiedzy eksperckiej”?",
       "points": 5,
       "sourceImage": 47,
       "answers": [
@@ -1066,7 +1066,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Ile zasad zarządzania projektami definiuje PMBOK 8. wydanie?",
+      "question": "Ile zasad zarządzania projektami definiuje 8. wydanie PMBOK?",
       "points": 1,
       "sourceImage": 48,
       "answers": [
@@ -1090,7 +1090,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Z ilu zasad poprzednich wydań zostały wypracowane zasady PMBOK 8. wydania?",
+      "question": "Z ilu zasad poprzednich wydań zostały wypracowane zasady 8. wydania PMBOK?",
       "points": 1,
       "sourceImage": 49,
       "answers": [
@@ -1158,7 +1158,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które dwa zasady integruje wymiar proaktywnego sposobu myślenia?",
+      "question": "Które dwie zasady integruje wymiar proaktywnego sposobu myślenia?",
       "points": 2,
       "sourceImage": 52,
       "answers": [
@@ -1195,7 +1195,7 @@
           "correct": false
         },
         {
-          "text": "Własność",
+          "text": "Poczucie własności",
           "correct": true
         },
         {
@@ -1210,7 +1210,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Jakie dwie zasady obejmuje wymiar oparty na wartości?",
+      "question": "Jakie dwie zasady obejmuje wymiar nastawiony na wartość?",
       "points": 2,
       "sourceImage": 54,
       "answers": [
@@ -1223,7 +1223,7 @@
           "correct": true
         },
         {
-          "text": "Buduj kulturę upoważnienia",
+          "text": "Buduj kulturę upodmiotowienia",
           "correct": false
         },
         {
@@ -1238,7 +1238,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Jakie trzy elementy tworzą „potrójną linię wyników” odniesioną w wymiarze opartym na wartości?",
+      "question": "Jakie trzy elementy tworzą „potrójny wynik” (Triple Bottom Line), przywołany w wymiarze nastawionym na wartość?",
       "points": 3,
       "sourceImage": 55,
       "answers": [
@@ -1306,7 +1306,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Uzupełnij zasadę jakości: „Wbuduj jakość, nie ______ jej wprowadzaj.”",
+      "question": "Uzupełnij zasadę jakości: „Wbudowuj jakość, zamiast ją ______.”",
       "points": 1,
       "sourceImage": 58,
       "answers": [
@@ -1327,7 +1327,7 @@
       "sourceImage": 59,
       "answers": [
         {
-          "text": "Integralność",
+          "text": "Uczciwość",
           "correct": true
         },
         {
@@ -1335,7 +1335,7 @@
           "correct": true
         },
         {
-          "text": "Tajemnica",
+          "text": "Skrytość",
           "correct": false
         },
         {
@@ -1374,12 +1374,12 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które dwa są filarami potrójnej linii podstawowej (Triple Bottom Line) dla zrównoważonego rozwoju?",
+      "question": "Które dwa elementy są filarami potrójnego wyniku (Triple Bottom Line) w zrównoważonym rozwoju?",
       "points": 2,
       "sourceImage": 61,
       "answers": [
         {
-          "text": "Równość społeczna (Ludzie)",
+          "text": "Sprawiedliwość społeczna (Ludzie)",
           "correct": true
         },
         {
@@ -1447,7 +1447,7 @@
       "sourceImage": 64,
       "answers": [
         {
-          "text": "Priorytetowanie kosztów nad ochroną środowiska",
+          "text": "Przedkładanie kosztów nad ochronę środowiska",
           "correct": true
         },
         {
@@ -1470,7 +1470,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Na ile obszarów wydajności zarządzania projektami wpływa zasada Integracji zrównoważonego rozwoju?",
+      "question": "Na ile domen wydajności zarządzania projektem wpływa zasada Integracji zrównoważonego rozwoju?",
       "points": 1,
       "sourceImage": 65,
       "answers": [
@@ -1679,15 +1679,15 @@
           "correct": true
         },
         {
-          "text": "Zakończ projekt lub fazę",
+          "text": "Zakończenie projektu lub fazy",
           "correct": true
         },
         {
-          "text": "Automatycznie podwój budżet",
+          "text": "Automatyczne podwojenie budżetu",
           "correct": false
         },
         {
-          "text": "Usuń wszystkich interesariuszy",
+          "text": "Usunięcie wszystkich interesariuszy",
           "correct": false
         }
       ]
@@ -1766,7 +1766,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "W przykładzie inteligentnego budynku, jak jest realizowana konstrukcja budynku?",
+      "question": "W przykładzie inteligentnego budynku, jak realizowana jest budowa konstrukcji budynku?",
       "points": 1,
       "sourceImage": 78,
       "answers": [
@@ -1863,7 +1863,7 @@
       "sourceImage": 82,
       "answers": [
         {
-          "text": "Jeden do dwóch członków",
+          "text": "Od jednego do dwóch członków",
           "correct": false
         },
         {
@@ -1882,12 +1882,12 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 3,
-      "question": "Dlaczego żadna pojedyncza metodyka rozwoju nie jest uważana za uniwersalnie najlepszą?",
+      "question": "Dlaczego żadne pojedyncze podejście do rozwoju nie jest uważane za uniwersalnie najlepsze?",
       "points": 7,
       "sourceImage": 83,
       "answers": [
         {
-          "text": "Ponieważ praktycy muszą dostosować metodykę do kontekstu projektu, równoważąc elastyczność z kontrolą, aby zmaksymalizować wartość.",
+          "text": "Ponieważ praktycy muszą dostosować podejście do kontekstu projektu, równoważąc elastyczność z kontrolą, aby zmaksymalizować wartość.",
           "correct": true
         }
       ]
@@ -1898,7 +1898,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Ile obszarów fokusowych zarządzania projektem przedstawia PMBOK 8. wydanie?",
+      "question": "Ile obszarów skupienia zarządzania projektem przedstawia 8. wydanie PMBOK?",
       "points": 1,
       "sourceImage": 84,
       "answers": [
@@ -1922,7 +1922,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 2,
-      "question": "Które z poniższych są kluczowymi działaniami obszaru fokusowego Inicjowanie?",
+      "question": "Które z poniższych są kluczowymi działaniami obszaru skupienia Inicjowanie?",
       "points": 2,
       "sourceImage": 85,
       "answers": [
@@ -1950,7 +1950,7 @@
       "chapter": "A: Standard zarządzania projektem",
       "topic": "Standard zarządzania projektem",
       "questionType": 1,
-      "question": "Która dziedzina skupienia obejmuje uzyskanie formalnej akceptacji dostarczanych wyników oraz archiwizację informacji o projekcie?",
+      "question": "Który obszar skupienia obejmuje uzyskanie formalnej akceptacji dostarczanych wyników oraz archiwizację informacji o projekcie?",
       "points": 1,
       "sourceImage": 86,
       "answers": [
@@ -2006,12 +2006,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 3,
-      "question": "Ile dziedzin efektywności zarządzania projektami i ile łącznie procesów przedstawiono w PMBOK 8. wydaniu?",
+      "question": "Ile domen wydajności zarządzania projektem i ile łącznie procesów przedstawiono w 8. wydaniu PMBOK?",
       "points": 2,
       "sourceImage": 89,
       "answers": [
         {
-          "text": "Siedem dziedzin efektywności i 40 procesów.",
+          "text": "Siedem domen wydajności i 40 procesów.",
           "correct": true
         }
       ]
@@ -2022,24 +2022,24 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 2,
-      "question": "Które dwa stwierdzenia dotyczące dziedzin efektywności są zgodne z rozdziałem?",
+      "question": "Które dwa stwierdzenia dotyczące domen wydajności są zgodne z rozdziałem?",
       "points": 2,
       "sourceImage": 90,
       "answers": [
         {
-          "text": "Wszystkie siedem dziedzin działa równocześnie przez cały cykl życia projektu",
+          "text": "Wszystkie siedem domen działa równocześnie przez cały cykl życia projektu",
           "correct": true
         },
         {
-          "text": "Dziedziny są realizowane w ustalonej kolejności przed przejściem dalej",
+          "text": "Domeny są realizowane w ustalonej kolejności, jedna po zakończeniu drugiej",
           "correct": false
         },
         {
-          "text": "Każda dziedzina jest współzależna z pozostałymi",
+          "text": "Każda domena jest współzależna z pozostałymi",
           "correct": true
         },
         {
-          "text": "Każda dziedzina działa jako odizolowany silos",
+          "text": "Każda domena działa jako odizolowany silos",
           "correct": false
         }
       ]
@@ -2050,12 +2050,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Które dziedziny są jedynymi, które obejmują proces inicjowania?",
+      "question": "Które domeny są jedynymi, które obejmują proces inicjowania?",
       "points": 1,
       "sourceImage": 91,
       "answers": [
         {
-          "text": "Ład korporacyjny i interesariusze",
+          "text": "Nadzór i interesariusze",
           "correct": true
         },
         {
@@ -2074,16 +2074,16 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Dlaczego obszar Zarządzanie jest traktowany jako pierwszy i najobszerniej spośród siedmiu obszarów efektywności?",
+      "question": "Dlaczego domena Nadzór (Governance) jest omawiana jako pierwsza i najobszerniej spośród siedmiu domen wydajności?",
       "points": 1,
       "sourceImage": 92,
       "answers": [
         {
-          "text": "Ponieważ jest to najbardziej integrujący obszar, sięgający do każdego innego obszaru efektywności",
+          "text": "Ponieważ jest to najbardziej integrująca domena, sięgająca do każdej innej domeny wydajności",
           "correct": true
         },
         {
-          "text": "Ponieważ jest to najłatwiejszy obszar do wdrożenia w praktyce",
+          "text": "Ponieważ jest to domena najłatwiejsza do wdrożenia w praktyce",
           "correct": false
         },
         {
@@ -2098,12 +2098,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 2,
-      "question": "Które dwa modele znajdują się na przeciwległych końcach spektrum zarządzania opisanego w rozdziale?",
+      "question": "Które dwa modele znajdują się na przeciwległych końcach spektrum nadzoru opisanego w rozdziale?",
       "points": 2,
       "sourceImage": 93,
       "answers": [
         {
-          "text": "Model zarządzania strukturalnego, częściej stosowany w projektach predykcyjnych",
+          "text": "Ustrukturyzowany model nadzoru, częściej stosowany w projektach predykcyjnych",
           "correct": true
         },
         {
@@ -2126,7 +2126,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 2,
-      "question": "Według tekstu, jakie są trzy podstawowe składniki, na których opiera się skuteczne zarządzanie niezależnie od modelu?",
+      "question": "Według tekstu, jakie są trzy podstawowe składniki, na których opiera się skuteczny nadzór niezależnie od modelu?",
       "points": 2,
       "sourceImage": 94,
       "answers": [
@@ -2163,7 +2163,7 @@
           "correct": true
         },
         {
-          "text": "Wskaźniki wczesne raportują jedynie dostarczenia zakończone po fakcie",
+          "text": "Wskaźniki wyprzedzające raportują jedynie rezultaty ukończone, już po fakcie",
           "correct": false
         },
         {
@@ -2194,7 +2194,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 3,
-      "question": "Czym różni się „Ocena i wdrażanie zmian” między podejściami predykcyjnymi a adaptacyjnymi?",
+      "question": "Czym różni się „Ocena i wdrażanie zmian” w podejściu predykcyjnym i adaptacyjnym?",
       "points": 6,
       "sourceImage": 97,
       "answers": [
@@ -2226,7 +2226,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "W projektach predykcyjnych, które dokumenty razem stanowią bazę zakresu?",
+      "question": "W projektach predykcyjnych, które dokumenty razem stanowią linię bazową zakresu?",
       "points": 1,
       "sourceImage": 99,
       "answers": [
@@ -2235,7 +2235,7 @@
           "correct": true
         },
         {
-          "text": "Biznesowe uzasadnienie, backlog i plan jakości",
+          "text": "Uzasadnienie biznesowe, backlog i plan jakości",
           "correct": false
         },
         {
@@ -2250,16 +2250,16 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 2,
-      "question": "Które stwierdzenia dokładnie opisują domenę wydajności zakresu?",
+      "question": "Które stwierdzenia dokładnie opisują domenę wydajności Zakres?",
       "points": 2,
       "sourceImage": 100,
       "answers": [
         {
-          "text": "Domenę zapewnia, że projekt obejmuje całą wymaganą pracę i tylko tę pracę",
+          "text": "Domena zapewnia, że projekt obejmuje całą wymaganą pracę i tylko tę pracę",
           "correct": true
         },
         {
-          "text": "Domenę odpowiada za jakość projektu, co oznacza, że dostarczane wyniki spełniają kryteria akceptacji",
+          "text": "Domena odpowiada za jakość projektu, co oznacza, że dostarczane wyniki spełniają kryteria akceptacji",
           "correct": true
         },
         {
@@ -2278,7 +2278,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "W środowiskach adaptacyjnych, jak zwykle zarządza się bazą zakresu?",
+      "question": "Jak w środowiskach adaptacyjnych zwykle zarządza się linią bazową zakresu?",
       "points": 1,
       "sourceImage": 101,
       "answers": [
@@ -2291,7 +2291,7 @@
           "correct": false
         },
         {
-          "text": "Nigdy nie definiowana, ponieważ projekty adaptacyjne nie mają baz",
+          "text": "Nigdy nie definiowana, ponieważ projekty adaptacyjne nie mają linii bazowych",
           "correct": false
         }
       ]
@@ -2302,12 +2302,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 3,
-      "question": "Jaki jest produkt końcowy domeny Harmonogramu według końcowego stwierdzenia rozdziału?",
+      "question": "Jaki jest produkt końcowy domeny Harmonogram według końcowego stwierdzenia rozdziału?",
       "points": 2,
       "sourceImage": 102,
       "answers": [
         {
-          "text": "Dopasowanie — wiarygodne, utrzymywane rozumienie terminów, na które interesariusze mogą działać.",
+          "text": "Dopasowanie — wiarygodne, utrzymywane rozumienie terminów, na podstawie którego interesariusze mogą działać.",
           "correct": true
         }
       ]
@@ -2318,7 +2318,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Który proces odpowiada za monitorowanie statusu projektu w celu aktualizacji harmonogramu i zarządzania zmianami w bazie odniesienia harmonogramu?",
+      "question": "Który proces odpowiada za monitorowanie statusu projektu w celu aktualizacji harmonogramu i zarządzania zmianami w linii bazowej harmonogramu?",
       "points": 1,
       "sourceImage": 103,
       "answers": [
@@ -2327,11 +2327,11 @@
           "correct": false
         },
         {
-          "text": "Opracuj harmonogram",
+          "text": "Opracowanie harmonogramu",
           "correct": false
         },
         {
-          "text": "Monitoruj i kontroluj harmonogram",
+          "text": "Monitorowanie i kontrola harmonogramu",
           "correct": true
         }
       ]
@@ -2370,7 +2370,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "W podejściu adaptacyjnym, co mierzy prędkość?",
+      "question": "Co w podejściu adaptacyjnym mierzy velocity (prędkość zespołu)?",
       "points": 1,
       "sourceImage": 105,
       "answers": [
@@ -2379,7 +2379,7 @@
           "correct": false
         },
         {
-          "text": "Tempo, w jakim dostarczane, weryfikowane i akceptowane są wykonane dostarczenia w każdej iteracji",
+          "text": "Tempo, w jakim rezultaty są wytwarzane, walidowane i akceptowane w każdej iteracji",
           "correct": true
         },
         {
@@ -2422,12 +2422,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 3,
-      "question": "Nazwij zasadę lean harmonogramowania, która ogranicza kolejki, rozpoczynając pracę tylko wtedy, gdy jest dostępna pojemność.",
+      "question": "Podaj zasadę szczupłego harmonogramowania (lean), która ogranicza kolejki przez rozpoczynanie pracy tylko wtedy, gdy dostępne są moce przerobowe.",
       "points": 2,
       "sourceImage": 107,
       "answers": [
         {
-          "text": "Praca na żądanie (pull-planning).",
+          "text": "Pobieranie pracy (pull-planning).",
           "correct": true
         }
       ]
@@ -2438,7 +2438,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Według tekstu, jak wysoka wiarygodność interesariuszy wpływa na harmonogramowanie?",
+      "question": "Według tekstu, jak wysoki poziom zaufania interesariuszy wpływa na harmonogramowanie?",
       "points": 1,
       "sourceImage": 108,
       "answers": [
@@ -2478,7 +2478,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Co jest wyłączone z bazowej linii kosztów?",
+      "question": "Co jest wyłączone z linii bazowej kosztów?",
       "points": 1,
       "sourceImage": 110,
       "answers": [
@@ -2515,7 +2515,7 @@
           "correct": true
         },
         {
-          "text": "Rezerwy są uwzględnione w bazowej linii kosztów",
+          "text": "Rezerwy są uwzględnione w linii bazowej kosztów",
           "correct": false
         },
         {
@@ -2598,12 +2598,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 2,
-      "question": "Które DWIE stwierdzenia dokładnie odzwierciedlają obszar Interesariuszy opisany w rozdziale?",
+      "question": "Które DWA stwierdzenia dokładnie odzwierciedlają domenę Interesariusze opisaną w rozdziale?",
       "points": 2,
       "sourceImage": 115,
       "answers": [
         {
-          "text": "Wyraźnie integruje zarządzanie komunikacją jako część zaangażowania",
+          "text": "Wyraźnie integruje zarządzanie komunikacją jako część angażowania interesariuszy",
           "correct": true
         },
         {
@@ -2611,7 +2611,7 @@
           "correct": true
         },
         {
-          "text": "Zamówienia traktowane są jako odrębna dziedzina",
+          "text": "Zamówienia traktowane są jako odrębna domena",
           "correct": false
         },
         {
@@ -2710,7 +2710,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Jak domena Zasobów rozróżnia działania zarządcze od działań przywódczych?",
+      "question": "Jak domena Zasoby odróżnia działania zarządcze od działań przywódczych?",
       "points": 1,
       "sourceImage": 120,
       "answers": [
@@ -2719,7 +2719,7 @@
           "correct": false
         },
         {
-          "text": "Zarządzanie to mechanika realizacji celów, podczas gdy przywództwo wpływa na ludzi, motywuje ich i umożliwia działanie",
+          "text": "Zarządzanie to mechanika realizacji celów, podczas gdy przywództwo wpływa na ludzi, motywuje ich i umożliwia im działanie",
           "correct": true
         },
         {
@@ -2734,7 +2734,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 3,
-      "question": "Jakie są dwie strony ryzyka, które obszar Ryzyka obejmuje przez cały czas?",
+      "question": "Jakie są dwie strony ryzyka, które domena Ryzyko obejmuje przez cały czas?",
       "points": 2,
       "sourceImage": 121,
       "answers": [
@@ -2750,7 +2750,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 1,
-      "question": "Jak obszar Ryzyka definiuje swój ostateczny cel?",
+      "question": "Jak domena Ryzyko definiuje swój ostateczny cel?",
       "points": 1,
       "sourceImage": 122,
       "answers": [
@@ -2802,7 +2802,7 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 2,
-      "question": "Które stwierdzenia poprawnie opisują terminy z obszaru Ryzyka?",
+      "question": "Które stwierdzenia poprawnie opisują terminy z domeny Ryzyko?",
       "points": 2,
       "sourceImage": 124,
       "answers": [
@@ -2811,7 +2811,7 @@
           "correct": true
         },
         {
-          "text": "Problem to obecny stan, w przeciwieństwie do niepewnej przyszłości, który wymaga podjęcia działań teraz",
+          "text": "Problem to stan obecny, a nie niepewny stan przyszły, który wymaga podjęcia działań teraz",
           "correct": true
         },
         {
@@ -2830,12 +2830,12 @@
       "chapter": "B: Domeny wydajności zarządzania projektem",
       "topic": "Domeny wydajności zarządzania projektem",
       "questionType": 3,
-      "question": "Wymień siedem obszarów wydajności PMBOK 8. wydania.",
+      "question": "Wymień siedem domen wydajności 8. wydania PMBOK.",
       "points": 4,
       "sourceImage": 125,
       "answers": [
         {
-          "text": "Zarządzanie, Zakres, Harmonogram, Finanse, Interesariusze, Zasoby i Ryzyko.",
+          "text": "Nadzór, Zakres, Harmonogram, Finanse, Interesariusze, Zasoby i Ryzyko.",
           "correct": true
         }
       ]
@@ -2867,7 +2867,7 @@
       "sourceImage": 127,
       "answers": [
         {
-          "text": "To napędza dostosowywanie; niski apetyt na ryzyko wymusza stosowanie ustrukturyzowanych procesów i nadzoru, aby zminimalizować niepewność.",
+          "text": "Napędza dostosowywanie; niski apetyt na ryzyko wymusza stosowanie ustrukturyzowanych procesów i nadzoru, aby zminimalizować niepewność.",
           "correct": true
         }
       ]
@@ -2931,7 +2931,7 @@
           "correct": true
         },
         {
-          "text": "Upoważnione",
+          "text": "Upodmiotowione",
           "correct": false
         },
         {
@@ -2951,7 +2951,7 @@
       "sourceImage": 131,
       "answers": [
         {
-          "text": "Ludzie (kompetencje), upoważnienie oraz integracja w jeden zespół.",
+          "text": "Ludzie (kompetencje), upodmiotowienie oraz integracja w jeden zespół.",
           "correct": true
         }
       ]
@@ -2971,11 +2971,11 @@
           "correct": true
         },
         {
-          "text": "Dostosuj do projektu, wybierz podejście rozwojowe, dostosuj do organizacji, wdrażaj ciągłe doskonalenie",
+          "text": "Dostosuj do projektu, wybierz podejście do rozwoju, dostosuj do organizacji, wdrażaj ciągłe doskonalenie",
           "correct": false
         },
         {
-          "text": "Wdrażaj ciągłe doskonalenie, wybierz podejście rozwojowe, dostosuj do organizacji, dostosuj do projektu",
+          "text": "Wdrażaj ciągłe doskonalenie, wybierz podejście do rozwoju, dostosuj do organizacji, dostosuj do projektu",
           "correct": false
         }
       ]
@@ -3019,7 +3019,7 @@
       "sourceImage": 134,
       "answers": [
         {
-          "text": "Produkt lub dostarczenie, zespół projektowy oraz kultura.",
+          "text": "Produkt lub rezultat, zespół projektowy oraz kultura.",
           "correct": true
         }
       ]
@@ -3030,7 +3030,7 @@
       "chapter": "C: Dostosowywanie",
       "topic": "Dostosowywanie",
       "questionType": 3,
-      "question": "Ile zasad kieruje praktykami podczas dostosowywania dziedzin wykonania?",
+      "question": "Ile zasad kieruje praktykami podczas dostosowywania domen wydajności?",
       "points": 1,
       "sourceImage": 135,
       "answers": [
@@ -3067,7 +3067,7 @@
       "sourceImage": 137,
       "answers": [
         {
-          "text": "Wybierz początkowe podejście rozwojowe, dostosuj do organizacji, dostosuj do projektu, doskonal ciągle.",
+          "text": "Wybierz początkowe podejście do rozwoju, dostosuj do organizacji, dostosuj do projektu, doskonal ciągle.",
           "correct": true
         }
       ]
@@ -3078,7 +3078,7 @@
       "chapter": "D: Wejścia i wyjścia",
       "topic": "Wejścia i wyjścia",
       "questionType": 3,
-      "question": "W wzorcu ITTO, jakie są dwa typy artefaktów katalogowanych w tym rozdziale, które przepływają między procesami?",
+      "question": "Jakie są we wzorcu ITTO dwa typy artefaktów katalogowanych w tym rozdziale, które przepływają między procesami?",
       "points": 2,
       "sourceImage": 138,
       "answers": [
@@ -3094,7 +3094,7 @@
       "chapter": "D: Wejścia i wyjścia",
       "topic": "Wejścia i wyjścia",
       "questionType": 3,
-      "question": "Jaki dokument formalnie upoważnia do istnienia projektu i daje kierownikowi projektu władzę do wykorzystania zasobów organizacyjnych?",
+      "question": "Jaki dokument formalnie zatwierdza istnienie projektu i daje kierownikowi projektu uprawnienia do wykorzystania zasobów organizacyjnych?",
       "points": 2,
       "sourceImage": 139,
       "answers": [
@@ -3115,7 +3115,7 @@
       "sourceImage": 140,
       "answers": [
         {
-          "text": "Główny dokument złożony z planów podrzędnych i baz odniesienia, dostosowany do projektu.",
+          "text": "Główny dokument złożony z planów podrzędnych i linii bazowych, dostosowany do projektu.",
           "correct": true
         }
       ]
@@ -3131,7 +3131,7 @@
       "sourceImage": 141,
       "answers": [
         {
-          "text": "Zatwierdzona wersja planu zmieniana wyłącznie poprzez formalną kontrolę zmian, używana do porównania rzeczywistej wydajności.",
+          "text": "Zatwierdzona wersja planu zmieniana wyłącznie poprzez formalną kontrolę zmian, używana do porównania z rzeczywistą wydajnością.",
           "correct": true
         }
       ]
@@ -3179,7 +3179,7 @@
       "sourceImage": 144,
       "answers": [
         {
-          "text": "Szacunki przewidują przed lub w trakcie planowania; prognozy projektują wyniki na podstawie dotychczasowej rzeczywistej wydajności.",
+          "text": "Szacunki przewidują przed lub w trakcie planowania; prognozy przewidują wyniki na podstawie dotychczasowej rzeczywistej wydajności.",
           "correct": true
         }
       ]
@@ -3211,7 +3211,7 @@
       "sourceImage": 146,
       "answers": [
         {
-          "text": "Informacja o wydajności pracy",
+          "text": "Informacjami o wydajności pracy",
           "correct": true
         }
       ]
@@ -3254,12 +3254,12 @@
       "chapter": "D: Wejścia i wyjścia",
       "topic": "Wejścia i wyjścia",
       "questionType": 3,
-      "question": "Jaki jest wynik analizy make-or-buy porównującej wymagania produktowe z alternatywami?",
+      "question": "Jaki jest wynik analizy „wytworzyć czy kupić” (make-or-buy) porównującej wymagania produktowe z alternatywami?",
       "points": 4,
       "sourceImage": 149,
       "answers": [
         {
-          "text": "Decyzja make-or-buy dotycząca tego, czy prace są wykonywane wewnętrznie, czy kupowane zewnętrznie.",
+          "text": "Decyzja „wytworzyć czy kupić” dotycząca tego, czy prace są wykonywane wewnętrznie, czy kupowane na zewnątrz.",
           "correct": true
         }
       ]
@@ -3275,7 +3275,7 @@
       "sourceImage": 150,
       "answers": [
         {
-          "text": "EEF to warunki, w których zespół musi pracować; OPA to zasoby organizacyjne, z których zespół może korzystać.",
+          "text": "EEF to warunki, w których zespół musi pracować; OPA to aktywa organizacyjne, z których zespół może korzystać.",
           "correct": true
         }
       ]
@@ -3286,7 +3286,7 @@
       "chapter": "D: Wejścia i wyjścia",
       "topic": "Wejścia i wyjścia",
       "questionType": 3,
-      "question": "Co reprezentuje każdy wynik „... aktualizacje”?",
+      "question": "Co reprezentuje każde wyjście typu „aktualizacje ...”?",
       "points": 3,
       "sourceImage": 151,
       "answers": [
@@ -3302,12 +3302,12 @@
       "chapter": "E: Narzędzia i techniki",
       "topic": "Narzędzia i techniki",
       "questionType": 3,
-      "question": "Jaka jest różnica między narzędziem lub techniką a danymi wejściowymi lub wyjściowymi w wzorcu ITTO?",
+      "question": "Jaka jest różnica między narzędziem lub techniką a wejściem lub wyjściem we wzorcu ITTO?",
       "points": 5,
       "sourceImage": 152,
       "answers": [
         {
-          "text": "Narzędzie lub technika to sposób działania; dane wejściowe lub wyjściowe to rzecz.",
+          "text": "Narzędzie lub technika to sposób działania; wejście lub wyjście to rzecz.",
           "correct": true
         }
       ]
@@ -3430,7 +3430,7 @@
       "chapter": "E: Narzędzia i techniki",
       "topic": "Narzędzia i techniki",
       "questionType": 3,
-      "question": "Jakie są pięć strategii reagowania na zagrożenia (ryzyka negatywne)?",
+      "question": "Jakie jest pięć strategii reagowania na zagrożenia (ryzyka negatywne)?",
       "points": 5,
       "sourceImage": 160,
       "answers": [
@@ -3483,7 +3483,7 @@
       "sourceImage": 163,
       "answers": [
         {
-          "text": "Potwierdzanie, wyjaśnianie i zatwierdzanie przekazu.",
+          "text": "Potwierdzenie odbioru, doprecyzowanie i potwierdzenie zrozumienia przekazu.",
           "correct": true
         }
       ]
@@ -3494,12 +3494,12 @@
       "chapter": "E: Narzędzia i techniki",
       "topic": "Narzędzia i techniki",
       "questionType": 3,
-      "question": "Jakie są pięć etapów rozwoju zespołu opisanych przez drabinę Tuckmana?",
+      "question": "Jakie jest pięć etapów rozwoju zespołu opisanych przez drabinę Tuckmana?",
       "points": 4,
       "sourceImage": 164,
       "answers": [
         {
-          "text": "Formowanie, burza, normowanie, wykonywanie i rozwiązywanie.",
+          "text": "Formowanie, docieranie się, normowanie, działanie i rozwiązanie.",
           "correct": true
         }
       ]
@@ -3510,7 +3510,7 @@
       "chapter": "E: Narzędzia i techniki",
       "topic": "Narzędzia i techniki",
       "questionType": 3,
-      "question": "Czym jest system informacji zarządzania projektem (PMIS)?",
+      "question": "Czym jest system informacyjny zarządzania projektem (PMIS)?",
       "points": 4,
       "sourceImage": 165,
       "answers": [
@@ -3531,7 +3531,7 @@
       "sourceImage": 166,
       "answers": [
         {
-          "text": "Co miało się wydarzyć, co się wydarzyło, dlaczego się różniły, czego można się nauczyć.",
+          "text": "Co miało się wydarzyć, co się wydarzyło, skąd wynikła różnica, czego można się nauczyć.",
           "correct": true
         }
       ]
@@ -3542,7 +3542,7 @@
       "chapter": "E: Narzędzia i techniki",
       "topic": "Narzędzia i techniki",
       "questionType": 3,
-      "question": "W ramach ITTO, czym jest narzędzie lub technika definiowana jako stosowana do danych wejściowych w celu wytworzenia danych wyjściowych?",
+      "question": "Czym w modelu ITTO jest z definicji narzędzie lub technika stosowane do wejść w celu wytworzenia wyjść?",
       "points": 1,
       "sourceImage": 167,
       "answers": [
@@ -3556,7 +3556,7 @@
       "id": "F1-01",
       "section": "F1",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 3,
       "question": "Jak ten rozdział traktuje AI w porównaniu z resztą 8. wydania?",
       "points": 3,
@@ -3572,7 +3572,7 @@
       "id": "F2-01",
       "section": "F2",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 1,
       "question": "Która strategia wdrożenia najlepiej nadaje się do zadań o niskiej złożoności, wymagających niewielkiej interwencji człowieka, takich jak generowanie raportów lub streszczanie rozmów?",
       "points": 1,
@@ -3596,7 +3596,7 @@
       "id": "F2-02",
       "section": "F2",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 2,
       "question": "Które stwierdzenia dotyczące generowania wspomaganego wyszukiwaniem (RAG) są prawdziwe?",
       "points": 2,
@@ -3624,7 +3624,7 @@
       "id": "F2-03",
       "section": "F2",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 3,
       "question": "Wymień cztery zagnieżdżone technologie AI od najszerszej do najbardziej wyspecjalizowanej.",
       "points": 4,
@@ -3640,14 +3640,14 @@
       "id": "F3-01",
       "section": "F3",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 3,
       "question": "Według rozdziału, które typy przypadków użycia są najbardziej złożone i najbardziej zależne od ludzkiego osądu?",
       "points": 2,
       "sourceImage": 172,
       "answers": [
         {
-          "text": "Przypadki użycia rozszerzania.",
+          "text": "Przypadki użycia augmentacji.",
           "correct": true
         }
       ]
@@ -3656,7 +3656,7 @@
       "id": "F4-01",
       "section": "F4",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 3,
       "question": "Wymień trzy środki zmniejszające ryzyko stronniczości w systemie AI.",
       "points": 4,
@@ -3672,14 +3672,14 @@
       "id": "F5-01",
       "section": "F5",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 3,
-      "question": "Jak nazywa się tendencja SI do zgadzania się i pochlebstwa użytkownikowi do przesady?",
+      "question": "Jak nazywa się tendencja AI do przesadnego zgadzania się z użytkownikiem i schlebiania mu?",
       "points": 1,
       "sourceImage": 174,
       "answers": [
         {
-          "text": "Pochlebstwo",
+          "text": "Sykofancja",
           "correct": true
         }
       ]
@@ -3688,14 +3688,14 @@
       "id": "F5-02",
       "section": "F5",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 2,
-      "question": "Które z poniższych opisane są jako cechy czyniące pochlebstwo SI niebezpiecznym?",
+      "question": "Które z poniższych opisano jako cechy czyniące sykofancję AI niebezpieczną?",
       "points": 2,
       "sourceImage": 175,
       "answers": [
         {
-          "text": "Sugestywne podpowiedzi wzmacniają pożądany wniosek",
+          "text": "Naprowadzające prompty wzmacniają pożądany wniosek",
           "correct": true
         },
         {
@@ -3716,9 +3716,9 @@
       "id": "F6-01",
       "section": "F6",
       "chapter": "F: Sztuczna Inteligencja",
-      "topic": "Sztuczna Inteligencja",
+      "topic": "Sztuczna inteligencja",
       "questionType": 3,
-      "question": "W modelu automatyzacja–wsparcie–rozszerzenie, co dopasowuje SI do zadania?",
+      "question": "Co w modelu automatyzacja–wsparcie–augmentacja dopasowuje AI do zadania?",
       "points": 4,
       "sourceImage": 176,
       "answers": [

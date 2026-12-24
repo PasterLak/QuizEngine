@@ -454,7 +454,7 @@
       "chapter": "B: Integración continua y entrega continua",
       "topic": "Integración continua y entrega continua",
       "questionType": 2,
-      "question": "¿Cuáles dos son niveles válidos de cobertura de pruebas?",
+      "question": "¿Qué dos opciones son niveles válidos de cobertura de pruebas?",
       "points": 2,
       "sourceImage": 22,
       "answers": [
@@ -862,7 +862,7 @@
       "chapter": "C: Infraestructura como código",
       "topic": "Infraestructura como código",
       "questionType": 2,
-      "question": "¿Cuáles dos se consideran buenas prácticas de IaC?",
+      "question": "¿Qué dos opciones se consideran buenas prácticas de IaC?",
       "points": 2,
       "sourceImage": 40,
       "answers": [
@@ -1775,7 +1775,7 @@
       "sourceImage": 81,
       "answers": [
         {
-          "text": "Software Bill of Materials (lista de materiales de software)",
+          "text": "Software Bill of Materials",
           "correct": true
         }
       ]
@@ -1819,7 +1819,7 @@
       "sourceImage": 83,
       "answers": [
         {
-          "text": "Tampering (manipulación)",
+          "text": "Tampering",
           "correct": true
         }
       ]
@@ -2111,7 +2111,7 @@
       "sourceImage": 96,
       "answers": [
         {
-          "text": "Internal Developer Platform (plataforma interna para desarrolladores)",
+          "text": "Internal Developer Platform",
           "correct": true
         }
       ]
@@ -2315,7 +2315,7 @@
       "sourceImage": 106,
       "answers": [
         {
-          "text": "Los promedios ocultan la experiencia más lenta",
+          "text": "Los promedios ocultan a usuarios lentos",
           "correct": true
         }
       ]
@@ -2586,7 +2586,7 @@
       "chapter": "I: Métricas y mejora continua",
       "topic": "Métricas y mejora continua",
       "questionType": 3,
-      "question": "Las métricas favorecen ¿qué tipo de toma de decisiones en lugar de basarse en opiniones? ¡Máx. dos palabras!",
+      "question": "¿Qué tipo de toma de decisiones favorecen las métricas, en lugar de basarse en opiniones? ¡Máx. dos palabras!",
       "points": 2,
       "sourceImage": 120,
       "answers": [
@@ -2630,7 +2630,7 @@
       "chapter": "I: Métricas y mejora continua",
       "topic": "Métricas y mejora continua",
       "questionType": 3,
-      "question": "Las métricas fomentan la rendición de cuentas y ¿qué más dentro de los equipos? ¡Máx. una palabra!",
+      "question": "Además de la rendición de cuentas, ¿qué fomentan las métricas dentro de los equipos? ¡Máx. una palabra!",
       "points": 1,
       "sourceImage": 122,
       "answers": [
@@ -3359,7 +3359,7 @@
       "sourceImage": 157,
       "answers": [
         {
-          "text": "Equipo alineado al flujo (stream-aligned)",
+          "text": "Equipo stream-aligned",
           "correct": true
         }
       ]
@@ -3370,7 +3370,7 @@
       "chapter": "L: Introducción de DevOps en la organización",
       "topic": "Introducción de DevOps en la organización",
       "questionType": 2,
-      "question": "¿Cuáles dos son modos de interacción en Team Topologies?",
+      "question": "¿Qué dos opciones son modos de interacción en Team Topologies?",
       "points": 2,
       "sourceImage": 158,
       "answers": [
@@ -3454,7 +3454,7 @@
       "chapter": "L: Introducción de DevOps en la organización",
       "topic": "Introducción de DevOps en la organización",
       "questionType": 2,
-      "question": "¿Cuáles dos son antipatrones de DevOps?",
+      "question": "¿Qué dos opciones son antipatrones de DevOps?",
       "points": 2,
       "sourceImage": 162,
       "answers": [

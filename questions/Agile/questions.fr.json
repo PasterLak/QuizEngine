@@ -217,7 +217,7 @@
       "sourceImage": 10,
       "answers": [
         {
-          "text": "Déléguer toutes les décisions depuis le chef de projet",
+          "text": "Faire déléguer toutes les décisions par le responsable de projet",
           "correct": false
         },
         {
@@ -886,7 +886,7 @@
           "correct": false
         },
         {
-          "text": "Contrat en remboursement des coûts (cost-reimbursable)",
+          "text": "Contrat à coûts remboursables (cost-reimbursable)",
           "correct": true
         },
         {
@@ -1262,7 +1262,7 @@
           "correct": false
         },
         {
-          "text": "Daily Scrum (mêlée quotidienne)",
+          "text": "Daily Scrum",
           "correct": true
         }
       ]
@@ -1406,7 +1406,7 @@
           "correct": false
         },
         {
-          "text": "Transcompétente",
+          "text": "Dotée de compétences croisées",
           "correct": false
         },
         {
@@ -1646,7 +1646,7 @@
       "section": "H1",
       "topic": "Phases des projets agiles",
       "questionType": 3,
-      "question": "Pendant la phase d'adaptation (Adapting) d'un projet agile, quelles sont les principales responsabilités du chef de projet ?",
+      "question": "Pendant la phase d'adaptation (Adapting) d'un projet agile, quelles sont les principales responsabilités du responsable de projet ?",
       "points": 6,
       "sourceImage": 76,
       "answers": [

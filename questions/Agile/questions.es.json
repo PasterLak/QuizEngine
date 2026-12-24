@@ -1292,7 +1292,7 @@
       "sourceImage": 59,
       "answers": [
         {
-          "text": "Sprint Planning (planificación del Sprint)",
+          "text": "Sprint Planning",
           "correct": true
         }
       ]
@@ -1357,7 +1357,7 @@
       "sourceImage": 62,
       "answers": [
         {
-          "text": "Reunión de Sprint Review (revisión del Sprint)",
+          "text": "Sprint Review",
           "correct": true
         }
       ]
@@ -1429,7 +1429,7 @@
       "sourceImage": 66,
       "answers": [
         {
-          "text": "Retrospectiva del Sprint",
+          "text": "Sprint Retrospective",
           "correct": true
         }
       ]
@@ -1494,7 +1494,7 @@
       "sourceImage": 69,
       "answers": [
         {
-          "text": "Visión (envisioning), especulación, exploración, adaptación, cierre",
+          "text": "Visión, especulación, exploración, adaptación, cierre",
           "correct": true
         }
       ]

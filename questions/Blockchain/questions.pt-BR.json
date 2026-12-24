@@ -117,7 +117,7 @@
       "points": 3,
       "answers": [
         {
-          "text": "Single Point of Failure (ponto único de falha)",
+          "text": "Single Point of Failure",
           "correct": true
         }
       ],
@@ -1512,7 +1512,7 @@
       "sourceImage": 70,
       "answers": [
         {
-          "text": "Sinalização custosa (costly signaling)",
+          "text": "Sinalização custosa",
           "correct": true
         }
       ]
@@ -1782,7 +1782,7 @@
       "section": "D2",
       "topic": "Autorização de cadeias de transações",
       "questionType": 2,
-      "question": "Quais são as consequências de selecionar uma cadeia como versão autorizada dos dados das transações?",
+      "question": "Quais são as consequências de selecionar uma cadeia como versão oficial dos dados das transações?",
       "points": 2,
       "sourceImage": 83,
       "answers": [
@@ -1814,7 +1814,7 @@
       "sourceImage": 84,
       "answers": [
         {
-          "text": "Determinar a versão autorizada do histórico de transações.",
+          "text": "Determinar a versão oficial do histórico de transações.",
           "correct": true
         }
       ]
@@ -2142,7 +2142,7 @@
       "section": "E3",
       "topic": "Microtransações",
       "questionType": 3,
-      "question": "Os contratos inteligentes podem viabilizar microtransações para diferentes tipos de cobrança. Por exemplo, podem ser usados para controlar despesas: você pode dar 20 € para sua filha ou seu filho com a condição de que o dinheiro não possa ser gasto em fast food e, com ingressos de cinema, só se a sessão não for à tarde, quando ela ou ele deveria estar fazendo a lição de casa. Que tipo de instrumento é mencionado aqui para guardar o dinheiro movimentado pela microtransação? Máx. duas palavras",
+      "question": "Os contratos inteligentes podem viabilizar microtransações para diferentes tipos de cobrança. Por exemplo, podem ser usados para controlar despesas: você pode dar € 20 para sua filha ou seu filho com a condição de que o dinheiro não possa ser gasto em fast food e, com ingressos de cinema, só se a sessão não for à tarde, quando ela ou ele deveria estar fazendo a lição de casa. Que tipo de instrumento é mencionado aqui para guardar o dinheiro movimentado pela microtransação? Máx. duas palavras",
       "points": 2,
       "sourceImage": 99,
       "answers": [

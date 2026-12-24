@@ -2059,7 +2059,7 @@
           "correct": true
         },
         {
-          "text": "Contenu et Échéancier",
+          "text": "Périmètre et Échéancier",
           "correct": false
         },
         {
@@ -2210,7 +2210,7 @@
       "chapter": "B: Domaines de performance du management de projet",
       "topic": "Domaines de performance du management de projet",
       "questionType": 3,
-      "question": "À quelle question le domaine Contenu (Scope) répond-il fondamentalement au sujet d'un projet ?",
+      "question": "À quelle question le domaine Périmètre (Scope) répond-il fondamentalement au sujet d'un projet ?",
       "points": 4,
       "sourceImage": 98,
       "answers": [
@@ -2226,12 +2226,12 @@
       "chapter": "B: Domaines de performance du management de projet",
       "topic": "Domaines de performance du management de projet",
       "questionType": 1,
-      "question": "Dans les projets prédictifs, quels documents constituent ensemble la référence de base du contenu (scope baseline) ?",
+      "question": "Dans les projets prédictifs, quels documents constituent ensemble la référence de base du périmètre (scope baseline) ?",
       "points": 1,
       "sourceImage": 99,
       "answers": [
         {
-          "text": "Le WBS, l'énoncé du contenu et le dictionnaire du WBS",
+          "text": "Le WBS, l'énoncé du périmètre et le dictionnaire du WBS",
           "correct": true
         },
         {
@@ -2250,7 +2250,7 @@
       "chapter": "B: Domaines de performance du management de projet",
       "topic": "Domaines de performance du management de projet",
       "questionType": 2,
-      "question": "Quelles affirmations décrivent correctement le domaine de performance Contenu ?",
+      "question": "Quelles affirmations décrivent correctement le domaine de performance Périmètre ?",
       "points": 2,
       "sourceImage": 100,
       "answers": [
@@ -2267,7 +2267,7 @@
           "correct": false
         },
         {
-          "text": "Le contenu et la qualité sont traités comme des questions totalement distinctes et sans lien entre elles",
+          "text": "Le périmètre et la qualité sont traités comme des questions totalement distinctes et sans lien entre elles",
           "correct": false
         }
       ]
@@ -2278,7 +2278,7 @@
       "chapter": "B: Domaines de performance du management de projet",
       "topic": "Domaines de performance du management de projet",
       "questionType": 1,
-      "question": "Dans les environnements adaptatifs, comment la référence de base du contenu est-elle généralement gérée ?",
+      "question": "Dans les environnements adaptatifs, comment la référence de base du périmètre est-elle généralement gérée ?",
       "points": 1,
       "sourceImage": 101,
       "answers": [
@@ -2574,7 +2574,7 @@
       "chapter": "B: Domaines de performance du management de projet",
       "topic": "Domaines de performance du management de projet",
       "questionType": 1,
-      "question": "Dans quel domaine d'action (focus area) le processus « Identifier les parties prenantes » est-il réalisé ?",
+      "question": "Dans quel domaine d'intervention (focus area) le processus « Identifier les parties prenantes » est-il réalisé ?",
       "points": 1,
       "sourceImage": 114,
       "answers": [
@@ -2835,7 +2835,7 @@
       "sourceImage": 125,
       "answers": [
         {
-          "text": "Gouvernance, Contenu, Échéancier, Finances, Parties prenantes, Ressources et Risques.",
+          "text": "Gouvernance, Périmètre, Échéancier, Finances, Parties prenantes, Ressources et Risques.",
           "correct": true
         }
       ]
@@ -2923,19 +2923,19 @@
       "sourceImage": 130,
       "answers": [
         {
-          "text": "Ajouté",
+          "text": "Ajouter",
           "correct": true
         },
         {
-          "text": "Supprimé",
+          "text": "Supprimer",
           "correct": true
         },
         {
-          "text": "Responsabilisé",
+          "text": "Responsabiliser",
           "correct": false
         },
         {
-          "text": "Intégré",
+          "text": "Intégrer",
           "correct": false
         }
       ]
@@ -3131,7 +3131,7 @@
       "sourceImage": 141,
       "answers": [
         {
-          "text": "Une version approuvée du plan, modifiable uniquement par une maîtrise formelle des modifications, qui sert à comparer la performance réelle.",
+          "text": "Une version approuvée du plan, modifiable uniquement par une maîtrise formelle des modifications, à laquelle on compare la performance réelle.",
           "correct": true
         }
       ]
@@ -3531,7 +3531,7 @@
       "sourceImage": 166,
       "answers": [
         {
-          "text": "Que devait-il se passer, que s'est-il passé, pourquoi y a-t-il eu un écart, que peut-on en retenir.",
+          "text": "Que devait-il se passer, que s'est-il passé, pourquoi y a-t-il eu un écart, que peut-on en retenir ?",
           "correct": true
         }
       ]

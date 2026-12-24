@@ -117,7 +117,7 @@
       "points": 3,
       "answers": [
         {
-          "text": "Single Point of Failure (punto único de fallo)",
+          "text": "Single Point of Failure",
           "correct": true
         }
       ],
@@ -426,7 +426,7 @@
       "section": "A6",
       "topic": "Ventajas de la tecnología blockchain",
       "questionType": 2,
-      "question": "Se considera que la tecnología blockchain es un medio para mejorar ¿cuál de los siguientes aspectos?",
+      "question": "¿Cuáles de los siguientes aspectos se considera que la tecnología blockchain ayuda a mejorar?",
       "points": 2,
       "answers": [
         {
@@ -1512,7 +1512,7 @@
       "sourceImage": 70,
       "answers": [
         {
-          "text": "Señalización costosa (costly signaling)",
+          "text": "Señalización costosa",
           "correct": true
         }
       ]
@@ -1577,7 +1577,7 @@
           "correct": false
         },
         {
-          "text": "Reclamar la recompensa por bloques no válidos",
+          "text": "Retirar la recompensa por bloques no válidos",
           "correct": true
         },
         {
@@ -1791,7 +1791,7 @@
           "correct": true
         },
         {
-          "text": "Remuneración reclamada",
+          "text": "Remuneración retirada",
           "correct": false
         },
         {
@@ -2142,7 +2142,7 @@
       "section": "E3",
       "topic": "Microtransacciones",
       "questionType": 3,
-      "question": "Los contratos inteligentes pueden permitir microtransacciones para distintos tipos de facturación. Por ejemplo, podrían utilizarse para controlar gastos: puede dar a su hija o hijo 20 € con la condición de que el dinero no pueda gastarse en comida rápida y en entradas de cine solo si la sesión no es por la tarde, cuando en realidad debería estar haciendo los deberes. ¿Qué tipo de instrumento se menciona aquí para guardar el dinero gestionado por la microtransacción? Máx. dos palabras",
+      "question": "Los contratos inteligentes pueden permitir microtransacciones para distintos tipos de facturación. Por ejemplo, podrían utilizarse para controlar gastos: puede dar a su hija o hijo 20 € con la condición de que el dinero no pueda gastarse en comida rápida, y en entradas de cine solo pueda gastarse si la sesión no es por la tarde, cuando en realidad debería estar haciendo los deberes. ¿Qué tipo de instrumento se menciona aquí para guardar el dinero gestionado por la microtransacción? Máx. dos palabras",
       "points": 2,
       "sourceImage": 99,
       "answers": [

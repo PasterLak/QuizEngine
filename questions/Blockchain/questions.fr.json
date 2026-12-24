@@ -483,7 +483,7 @@
       "section": "B2",
       "topic": "Clés publiques et privées",
       "questionType": 1,
-      "question": "À quel objectif principal sert l'utilisation de paires de clés publique/privée dans la technologie blockchain ?",
+      "question": "Quel est l'objectif principal de l'utilisation de paires de clés publique/privée dans la technologie blockchain ?",
       "points": 1,
       "answers": [
         {
@@ -1440,26 +1440,26 @@
     {
       "id": "D1-01",
       "section": "D1",
-      "topic": "Validité des transactions",
+      "topic": "Exactitude des transactions",
       "questionType": 2,
-      "question": "Une fois déterminé l'acteur habilité à proposer une transaction à l'inscription, tous les autres acteurs du système assument le rôle de validateurs qui vérifient la validité des transactions. Parmi les types de validité suivants, lesquels sont vérifiés par les validateurs ?",
+      "question": "Une fois déterminé l'acteur habilité à proposer une transaction à l'inscription, tous les autres acteurs du système assument le rôle de validateurs qui vérifient l'exactitude des transactions. Parmi les types d'exactitude suivants, lesquels sont vérifiés par les validateurs ?",
       "points": 2,
       "sourceImage": 67,
       "answers": [
         {
-          "text": "Validité sémantique",
+          "text": "Exactitude sémantique",
           "correct": true
         },
         {
-          "text": "Validité de l'autorisation",
+          "text": "Exactitude de l'autorisation",
           "correct": true
         },
         {
-          "text": "Validité de l'authentification",
+          "text": "Exactitude de l'authentification",
           "correct": false
         },
         {
-          "text": "Validité de la vérification",
+          "text": "Exactitude de la vérification",
           "correct": false
         }
       ]
@@ -1535,7 +1535,7 @@
           "correct": false
         },
         {
-          "text": "Vérifier la validité des transactions",
+          "text": "Vérifier l'exactitude des transactions",
           "correct": true
         }
       ]
@@ -2235,7 +2235,7 @@
           "correct": false
         },
         {
-          "text": "Améliorer le rendement énergétique du carburant",
+          "text": "Réduire la consommation de carburant",
           "correct": false
         }
       ]

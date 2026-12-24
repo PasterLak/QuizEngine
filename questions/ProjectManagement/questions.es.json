@@ -12,9 +12,9 @@
       "id": "A1-01",
       "section": "A1",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "¿Cómo caracteriza La Norma para la Dirección de Proyectos la dirección de proyectos?",
+      "question": "¿Cómo caracteriza El Estándar para la Dirección de Proyectos la dirección de proyectos?",
       "points": 1,
       "sourceImage": 1,
       "answers": [
@@ -36,7 +36,7 @@
       "id": "A1-02",
       "section": "A1",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "Según el capítulo, ¿qué pueden hacer las soluciones impulsadas por IA cuando se usan responsablemente en la dirección de proyectos?",
       "points": 2,
@@ -64,14 +64,14 @@
       "id": "A1-03",
       "section": "A1",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Nombre dos desafíos globales mencionados que están remodelando el panorama de la dirección de proyectos.",
       "points": 3,
       "sourceImage": 3,
       "answers": [
         {
-          "text": "Cambio climático, limitaciones de recursos, inestabilidad geopolítica o aumento de desigualdades (cualquiera dos).",
+          "text": "Cambio climático, limitaciones de recursos, inestabilidad geopolítica o aumento de desigualdades (dos cualesquiera).",
           "correct": true
         }
       ]
@@ -80,9 +80,9 @@
       "id": "A1-04",
       "section": "A1",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
-      "question": "¿Qué dos cosas proporciona la norma que la hacen aplicable a través de industrias y metodologías?",
+      "question": "¿Qué dos cosas proporciona el estándar que lo hacen aplicable en distintas industrias y metodologías?",
       "points": 4,
       "sourceImage": 4,
       "answers": [
@@ -96,7 +96,7 @@
       "id": "A2-01",
       "section": "A2",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Defina un 'Proyecto' según se describe en los términos clave de la 8.ª edición del PMBOK.",
       "points": 5,
@@ -112,7 +112,7 @@
       "id": "A3-01",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Cuáles son las tres características principales que distinguen a los proyectos?",
       "points": 1,
@@ -136,7 +136,7 @@
       "id": "A3-02",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles de las siguientes son razones por las que un proyecto concluye?",
       "points": 2,
@@ -164,9 +164,9 @@
       "id": "A3-03",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
-      "question": "¿Qué término describe la producción continua y repetitiva de productos y servicios que transforma insumos en resultados?",
+      "question": "¿Qué término describe la producción continua y repetitiva de productos y servicios que transforma entradas en salidas?",
       "points": 1,
       "sourceImage": 8,
       "answers": [
@@ -180,7 +180,7 @@
       "id": "A3-04",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué es un portafolio?",
       "points": 1,
@@ -204,7 +204,7 @@
       "id": "A3-05",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles afirmaciones sobre programas son correctas?",
       "points": 2,
@@ -232,7 +232,7 @@
       "id": "A3-06",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué proporciona la gobernanza organizacional para cumplir con los objetivos estratégicos y operativos?",
       "points": 4,
@@ -248,7 +248,7 @@
       "id": "A3-07",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Cómo impulsan los proyectos el cambio organizacional?",
       "points": 1,
@@ -272,7 +272,7 @@
       "id": "A3-08",
       "section": "A3",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Por qué los equipos de operaciones deben involucrarse temprano en la planificación del proyecto?",
       "points": 5,
@@ -288,7 +288,7 @@
       "id": "A4-01",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Cómo se define el valor empresarial en el contexto de la entrega de valor?",
       "points": 4,
@@ -304,7 +304,7 @@
       "id": "A4-02",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "En el sistema de entrega de valor, ¿qué sirve como marco central que vincula la estrategia con la ejecución?",
       "points": 1,
@@ -328,7 +328,7 @@
       "id": "A4-03",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles de los siguientes son ejemplos de elementos tangibles de valor empresarial?",
       "points": 2,
@@ -356,7 +356,7 @@
       "id": "A4-04",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué dos dimensiones se requieren para evaluar el éxito del proyecto?",
       "points": 2,
@@ -384,7 +384,7 @@
       "id": "A4-05",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué término describe las consecuencias negativas o pérdidas que pueden generar los resultados?",
       "points": 1,
@@ -395,7 +395,7 @@
           "correct": false
         },
         {
-          "text": "Desventajas",
+          "text": "Contrabeneficios",
           "correct": true
         },
         {
@@ -408,14 +408,14 @@
       "id": "A4-06",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Por qué se considera que la Ópera de Sídney es un fracaso en la dirección de proyectos a pesar de su éxito?",
       "points": 6,
       "sourceImage": 19,
       "answers": [
         {
-          "text": "Superó ampliamente el presupuesto y el cronograma, costando 102 millones de AUS$ durante 14 años.",
+          "text": "Superó ampliamente el presupuesto y el cronograma, con un costo de 102 millones de AUS$ a lo largo de 14 años.",
           "correct": true
         }
       ]
@@ -424,7 +424,7 @@
       "id": "A4-07",
       "section": "A4",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles de las siguientes son formas en que los proyectos cumplen o superan los umbrales de valor esperado?",
       "points": 2,
@@ -452,14 +452,14 @@
       "id": "A5-01",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Cuáles son las dos principales categorías de influencia del entorno del proyecto?",
       "points": 1,
       "sourceImage": 21,
       "answers": [
         {
-          "text": "Factores Ambientales Empresariales (EEFs) y Activos de Procesos Organizacionales (OPAs)",
+          "text": "Factores Ambientales de la Empresa (EEF) y Activos de los Procesos de la Organización (OPA)",
           "correct": true
         },
         {
@@ -476,9 +476,9 @@
       "id": "A5-02",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Cuáles de los siguientes se clasifican como EEFs organizacionales internos?",
+      "question": "¿Cuáles de los siguientes se clasifican como EEF organizacionales internos?",
       "points": 2,
       "sourceImage": 22,
       "answers": [
@@ -504,9 +504,9 @@
       "id": "A5-03",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Cuáles de los siguientes se consideran EEFs organizacionales externos?",
+      "question": "¿Cuáles de los siguientes se consideran EEF organizacionales externos?",
       "points": 2,
       "sourceImage": 23,
       "answers": [
@@ -532,22 +532,22 @@
       "id": "A5-04",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "¿De dónde provienen los activos de procesos organizacionales (APO)?",
+      "question": "¿De dónde provienen los Activos de los Procesos de la Organización (OPA)?",
       "points": 1,
       "sourceImage": 24,
       "answers": [
         {
-          "text": "Internos a la organización",
+          "text": "Del interior de la organización",
           "correct": true
         },
         {
-          "text": "Externos a la empresa",
+          "text": "De fuera de la empresa",
           "correct": false
         },
         {
-          "text": "Agencias regulatorias externas",
+          "text": "De agencias reguladoras externas",
           "correct": false
         }
       ]
@@ -556,14 +556,14 @@
       "id": "A5-05",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
-      "question": "¿Quién establece típicamente los Activos de los Procesos Organizacionales fuera del proyecto?",
+      "question": "¿Quién establece típicamente los Activos de los Procesos de la Organización fuera del proyecto?",
       "points": 2,
       "sourceImage": 25,
       "answers": [
         {
-          "text": "La Oficina de Gestión de Proyectos (PMO) o funciones fuera del proyecto.",
+          "text": "La Oficina de Dirección de Proyectos (PMO) o funciones fuera del proyecto.",
           "correct": true
         }
       ]
@@ -572,9 +572,9 @@
       "id": "A5-06",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Cuáles de los siguientes son ejemplos de Activos de los Procesos Organizacionales?",
+      "question": "¿Cuáles de los siguientes son ejemplos de Activos de los Procesos de la Organización?",
       "points": 2,
       "sourceImage": 26,
       "answers": [
@@ -600,7 +600,7 @@
       "id": "A5-07",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "En una estructura funcional (centralizada), ¿dónde reside típicamente la autoridad?",
       "points": 1,
@@ -624,7 +624,7 @@
       "id": "A5-08",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué estructuras organizativas otorgan al director del proyecto una autoridad alta o casi total?",
       "points": 2,
@@ -652,7 +652,7 @@
       "id": "A5-09",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué estructura permite la toma de decisiones más rápida pero puede carecer de experiencia especializada?",
       "points": 1,
@@ -676,7 +676,7 @@
       "id": "A5-10",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "En una estructura matricial débil, ¿cuál es el nivel de autoridad del director del proyecto?",
       "points": 1,
@@ -692,7 +692,7 @@
       "id": "A5-11",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué variables influyen significativamente en la selección óptima de la estructura organizacional?",
       "points": 2,
@@ -720,7 +720,7 @@
       "id": "A5-12",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué tipo de estructura es cada vez más común con el trabajo remoto y los equipos globales?",
       "points": 1,
@@ -744,7 +744,7 @@
       "id": "A5-13",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Nombre una habilidad que los directores de proyecto en estructuras funcionales o matriciales débiles deben desarrollar.",
       "points": 2,
@@ -760,7 +760,7 @@
       "id": "A5-14",
       "section": "A5",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Según el texto, ¿existe una única mejor estructura organizacional para todas las organizaciones?",
       "points": 3,
@@ -776,14 +776,14 @@
       "id": "A6-01",
       "section": "A6",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
-      "question": "¿Cuáles son las cuatro fases del ciclo de vida del producto desde la introducción hasta la retirada?",
+      "question": "¿Cuáles son las cuatro fases del ciclo de vida del producto desde la introducción hasta el retiro?",
       "points": 4,
       "sourceImage": 35,
       "answers": [
         {
-          "text": "Introducción, crecimiento, madurez y retirada.",
+          "text": "Introducción, crecimiento, madurez y retiro.",
           "correct": true
         }
       ]
@@ -792,14 +792,14 @@
       "id": "A6-02",
       "section": "A6",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Qué afirmaciones describen con precisión los roles que sirven de puente entre la gestión de proyectos y la gestión de productos?",
+      "question": "¿Qué afirmaciones describen con precisión los roles que sirven de puente entre la dirección de proyectos y la gestión de productos?",
       "points": 2,
       "sourceImage": 36,
       "answers": [
         {
-          "text": "Los propietarios del producto mantienen y priorizan los backlogs del producto para la entrega de características valiosas.",
+          "text": "Los propietarios de producto mantienen y priorizan los backlogs del producto para la entrega de características valiosas",
           "correct": true
         },
         {
@@ -820,7 +820,7 @@
       "id": "A6-03",
       "section": "A6",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué proporciona principalmente la gestión de producto para un producto?",
       "points": 1,
@@ -844,9 +844,9 @@
       "id": "A7-01",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "Según el capítulo, ¿qué impulsan las funciones en la entrega del proyecto, en lugar de los títulos rígidos?",
+      "question": "Según el capítulo, ¿qué determina las funciones en la entrega del proyecto, en lugar de los cargos rígidos?",
       "points": 1,
       "sourceImage": 38,
       "answers": [
@@ -855,7 +855,7 @@
           "correct": true
         },
         {
-          "text": "Títulos formales de trabajo y jerarquía",
+          "text": "Cargos formales y jerarquía",
           "correct": false
         },
         {
@@ -868,14 +868,14 @@
       "id": "A7-02",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles de los siguientes son ejemplos de roles que desempeñan la función de 'Supervisión y Coordinación'?",
       "points": 2,
       "sourceImage": 39,
       "answers": [
         {
-          "text": "Gerentes de proyecto",
+          "text": "Directores de proyecto",
           "correct": true
         },
         {
@@ -896,7 +896,7 @@
       "id": "A7-03",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Cuántas funciones deben desempeñarse eficazmente juntas para que los proyectos tengan éxito?",
       "points": 1,
@@ -912,7 +912,7 @@
       "id": "A7-04",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué enfoque de coordinación implica que los miembros del equipo se autoorganicen, como en los enfoques ágiles?",
       "points": 1,
@@ -936,7 +936,7 @@
       "id": "A7-05",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué roles proporcionan liderazgo en la toma de decisiones fuera de la autoridad y el poder del equipo de dirección del proyecto?",
       "points": 2,
@@ -964,7 +964,7 @@
       "id": "A7-06",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Quién es asignado por la organización ejecutora para liderar el equipo responsable de alcanzar los objetivos del proyecto?",
       "points": 2,
@@ -980,7 +980,7 @@
       "id": "A7-07",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué asegura y asigna la función 'Proveer Recursos'?",
       "points": 1,
@@ -1004,9 +1004,9 @@
       "id": "A7-08",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Qué competencias deben poseer los miembros del equipo de gestión de proyectos, según el capítulo?",
+      "question": "¿Qué competencias deben poseer los miembros del equipo de dirección de proyectos, según el capítulo?",
       "points": 2,
       "sourceImage": 45,
       "answers": [
@@ -1023,7 +1023,7 @@
           "correct": false
         },
         {
-          "text": "Adhesión rígida a los títulos laborales",
+          "text": "Adhesión rígida a los cargos",
           "correct": false
         }
       ]
@@ -1032,7 +1032,7 @@
       "id": "A7-09",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Nombre dos objetivos de entablar un diálogo continuo con los usuarios finales y las partes interesadas.",
       "points": 4,
@@ -1048,7 +1048,7 @@
       "id": "A7-10",
       "section": "A7",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué aporta la función 'Aplicar experiencia' a un proyecto?",
       "points": 5,
@@ -1064,9 +1064,9 @@
       "id": "A8-01",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "¿Cuántos principios de gestión de proyectos define la 8ª Edición del PMBOK?",
+      "question": "¿Cuántos principios de la dirección de proyectos define la 8.ª edición del PMBOK?",
       "points": 1,
       "sourceImage": 48,
       "answers": [
@@ -1088,9 +1088,9 @@
       "id": "A8-02",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "¿De cuántos principios de ediciones anteriores se refinaron los principios de la 8ª Edición del PMBOK?",
+      "question": "¿De cuántos principios de ediciones anteriores se refinaron los principios de la 8.ª edición del PMBOK?",
       "points": 1,
       "sourceImage": 49,
       "answers": [
@@ -1112,26 +1112,26 @@
       "id": "A8-03",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "Según el capítulo, ¿cuáles son las tres dimensiones integradas que comprenden la mentalidad de la dirección de proyectos?",
+      "question": "Según el capítulo, ¿cuáles son las tres dimensiones integradas que componen la mentalidad de la dirección de proyectos?",
       "points": 2,
       "sourceImage": 50,
       "answers": [
         {
-          "text": "Proactivo",
+          "text": "Proactiva",
           "correct": true
         },
         {
-          "text": "Orientado al valor",
+          "text": "Orientada al valor",
           "correct": true
         },
         {
-          "text": "Jerárquico",
+          "text": "Jerárquica",
           "correct": false
         },
         {
-          "text": "Prescriptivo",
+          "text": "Prescriptiva",
           "correct": false
         }
       ]
@@ -1140,7 +1140,7 @@
       "id": "A8-04",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué término se usa a veces para describir la mentalidad de la dirección de proyectos fundamental para ejecutar la estrategia y promover el cambio?",
       "points": 1,
@@ -1156,7 +1156,7 @@
       "id": "A8-05",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué dos principios integra la dimensión de mentalidad proactiva?",
       "points": 2,
@@ -1167,7 +1167,7 @@
           "correct": true
         },
         {
-          "text": "Incrustar la calidad en los procesos y entregables",
+          "text": "Incorporar la calidad en los procesos y entregables",
           "correct": true
         },
         {
@@ -1184,22 +1184,22 @@
       "id": "A8-06",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué dimensión se enfoca en la responsabilidad del líder y el desarrollo de una cultura de equipo de alto rendimiento?",
       "points": 1,
       "sourceImage": 53,
       "answers": [
         {
-          "text": "Proactivo",
+          "text": "Proactiva",
           "correct": false
         },
         {
-          "text": "Propiedad",
+          "text": "Sentido de propiedad",
           "correct": true
         },
         {
-          "text": "Orientado al valor",
+          "text": "Orientada al valor",
           "correct": false
         }
       ]
@@ -1208,7 +1208,7 @@
       "id": "A8-07",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué dos principios incorpora la dimensión orientada al valor?",
       "points": 2,
@@ -1236,7 +1236,7 @@
       "id": "A8-08",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué tres elementos componen la 'triple cuenta de resultados' mencionada en la dimensión orientada al valor?",
       "points": 3,
@@ -1252,7 +1252,7 @@
       "id": "A8-09",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "Según el principio de Enfoque en el Valor, ¿cuál es el indicador definitivo de éxito y el impulsor del proyecto?",
       "points": 1,
@@ -1276,7 +1276,7 @@
       "id": "A8-10",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cómo puede expresarse el valor según el principio de Enfoque en el Valor?",
       "points": 2,
@@ -1287,7 +1287,7 @@
           "correct": true
         },
         {
-          "text": "Cualitativamente mediante testimonios o beneficios sociales",
+          "text": "Cualitativamente mediante testimonios o beneficios para la sociedad",
           "correct": true
         },
         {
@@ -1304,9 +1304,9 @@
       "id": "A8-11",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
-      "question": "Completa el principio de calidad: 'Incorpora calidad, no la ______.'",
+      "question": "Complete el principio de calidad: 'La calidad se debe incorporar, no ______.'",
       "points": 1,
       "sourceImage": 58,
       "answers": [
@@ -1320,9 +1320,9 @@
       "id": "A8-12",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Cuáles dos son características clave de un líder responsable?",
+      "question": "¿Qué dos opciones son características clave de un líder responsable?",
       "points": 2,
       "sourceImage": 59,
       "answers": [
@@ -1335,7 +1335,7 @@
           "correct": true
         },
         {
-          "text": "Secreto",
+          "text": "Secretismo",
           "correct": false
         },
         {
@@ -1348,9 +1348,9 @@
       "id": "A8-13",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "El principio de Integrar la sostenibilidad implica satisfacer las necesidades presentes sin comprometer la capacidad de qué grupo para satisfacer sus propias necesidades.",
+      "question": "El principio de integrar la sostenibilidad implica satisfacer las necesidades presentes. ¿De qué grupo no debe comprometerse la capacidad para satisfacer sus propias necesidades?",
       "points": 1,
       "sourceImage": 60,
       "answers": [
@@ -1372,9 +1372,9 @@
       "id": "A8-14",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
-      "question": "¿Cuáles dos son pilares de la Triple Cuenta de Resultados para la sostenibilidad?",
+      "question": "¿Qué dos opciones son pilares de la Triple Cuenta de Resultados para la sostenibilidad?",
       "points": 2,
       "sourceImage": 61,
       "answers": [
@@ -1400,7 +1400,7 @@
       "id": "A8-15",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿En qué nivel los principios de sostenibilidad involucran actividades diarias como la selección de materiales y la gestión de residuos?",
       "points": 1,
@@ -1424,7 +1424,7 @@
       "id": "A8-16",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿En qué fase del proyecto deben incluirse los objetivos de sostenibilidad en el acta de constitución y el caso de negocio?",
       "points": 1,
@@ -1440,7 +1440,7 @@
       "id": "A8-17",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué dos riesgos del proyecto surgen cuando la sostenibilidad no se integra adecuadamente?",
       "points": 2,
@@ -1468,7 +1468,7 @@
       "id": "A8-18",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Cuántos dominios de desempeño en la dirección de proyectos impacta el principio de Integrar la Sostenibilidad?",
       "points": 1,
@@ -1492,7 +1492,7 @@
       "id": "A8-19",
       "section": "A8",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Nombre dos de las cinco áreas involucradas en la construcción de una cultura empoderada.",
       "points": 2,
@@ -1508,7 +1508,7 @@
       "id": "A9-01",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué es un ciclo de vida del proyecto?",
       "points": 4,
@@ -1524,7 +1524,7 @@
       "id": "A9-02",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué ocurre en los límites de fase para revisar el progreso y tomar decisiones de continuar o detener?",
       "points": 1,
@@ -1548,7 +1548,7 @@
       "id": "A9-03",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles son características de los enfoques predictivos (basados en planificación)?",
       "points": 2,
@@ -1576,7 +1576,7 @@
       "id": "A9-04",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué enfoque de desarrollo es más adecuado para requisitos inciertos o cambiantes?",
       "points": 1,
@@ -1600,7 +1600,7 @@
       "id": "A9-05",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles afirmaciones sobre los enfoques híbridos son correctas?",
       "points": 2,
@@ -1628,7 +1628,7 @@
       "id": "A9-06",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Nombre los tres enfoques principales de desarrollo.",
       "points": 3,
@@ -1644,9 +1644,9 @@
       "id": "A9-07",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "Según el texto, ¿cuándo es típicamente más alto el riesgo y la incertidumbre?",
+      "question": "Según el texto, ¿cuándo son típicamente más altos el riesgo y la incertidumbre?",
       "points": 1,
       "sourceImage": 73,
       "answers": [
@@ -1668,7 +1668,7 @@
       "id": "A9-08",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles son los posibles resultados de una revisión de puerta de fase?",
       "points": 2,
@@ -1696,7 +1696,7 @@
       "id": "A9-09",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué método de programación basado en flujo se menciona como utilizado en algunos enfoques adaptativos?",
       "points": 1,
@@ -1720,7 +1720,7 @@
       "id": "A9-10",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué distingue un método de un conjunto de herramientas en contextos ágiles?",
       "points": 6,
@@ -1736,7 +1736,7 @@
       "id": "A9-11",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Qué factores sugieren que un enfoque predictivo puede ser óptimo?",
       "points": 2,
@@ -1764,7 +1764,7 @@
       "id": "A9-12",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "En el ejemplo de edificio inteligente, ¿cómo se maneja la construcción de la estructura del edificio?",
       "points": 1,
@@ -1788,7 +1788,7 @@
       "id": "A9-13",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "En enfoques adaptativos, ¿cómo cambia la influencia de los interesados sobre el alcance durante el proyecto?",
       "points": 5,
@@ -1804,7 +1804,7 @@
       "id": "A9-14",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Cuántos niveles de enfoques híbridos describe la caja de herramientas Disciplined Agile de PMI?",
       "points": 1,
@@ -1828,7 +1828,7 @@
       "id": "A9-15",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles son las cadencias de entrega reconocidas mencionadas en el texto?",
       "points": 2,
@@ -1856,7 +1856,7 @@
       "id": "A9-16",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué tamaño de equipo recomiendan algunos marcos adaptativos?",
       "points": 1,
@@ -1880,7 +1880,7 @@
       "id": "A9-17",
       "section": "A9",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Por qué ningún enfoque de desarrollo se considera universalmente superior?",
       "points": 7,
@@ -1896,9 +1896,9 @@
       "id": "A10-01",
       "section": "A10",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
-      "question": "¿Cuántas Áreas de Enfoque de Gestión de Proyectos presenta la 8ª Edición del PMBOK?",
+      "question": "¿Cuántas Áreas de Enfoque de la Dirección de Proyectos presenta la 8.ª edición del PMBOK?",
       "points": 1,
       "sourceImage": 84,
       "answers": [
@@ -1920,7 +1920,7 @@
       "id": "A10-02",
       "section": "A10",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 2,
       "question": "¿Cuáles de las siguientes son actividades clave del área de enfoque de Inicio?",
       "points": 2,
@@ -1948,7 +1948,7 @@
       "id": "A10-03",
       "section": "A10",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 1,
       "question": "¿Qué área de enfoque incluye la obtención de la aceptación formal de los entregables y el archivo de la información del proyecto?",
       "points": 1,
@@ -1972,7 +1972,7 @@
       "id": "A10-04",
       "section": "A10",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "¿Qué son los documentos empresariales en relación con un proyecto?",
       "points": 4,
@@ -1988,7 +1988,7 @@
       "id": "A11-01",
       "section": "A11",
       "chapter": "A: La Norma para la Gestión de Proyectos",
-      "topic": "La Norma para la Gestión de Proyectos",
+      "topic": "El Estándar para la Dirección de Proyectos",
       "questionType": 3,
       "question": "Según el capítulo, ¿qué dos aspectos deben evaluarse para determinar el éxito del proyecto?",
       "points": 4,
@@ -2004,9 +2004,9 @@
       "id": "B1-01",
       "section": "B1",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
-      "question": "¿Cuántos dominios de desempeño en dirección de proyectos y cuántos procesos totales se presentan en la 8.ª Edición del PMBOK?",
+      "question": "¿Cuántos dominios de desempeño en dirección de proyectos y cuántos procesos totales se presentan en la 8.ª edición del PMBOK?",
       "points": 2,
       "sourceImage": 89,
       "answers": [
@@ -2020,9 +2020,9 @@
       "id": "B1-02",
       "section": "B1",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
-      "question": "¿Cuáles dos afirmaciones sobre los dominios de desempeño son correctas según el capítulo?",
+      "question": "¿Qué dos afirmaciones sobre los dominios de desempeño son correctas según el capítulo?",
       "points": 2,
       "sourceImage": 90,
       "answers": [
@@ -2048,14 +2048,14 @@
       "id": "B1-03",
       "section": "B1",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
-      "question": "¿Cuáles son los únicos dominios que incluyen un proceso de Iniciación?",
+      "question": "¿Cuáles son los únicos dominios que incluyen un proceso de Inicio?",
       "points": 1,
       "sourceImage": 91,
       "answers": [
         {
-          "text": "Gobernanza y Partes interesadas",
+          "text": "Gobernanza e Interesados",
           "correct": true
         },
         {
@@ -2072,7 +2072,7 @@
       "id": "B2-01",
       "section": "B2",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Por qué se trata primero y con mayor profundidad el dominio de Gobernanza entre los siete dominios de desempeño?",
       "points": 1,
@@ -2096,7 +2096,7 @@
       "id": "B2-02",
       "section": "B2",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "¿Qué dos modelos se sitúan en los extremos del espectro de gobernanza descrito en el capítulo?",
       "points": 2,
@@ -2124,7 +2124,7 @@
       "id": "B2-03",
       "section": "B2",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "Según el texto, ¿cuáles son los tres componentes centrales en los que se basa una gobernanza efectiva independientemente del modelo?",
       "points": 2,
@@ -2152,7 +2152,7 @@
       "id": "B2-04",
       "section": "B2",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Qué distingue a los indicadores adelantados de los indicadores rezagados?",
       "points": 1,
@@ -2163,7 +2163,7 @@
           "correct": true
         },
         {
-          "text": "Los indicadores adelantados solo informan sobre los entregables completados después del hecho",
+          "text": "Los indicadores adelantados solo informan a posteriori sobre los entregables completados",
           "correct": false
         },
         {
@@ -2176,9 +2176,9 @@
       "id": "B2-05",
       "section": "B2",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
-      "question": "¿Cuál es el objetivo fundamental de cualquier proyecto que la gobernanza existe para proteger?",
+      "question": "¿Cuál es el objetivo fundamental de cualquier proyecto que la gobernanza tiene la función de proteger?",
       "points": 3,
       "sourceImage": 96,
       "answers": [
@@ -2192,7 +2192,7 @@
       "id": "B2-06",
       "section": "B2",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "¿En qué se diferencia 'Evaluar e Implementar Cambios' entre los enfoques predictivo y adaptativo?",
       "points": 6,
@@ -2208,7 +2208,7 @@
       "id": "B3-01",
       "section": "B3",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "¿Qué pregunta responde fundamentalmente el dominio de Alcance sobre un proyecto?",
       "points": 4,
@@ -2224,7 +2224,7 @@
       "id": "B3-02",
       "section": "B3",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "En proyectos predictivos, ¿qué documentos constituyen juntos la línea base del alcance?",
       "points": 1,
@@ -2248,7 +2248,7 @@
       "id": "B3-03",
       "section": "B3",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "¿Qué afirmaciones describen con precisión el dominio de desempeño del Alcance?",
       "points": 2,
@@ -2267,7 +2267,7 @@
           "correct": false
         },
         {
-          "text": "El alcance y la calidad se tratan como preocupaciones completamente separadas y no relacionadas",
+          "text": "El alcance y la calidad se tratan como cuestiones completamente separadas y no relacionadas",
           "correct": false
         }
       ]
@@ -2276,14 +2276,14 @@
       "id": "B3-04",
       "section": "B3",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "En entornos adaptativos, ¿cómo se gestiona típicamente la línea base del alcance?",
       "points": 1,
       "sourceImage": 101,
       "answers": [
         {
-          "text": "Se establece al inicio de cada iteración y se ajusta dinámicamente por un propietario del producto",
+          "text": "Se establece al inicio de cada iteración y un propietario del producto la ajusta dinámicamente",
           "correct": true
         },
         {
@@ -2300,14 +2300,14 @@
       "id": "B4-01",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "¿Cuál es el entregable del dominio de Cronograma, según la declaración final del capítulo?",
       "points": 2,
       "sourceImage": 102,
       "answers": [
         {
-          "text": "Alineación — una comprensión creíble y mantenida del tiempo que los interesados pueden usar.",
+          "text": "Alineación — una comprensión creíble y actualizada de los plazos, a partir de la cual los interesados pueden actuar.",
           "correct": true
         }
       ]
@@ -2316,7 +2316,7 @@
       "id": "B4-02",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Qué proceso es responsable de monitorear el estado del proyecto para actualizar el cronograma y gestionar los cambios en la línea base del cronograma?",
       "points": 1,
@@ -2327,11 +2327,11 @@
           "correct": false
         },
         {
-          "text": "Desarrollar cronograma",
+          "text": "Desarrollar el cronograma",
           "correct": false
         },
         {
-          "text": "Monitorear y controlar cronograma",
+          "text": "Monitorear y controlar el cronograma",
           "correct": true
         }
       ]
@@ -2340,9 +2340,9 @@
       "id": "B4-03",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
-      "question": "¿Cuáles de los siguientes están entre los cuatro pasos de Desarrollar cronograma?",
+      "question": "¿Cuáles de los siguientes están entre los cuatro pasos de Desarrollar el cronograma?",
       "points": 2,
       "sourceImage": 104,
       "answers": [
@@ -2368,7 +2368,7 @@
       "id": "B4-04",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "En un enfoque adaptativo, ¿qué mide la velocidad?",
       "points": 1,
@@ -2392,7 +2392,7 @@
       "id": "B4-05",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "¿Qué afirmaciones sobre la estimación de esfuerzo y duración están respaldadas por el texto?",
       "points": 2,
@@ -2420,7 +2420,7 @@
       "id": "B4-06",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "Nombre el principio de programación lean que limita las colas iniciando el trabajo solo cuando hay capacidad.",
       "points": 2,
@@ -2436,7 +2436,7 @@
       "id": "B4-07",
       "section": "B4",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "Según el texto, ¿cómo afecta la alta confianza de los interesados a la programación?",
       "points": 1,
@@ -2460,9 +2460,9 @@
       "id": "B5-01",
       "section": "B5",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
-      "question": "¿Por qué la 8.ª Edición renombró el dominio 'costo' a 'Finanzas'?",
+      "question": "¿Por qué la 8.ª edición renombró el dominio 'costo' a 'Finanzas'?",
       "points": 5,
       "sourceImage": 109,
       "answers": [
@@ -2476,7 +2476,7 @@
       "id": "B5-02",
       "section": "B5",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Qué excluye la línea base de costos?",
       "points": 1,
@@ -2500,9 +2500,9 @@
       "id": "B5-03",
       "section": "B5",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
-      "question": "¿Cuáles dos afirmaciones sobre las reservas son correctas según el texto?",
+      "question": "¿Qué dos afirmaciones sobre las reservas son correctas según el texto?",
       "points": 2,
       "sourceImage": 111,
       "answers": [
@@ -2528,9 +2528,9 @@
       "id": "B5-04",
       "section": "B5",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
-      "question": "¿Cuáles dos procesos se realizan una vez o en puntos predefinidos del proyecto?",
+      "question": "¿Qué dos procesos se realizan una vez o en puntos predefinidos del proyecto?",
       "points": 2,
       "sourceImage": 112,
       "answers": [
@@ -2556,7 +2556,7 @@
       "id": "B6-01",
       "section": "B6",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "Según el capítulo, ¿qué resultado único debe priorizarse activamente y tratarse como una medida del éxito del proyecto en lugar de un subproducto?",
       "points": 2,
@@ -2572,7 +2572,7 @@
       "id": "B6-02",
       "section": "B6",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿En qué área de enfoque se realiza el proceso 'Identificar interesados'?",
       "points": 1,
@@ -2596,22 +2596,22 @@
       "id": "B6-03",
       "section": "B6",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
-      "question": "¿Cuáles DOS afirmaciones reflejan con precisión el dominio de Interesados según se describe en el capítulo?",
+      "question": "¿Qué DOS afirmaciones reflejan con precisión el dominio de Interesados según se describe en el capítulo?",
       "points": 2,
       "sourceImage": 115,
       "answers": [
         {
-          "text": "Integra explícitamente la gestión de comunicaciones como parte del compromiso",
+          "text": "Integra explícitamente la gestión de las comunicaciones como parte del involucramiento",
           "correct": true
         },
         {
-          "text": "Los miembros del equipo del proyecto son ellos mismos interesados críticos",
+          "text": "Los propios miembros del equipo del proyecto son interesados críticos",
           "correct": true
         },
         {
-          "text": "La adquisición se trata como un dominio por derecho propio",
+          "text": "Las adquisiciones se tratan como un dominio por derecho propio",
           "correct": false
         },
         {
@@ -2624,14 +2624,14 @@
       "id": "B6-04",
       "section": "B6",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
-      "question": "Nombre dos factores clave a los que se adapta el compromiso de los interesados según el capítulo.",
+      "question": "Nombre dos factores clave a los que se adapta el involucramiento de los interesados según el capítulo.",
       "points": 3,
       "sourceImage": 116,
       "answers": [
         {
-          "text": "Cultura organizacional y el producto",
+          "text": "La cultura organizacional y el producto",
           "correct": true
         }
       ]
@@ -2640,14 +2640,14 @@
       "id": "B7-01",
       "section": "B7",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Qué proceso es responsable de asegurar que los recursos físicos o virtuales estén disponibles según lo planificado y de tomar acciones correctivas, mientras que los miembros del equipo se gestionan por separado bajo Liderar al Equipo?",
       "points": 1,
       "sourceImage": 117,
       "answers": [
         {
-          "text": "Monitorear y Controlar el Aprovisionamiento",
+          "text": "Monitorear y Controlar la Asignación de Recursos",
           "correct": true
         },
         {
@@ -2664,7 +2664,7 @@
       "id": "B7-02",
       "section": "B7",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "¿Cuáles de los siguientes se describen como atributos de equipos de proyecto de alto rendimiento?",
       "points": 2,
@@ -2679,7 +2679,7 @@
           "correct": true
         },
         {
-          "text": "Micromanagement estricto de los miembros",
+          "text": "Microgestión estricta de los miembros",
           "correct": false
         },
         {
@@ -2692,7 +2692,7 @@
       "id": "B7-03",
       "section": "B7",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "¿Qué término describe a las personas que realizan el trabajo del proyecto y cuyas habilidades y disponibilidad son centrales para la entrega?",
       "points": 2,
@@ -2708,18 +2708,18 @@
       "id": "B7-04",
       "section": "B7",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Cómo distingue el dominio de Recursos las actividades de gestión de las actividades de liderazgo?",
       "points": 1,
       "sourceImage": 120,
       "answers": [
         {
-          "text": "La gestión influye y motiva a las personas, mientras que el liderazgo planifica y controla el trabajo",
+          "text": "La gestión influye en las personas y las motiva, mientras que el liderazgo planifica y controla el trabajo",
           "correct": false
         },
         {
-          "text": "La gestión es la mecánica para cumplir objetivos, mientras que el liderazgo influye, motiva y capacita a las personas",
+          "text": "La gestión es la mecánica para cumplir objetivos, mientras que el liderazgo influye en las personas, las motiva y las empodera",
           "correct": true
         },
         {
@@ -2732,7 +2732,7 @@
       "id": "B8-01",
       "section": "B8",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
       "question": "¿Cuáles son los dos aspectos del riesgo que abarca el dominio de Riesgo a lo largo de todo el proceso?",
       "points": 2,
@@ -2748,7 +2748,7 @@
       "id": "B8-02",
       "section": "B8",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 1,
       "question": "¿Cómo define el dominio de Riesgo su objetivo final?",
       "points": 1,
@@ -2772,7 +2772,7 @@
       "id": "B8-03",
       "section": "B8",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "¿Cuáles de las siguientes son respuestas válidas de riesgo ante una amenaza?",
       "points": 2,
@@ -2800,7 +2800,7 @@
       "id": "B8-04",
       "section": "B8",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 2,
       "question": "¿Qué afirmaciones describen correctamente términos del dominio de Riesgo?",
       "points": 2,
@@ -2828,9 +2828,9 @@
       "id": "B9-01",
       "section": "B9",
       "chapter": "B: Dominios de desempeño de la gestión de proyectos",
-      "topic": "Dominios de desempeño de la gestión de proyectos",
+      "topic": "Dominios de desempeño de la dirección de proyectos",
       "questionType": 3,
-      "question": "Nombre los siete dominios de desempeño de la PMBOK 8ª Edición.",
+      "question": "Nombre los siete dominios de desempeño de la 8.ª edición del PMBOK.",
       "points": 4,
       "sourceImage": 125,
       "answers": [
@@ -2846,12 +2846,12 @@
       "chapter": "C: Adaptación",
       "topic": "Adaptación",
       "questionType": 3,
-      "question": "¿Qué es la adaptación en la gestión de proyectos?",
+      "question": "¿Qué es la adaptación en la dirección de proyectos?",
       "points": 6,
       "sourceImage": 126,
       "answers": [
         {
-          "text": "La modificación deliberada del enfoque de gestión de proyectos, la gobernanza y los procesos para el entorno y los objetivos de un proyecto.",
+          "text": "La adaptación deliberada del enfoque de dirección de proyectos, la gobernanza y los procesos al entorno y los objetivos de un proyecto.",
           "correct": true
         }
       ]
@@ -3190,12 +3190,12 @@
       "chapter": "D: Entradas y Salidas",
       "topic": "Entradas y Salidas",
       "questionType": 3,
-      "question": "¿Cuál es la diferencia clave entre un registro y un listado en los documentos del proyecto?",
+      "question": "¿Cuál es la diferencia clave entre un 'log' y un 'register' (ambos «registro» en español) en los documentos del proyecto?",
       "points": 4,
       "sourceImage": 145,
       "answers": [
         {
-          "text": "Un registro rastrea elementos y estado a lo largo del tiempo; un listado captura y clasifica información.",
+          "text": "Un log hace seguimiento de los elementos y su estado a lo largo del tiempo; un register captura y clasifica información.",
           "correct": true
         }
       ]
@@ -3222,7 +3222,7 @@
       "chapter": "D: Entradas y Salidas",
       "topic": "Entradas y Salidas",
       "questionType": 3,
-      "question": "¿Cuáles son las tres posibles disposiciones registradas en el registro de cambios después de que una solicitud de cambio se procesa mediante el control de cambios?",
+      "question": "¿Cuáles son las tres posibles resoluciones que constan en el registro de cambios después de que una solicitud de cambio se procesa mediante el control de cambios?",
       "points": 3,
       "sourceImage": 147,
       "answers": [
@@ -3286,7 +3286,7 @@
       "chapter": "D: Entradas y Salidas",
       "topic": "Entradas y Salidas",
       "questionType": 3,
-      "question": "¿Qué representa cada salida de \"... actualizaciones\"?",
+      "question": "¿Qué representa cada salida del tipo \"Actualizaciones de ...\"?",
       "points": 3,
       "sourceImage": 151,
       "answers": [
@@ -3398,12 +3398,12 @@
       "chapter": "E: Herramientas y Técnicas",
       "topic": "Herramientas y Técnicas",
       "questionType": 3,
-      "question": "¿Cuáles son los dos métodos de compresión de programación que actúan sobre la ruta crítica?",
+      "question": "¿Cuáles son los dos métodos de compresión del cronograma que actúan sobre la ruta crítica?",
       "points": 2,
       "sourceImage": 158,
       "answers": [
         {
-          "text": "Crash y fast tracking.",
+          "text": "Crashing y fast-tracking.",
           "correct": true
         }
       ]
@@ -3414,7 +3414,7 @@
       "chapter": "E: Herramientas y Técnicas",
       "topic": "Herramientas y Técnicas",
       "questionType": 3,
-      "question": "Indique la ecuación para la Varianza de Costo (CV) usando valor ganado y costo real.",
+      "question": "Indique la ecuación para la Variación del Costo (CV) usando valor ganado y costo real.",
       "points": 2,
       "sourceImage": 159,
       "answers": [
@@ -3515,7 +3515,7 @@
       "sourceImage": 165,
       "answers": [
         {
-          "text": "Software y herramientas para recopilar, integrar y difundir información de gestión de proyectos.",
+          "text": "Software y herramientas para recopilar, integrar y difundir información de dirección de proyectos.",
           "correct": true
         }
       ]
@@ -3558,7 +3558,7 @@
       "chapter": "F: Inteligencia Artificial",
       "topic": "Inteligencia Artificial",
       "questionType": 3,
-      "question": "¿Cómo trata este capítulo la IA en comparación con el resto de la 8ª Edición?",
+      "question": "¿Cómo trata este capítulo la IA en comparación con el resto de la 8.ª edición?",
       "points": 3,
       "sourceImage": 168,
       "answers": [
@@ -3587,7 +3587,7 @@
           "correct": false
         },
         {
-          "text": "Aumento",
+          "text": "Aumentación",
           "correct": false
         }
       ]
@@ -3658,7 +3658,7 @@
       "chapter": "F: Inteligencia Artificial",
       "topic": "Inteligencia Artificial",
       "questionType": 3,
-      "question": "Nombra tres medidas que reducen el riesgo de sesgo en un sistema de IA.",
+      "question": "Nombre tres medidas que reducen el riesgo de sesgo en un sistema de IA.",
       "points": 4,
       "sourceImage": 173,
       "answers": [
@@ -3674,7 +3674,7 @@
       "chapter": "F: Inteligencia Artificial",
       "topic": "Inteligencia Artificial",
       "questionType": 3,
-      "question": "¿Cuál es el término para la tendencia de una IA a estar de acuerdo y adular al usuario en exceso?",
+      "question": "¿Cuál es el término para la tendencia de una IA a dar la razón al usuario y halagarlo en exceso?",
       "points": 1,
       "sourceImage": 174,
       "answers": [
@@ -3695,7 +3695,7 @@
       "sourceImage": 175,
       "answers": [
         {
-          "text": "Las indicaciones sugestivas amplifican la conclusión deseada",
+          "text": "Las instrucciones (prompts) tendenciosas amplifican la conclusión deseada",
           "correct": true
         },
         {
@@ -3718,7 +3718,7 @@
       "chapter": "F: Inteligencia Artificial",
       "topic": "Inteligencia Artificial",
       "questionType": 3,
-      "question": "En el modelo automatización–asistencia–ampliación, ¿qué asigna la IA a una tarea?",
+      "question": "En el modelo automatización–asistencia–aumentación, ¿qué determina el tipo de IA adecuado para una tarea?",
       "points": 4,
       "sourceImage": 176,
       "answers": [

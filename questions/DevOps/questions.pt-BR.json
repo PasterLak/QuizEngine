@@ -35,7 +35,7 @@
       "sourceImage": 2,
       "answers": [
         {
-          "text": "Cultura | Automação | Lean | Medição | Compartilhamento (Culture | Automation | Lean | Measurement | Sharing)",
+          "text": "Cultura | Automação | Lean | Medição | Compartilhamento//Culture | Automation | Lean | Measurement | Sharing",
           "correct": true
         }
       ]
@@ -707,7 +707,7 @@
       "sourceImage": 33,
       "answers": [
         {
-          "text": "Rastreabilidade e responsabilização das alterações",
+          "text": "Rastreabilidade das alterações e responsabilização por elas",
           "correct": true
         },
         {
@@ -1775,7 +1775,7 @@
       "sourceImage": 81,
       "answers": [
         {
-          "text": "Software Bill of Materials (lista de materiais de software)",
+          "text": "Software Bill of Materials//Lista de materiais de software",
           "correct": true
         }
       ]

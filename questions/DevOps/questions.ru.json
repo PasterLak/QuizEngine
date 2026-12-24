@@ -487,7 +487,7 @@
       "sourceImage": 23,
       "answers": [
         {
-          "text": "Тестирование на основе данных//параметризация",
+          "text": "Тестирование, управляемое данными//параметризация",
           "correct": true
         }
       ]
@@ -1163,7 +1163,7 @@
       "sourceImage": 53,
       "answers": [
         {
-          "text": "Даёт обратную связь и метрики для оптимизации процессов",
+          "text": "Даёт обратную связь и метрики оптимизации процессов",
           "correct": true
         }
       ]
@@ -2350,7 +2350,7 @@
       "chapter": "H: Наблюдаемость и SRE (Site Reliability Engineering)",
       "topic": "Наблюдаемость и SRE (Site Reliability Engineering)",
       "questionType": 1,
-      "question": "Сколько простоя допускает SLO 99.9% за 30 дней?",
+      "question": "Сколько простоя допускает SLO 99,9 % за 30 дней?",
       "points": 1,
       "sourceImage": 108,
       "answers": [
@@ -2591,7 +2591,7 @@
       "sourceImage": 120,
       "answers": [
         {
-          "text": "На основе данных (Data-driven)",
+          "text": "Data-driven (на основе данных)",
           "correct": true
         }
       ]

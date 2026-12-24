@@ -217,7 +217,7 @@
       "sourceImage": 10,
       "answers": [
         {
-          "text": "Делегування всіх рішень керівником проєкту",
+          "text": "Делегування всіх рішень лідером проєкту",
           "correct": false
         },
         {
@@ -469,7 +469,7 @@
           "correct": false
         },
         {
-          "text": "Керівник проєкту",
+          "text": "Лідер проєкту",
           "correct": true
         }
       ]
@@ -563,7 +563,7 @@
       "section": "C2",
       "topic": "Управління ризиками",
       "questionType": 2,
-      "question": "Чим планування реагування на ризики в Agile-проєктах відрізняється від традиційних проєктів?",
+      "question": "Чим планування реагування на ризики в Agile-проєктах відрізняється від такого планування в традиційних проєктах?",
       "points": 2,
       "sourceImage": 27,
       "answers": [
@@ -1559,7 +1559,7 @@
       "sourceImage": 72,
       "answers": [
         {
-          "text": "Вона охоплює завершення всіх робіт за проєктом і фіксацію здобутих уроків",
+          "text": "Вона охоплює завершення всіх робіт за проєктом і фіксацію засвоєних уроків",
           "correct": false
         },
         {
@@ -1646,7 +1646,7 @@
       "section": "H1",
       "topic": "Фази agile-проєктів",
       "questionType": 3,
-      "question": "Які основні обов'язки керівника проєкту у фазі адаптації (adapting) agile-проєкту?",
+      "question": "Які основні обов'язки лідера проєкту у фазі адаптації (adapting) agile-проєкту?",
       "points": 6,
       "sourceImage": 76,
       "answers": [
@@ -1881,7 +1881,7 @@
       "section": "I9",
       "topic": "Feature-Driven Development (FDD)",
       "questionType": 1,
-      "question": "Яка відмінна риса розробки, керованої функціями (Feature-Driven Development, FDD)?",
+      "question": "Яка характерна риса розробки, керованої функціями (Feature-Driven Development, FDD)?",
       "points": 1,
       "sourceImage": 89,
       "answers": [

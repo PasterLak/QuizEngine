@@ -35,7 +35,7 @@
       "sourceImage": 2,
       "answers": [
         {
-          "text": "Culture | Automatisation | Lean | Mesure | Partage (Culture | Automation | Lean | Measurement | Sharing)",
+          "text": "Culture | Automatisation | Lean | Mesure | Partage//Culture | Automation | Lean | Measurement | Sharing",
           "correct": true
         }
       ]
@@ -1775,7 +1775,7 @@
       "sourceImage": 81,
       "answers": [
         {
-          "text": "Software Bill of Materials (nomenclature logicielle)",
+          "text": "Software Bill of Materials//Nomenclature logicielle",
           "correct": true
         }
       ]

@@ -2350,7 +2350,7 @@
       "chapter": "H: Спостережуваність і SRE (Site Reliability Engineering)",
       "topic": "Спостережуваність і SRE (Site Reliability Engineering)",
       "questionType": 1,
-      "question": "Скільки простою допускає SLO 99.9% за 30 днів?",
+      "question": "Скільки простою допускає SLO 99,9% за 30 днів?",
       "points": 1,
       "sourceImage": 108,
       "answers": [
@@ -2571,7 +2571,7 @@
           "correct": true
         },
         {
-          "text": "Петля зворотного зв'язку",
+          "text": "Цикл зворотного зв'язку",
           "correct": false
         },
         {
@@ -2607,7 +2607,7 @@
       "sourceImage": 121,
       "answers": [
         {
-          "text": "Петлі зворотного зв'язку",
+          "text": "Цикли зворотного зв'язку",
           "correct": true
         },
         {
@@ -2819,7 +2819,7 @@
           "correct": true
         },
         {
-          "text": "Кеш зберігає залежності між запусками пайплайну, щоб заощадити час",
+          "text": "Кеш зберігає залежності між запусками пайплайна, щоб заощадити час",
           "correct": true
         },
         {
@@ -2922,7 +2922,7 @@
       "chapter": "J: GitLab CI",
       "topic": "GitLab CI",
       "questionType": 1,
-      "question": "Що дає змогу ключове слово needs:?",
+      "question": "Що дає змогу зробити ключове слово needs:?",
       "points": 1,
       "sourceImage": 136,
       "answers": [

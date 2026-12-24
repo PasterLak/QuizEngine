@@ -12,7 +12,7 @@
       "id": "A1-01",
       "section": "A1",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Como o Padrão para Gerenciamento de Projetos caracteriza o gerenciamento de projetos?",
       "points": 1,
@@ -23,7 +23,7 @@
           "correct": true
         },
         {
-          "text": "Como uma disciplina puramente operacional limitada ao agendamento",
+          "text": "Como uma disciplina puramente operacional limitada à elaboração de cronogramas",
           "correct": false
         },
         {
@@ -36,7 +36,7 @@
       "id": "A1-02",
       "section": "A1",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "De acordo com o capítulo, o que as soluções baseadas em IA podem fazer quando usadas de forma responsável na gestão de projetos?",
       "points": 2,
@@ -64,7 +64,7 @@
       "id": "A1-03",
       "section": "A1",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Cite dois desafios globais mencionados que estão remodelando o cenário da gestão de projetos.",
       "points": 3,
@@ -80,9 +80,9 @@
       "id": "A1-04",
       "section": "A1",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Quais duas coisas a norma fornece que a tornam aplicável em diferentes indústrias e metodologias?",
+      "question": "Quais são as duas coisas que o Padrão oferece e que o tornam aplicável a diferentes setores e metodologias?",
       "points": 4,
       "sourceImage": 4,
       "answers": [
@@ -96,9 +96,9 @@
       "id": "A2-01",
       "section": "A2",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Defina um 'Projeto' conforme descrito nos termos chave da 8ª Edição do PMBOK.",
+      "question": "Defina um 'Projeto' conforme descrito nos termos-chave da 8ª Edição do PMBOK.",
       "points": 5,
       "sourceImage": 5,
       "answers": [
@@ -112,7 +112,7 @@
       "id": "A3-01",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Quais são as três características principais que distinguem projetos?",
       "points": 1,
@@ -136,7 +136,7 @@
       "id": "A3-02",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais das seguintes são razões para a conclusão de um projeto?",
       "points": 2,
@@ -164,9 +164,9 @@
       "id": "A3-03",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Qual termo descreve a produção contínua e repetitiva de produtos e serviços que transforma insumos em produtos?",
+      "question": "Qual termo descreve a produção contínua e repetitiva de produtos e serviços que transforma entradas em saídas?",
       "points": 1,
       "sourceImage": 8,
       "answers": [
@@ -180,7 +180,7 @@
       "id": "A3-04",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "O que é um portfólio?",
       "points": 1,
@@ -204,14 +204,14 @@
       "id": "A3-05",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais afirmações sobre programas estão corretas?",
       "points": 2,
       "sourceImage": 10,
       "answers": [
         {
-          "text": "Programas agrupam projetos relacionados gerenciados de forma coordenada para benefícios indisponíveis individualmente",
+          "text": "Programas agrupam projetos relacionados gerenciados de forma coordenada para obter benefícios que não estariam disponíveis individualmente",
           "correct": true
         },
         {
@@ -232,7 +232,7 @@
       "id": "A3-06",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "O que a governança organizacional oferece para atingir metas estratégicas e operacionais?",
       "points": 4,
@@ -248,7 +248,7 @@
       "id": "A3-07",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Como os projetos impulsionam a mudança organizacional?",
       "points": 1,
@@ -272,7 +272,7 @@
       "id": "A3-08",
       "section": "A3",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Por que as equipes de operações devem ser envolvidas cedo no planejamento do projeto?",
       "points": 5,
@@ -288,9 +288,9 @@
       "id": "A4-01",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Como o valor comercial é definido no contexto da entrega de valor?",
+      "question": "Como o valor de negócio é definido no contexto da entrega de valor?",
       "points": 4,
       "sourceImage": 14,
       "answers": [
@@ -304,7 +304,7 @@
       "id": "A4-02",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "No sistema de entrega de valor, o que serve como estrutura central que liga a estratégia à execução?",
       "points": 1,
@@ -328,7 +328,7 @@
       "id": "A4-03",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dos seguintes são exemplos de elementos tangíveis de valor para o negócio?",
       "points": 2,
@@ -356,7 +356,7 @@
       "id": "A4-04",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais duas dimensões são necessárias para avaliar o sucesso do projeto?",
       "points": 2,
@@ -384,7 +384,7 @@
       "id": "A4-05",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual termo descreve as consequências negativas ou perdas que os resultados podem gerar?",
       "points": 1,
@@ -408,7 +408,7 @@
       "id": "A4-06",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Por que a Ópera de Sydney é considerada um fracasso em gerenciamento de projetos apesar do seu sucesso?",
       "points": 6,
@@ -424,9 +424,9 @@
       "id": "A4-07",
       "section": "A4",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
-      "question": "Quais das seguintes formas os projetos atendem ou superam os limiares de valor esperados?",
+      "question": "De quais das seguintes formas os projetos atingem ou superam os limiares de valor esperados?",
       "points": 2,
       "sourceImage": 20,
       "answers": [
@@ -452,7 +452,7 @@
       "id": "A5-01",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Quais são as duas principais categorias de influência do ambiente do projeto?",
       "points": 1,
@@ -476,7 +476,7 @@
       "id": "A5-02",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dos seguintes são classificados como EEFs organizacionais internos?",
       "points": 2,
@@ -504,7 +504,7 @@
       "id": "A5-03",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dos seguintes são considerados Fatores Ambientais da Empresa (EEFs) externos à organização?",
       "points": 2,
@@ -532,7 +532,7 @@
       "id": "A5-04",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "De onde se originam os Ativos de Processos Organizacionais (OPAs)?",
       "points": 1,
@@ -556,7 +556,7 @@
       "id": "A5-05",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Quem normalmente estabelece os Ativos de Processos Organizacionais fora do projeto?",
       "points": 2,
@@ -572,7 +572,7 @@
       "id": "A5-06",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dos seguintes são exemplos de Ativos de Processos Organizacionais?",
       "points": 2,
@@ -600,7 +600,7 @@
       "id": "A5-07",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Em uma estrutura funcional (centralizada), onde a autoridade normalmente reside?",
       "points": 1,
@@ -624,7 +624,7 @@
       "id": "A5-08",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais estruturas organizacionais conferem ao gerente de projeto autoridade alta ou quase total?",
       "points": 2,
@@ -652,7 +652,7 @@
       "id": "A5-09",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual estrutura permite a tomada de decisão mais rápida, mas pode carecer de expertise especializada?",
       "points": 1,
@@ -676,7 +676,7 @@
       "id": "A5-10",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Em uma estrutura matricial fraca, qual é o nível de autoridade do gerente de projeto?",
       "points": 1,
@@ -692,7 +692,7 @@
       "id": "A5-11",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais variáveis influenciam significativamente a seleção da estrutura organizacional ideal?",
       "points": 2,
@@ -720,7 +720,7 @@
       "id": "A5-12",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual tipo de estrutura é cada vez mais comum com o trabalho remoto e equipes globais?",
       "points": 1,
@@ -744,7 +744,7 @@
       "id": "A5-13",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Cite uma habilidade que gerentes de projeto em estruturas funcionais ou matriciais fracas devem desenvolver.",
       "points": 2,
@@ -760,7 +760,7 @@
       "id": "A5-14",
       "section": "A5",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "De acordo com o texto, existe uma única melhor estrutura organizacional para todas as organizações?",
       "points": 3,
@@ -776,14 +776,14 @@
       "id": "A6-01",
       "section": "A6",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Quais são as quatro fases do ciclo de vida do produto, da introdução à aposentadoria?",
+      "question": "Quais são as quatro fases do ciclo de vida do produto, da introdução à retirada?",
       "points": 4,
       "sourceImage": 35,
       "answers": [
         {
-          "text": "Introdução, crescimento, maturidade e aposentadoria.",
+          "text": "Introdução, crescimento, maturidade e retirada.",
           "correct": true
         }
       ]
@@ -792,14 +792,14 @@
       "id": "A6-02",
       "section": "A6",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais afirmações descrevem com precisão os papéis que fazem a ponte entre a gestão de projetos e a gestão de produtos?",
       "points": 2,
       "sourceImage": 36,
       "answers": [
         {
-          "text": "Os product owners mantêm e priorizam os backlogs de produto para a entrega de funcionalidades valiosas.",
+          "text": "Os product owners mantêm e priorizam os backlogs de produto para a entrega de funcionalidades valiosas",
           "correct": true
         },
         {
@@ -820,7 +820,7 @@
       "id": "A6-03",
       "section": "A6",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "O que a gestão de produto fornece principalmente para um produto?",
       "points": 1,
@@ -844,9 +844,9 @@
       "id": "A7-01",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
-      "question": "De acordo com o capítulo, o que as funções impulsionam na entrega do projeto, em vez de títulos rígidos?",
+      "question": "De acordo com o capítulo, o que determina as funções na entrega do projeto, em vez de cargos rígidos?",
       "points": 1,
       "sourceImage": 38,
       "answers": [
@@ -868,7 +868,7 @@
       "id": "A7-02",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dos seguintes são exemplos de papéis que desempenham a função de 'Supervisão e Coordenação'?",
       "points": 2,
@@ -896,9 +896,9 @@
       "id": "A7-03",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Quantas funções devem ser desempenhadas efetivamente em conjunto para projetos bem-sucedidos?",
+      "question": "Quantas funções devem ser desempenhadas de forma eficaz em conjunto para projetos bem-sucedidos?",
       "points": 1,
       "sourceImage": 40,
       "answers": [
@@ -912,7 +912,7 @@
       "id": "A7-04",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual abordagem de coordenação envolve os membros da equipe se auto-organizando, como nas abordagens ágeis?",
       "points": 1,
@@ -936,7 +936,7 @@
       "id": "A7-05",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais papéis fornecem liderança decisória fora da autoridade e poder da equipe de gerenciamento do projeto?",
       "points": 2,
@@ -947,7 +947,7 @@
           "correct": true
         },
         {
-          "text": "O cliente ou proprietário do produto",
+          "text": "O cliente ou o product owner",
           "correct": true
         },
         {
@@ -964,7 +964,7 @@
       "id": "A7-06",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Quem é designado pela organização executora para liderar a equipe responsável por alcançar os objetivos do projeto?",
       "points": 2,
@@ -980,7 +980,7 @@
       "id": "A7-07",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "A função 'Fornecer Recursos' assegura e aloca qual dos seguintes?",
       "points": 1,
@@ -1004,7 +1004,7 @@
       "id": "A7-08",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais competências os membros da equipe de gerenciamento de projetos devem possuir, segundo o capítulo?",
       "points": 2,
@@ -1032,9 +1032,9 @@
       "id": "A7-09",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Nomeie dois objetivos de engajar em diálogo contínuo com usuários finais e partes interessadas.",
+      "question": "Nomeie dois objetivos de engajar-se em um diálogo contínuo com usuários finais e partes interessadas.",
       "points": 4,
       "sourceImage": 46,
       "answers": [
@@ -1048,9 +1048,9 @@
       "id": "A7-10",
       "section": "A7",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "O que a função 'Aplicar Expertise' contribui para um projeto?",
+      "question": "Com o que a função 'Aplicar Expertise' contribui para um projeto?",
       "points": 5,
       "sourceImage": 47,
       "answers": [
@@ -1064,7 +1064,7 @@
       "id": "A8-01",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Quantos princípios de gerenciamento de projetos a 8ª Edição do PMBOK define?",
       "points": 1,
@@ -1088,7 +1088,7 @@
       "id": "A8-02",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Os princípios da 8ª Edição do PMBOK foram refinados a partir de quantos princípios nas edições anteriores?",
       "points": 1,
@@ -1112,26 +1112,26 @@
       "id": "A8-03",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "De acordo com o capítulo, quais três dimensões integradas compõem a mentalidade de gerenciamento de projetos?",
       "points": 2,
       "sourceImage": 50,
       "answers": [
         {
-          "text": "Proativo",
+          "text": "Proativa",
           "correct": true
         },
         {
-          "text": "Orientado a valor",
+          "text": "Orientada a valor",
           "correct": true
         },
         {
-          "text": "Hierárquico",
+          "text": "Hierárquica",
           "correct": false
         },
         {
-          "text": "Prescritivo",
+          "text": "Prescritiva",
           "correct": false
         }
       ]
@@ -1140,7 +1140,7 @@
       "id": "A8-04",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Qual termo é às vezes usado para descrever a mentalidade de gerenciamento de projetos fundamental para executar a estratégia e impulsionar a mudança?",
       "points": 1,
@@ -1156,7 +1156,7 @@
       "id": "A8-05",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dois princípios a dimensão da mentalidade proativa integra?",
       "points": 2,
@@ -1184,22 +1184,22 @@
       "id": "A8-06",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual dimensão foca na responsabilidade do líder e no desenvolvimento da cultura de equipe de alto desempenho?",
       "points": 1,
       "sourceImage": 53,
       "answers": [
         {
-          "text": "Proativo",
+          "text": "Proativa",
           "correct": false
         },
         {
-          "text": "Propriedade",
+          "text": "Senso de propriedade",
           "correct": true
         },
         {
-          "text": "Orientado a valor",
+          "text": "Orientada a valor",
           "correct": false
         }
       ]
@@ -1208,9 +1208,9 @@
       "id": "A8-07",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
-      "question": "Quais dois princípios a dimensão orientada por valor incorpora?",
+      "question": "Quais dois princípios a dimensão orientada a valor incorpora?",
       "points": 2,
       "sourceImage": 54,
       "answers": [
@@ -1236,9 +1236,9 @@
       "id": "A8-08",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
-      "question": "Quais três elementos compõem a 'tripla linha de resultado' mencionada na dimensão orientada por valor?",
+      "question": "Quais três elementos compõem a 'triple bottom line' mencionada na dimensão orientada a valor?",
       "points": 3,
       "sourceImage": 55,
       "answers": [
@@ -1252,7 +1252,7 @@
       "id": "A8-09",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "De acordo com o princípio Foco no Valor, qual é o indicador final de sucesso e o motor do projeto?",
       "points": 1,
@@ -1276,7 +1276,7 @@
       "id": "A8-10",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Como o valor pode ser expresso segundo o princípio Foco no Valor?",
       "points": 2,
@@ -1287,7 +1287,7 @@
           "correct": true
         },
         {
-          "text": "Qualitativamente por meio de depoimentos ou benefícios sociais",
+          "text": "Qualitativamente por meio de depoimentos ou benefícios para a sociedade",
           "correct": true
         },
         {
@@ -1304,14 +1304,14 @@
       "id": "A8-11",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Complete o princípio da qualidade: 'Incorpore a qualidade, não a ______.'",
       "points": 1,
       "sourceImage": 58,
       "answers": [
         {
-          "text": "inspecionar",
+          "text": "inspecione",
           "correct": true
         }
       ]
@@ -1320,9 +1320,9 @@
       "id": "A8-12",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
-      "question": "Quais dois são características-chave de um líder responsável?",
+      "question": "Quais são duas características-chave de um líder responsável?",
       "points": 2,
       "sourceImage": 59,
       "answers": [
@@ -1348,7 +1348,7 @@
       "id": "A8-13",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "O princípio Integrar Sustentabilidade envolve atender às necessidades atuais sem comprometer a capacidade de qual grupo de atender às suas próprias necessidades?",
       "points": 1,
@@ -1372,9 +1372,9 @@
       "id": "A8-14",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
-      "question": "Quais dois são pilares da Triple Bottom Line para sustentabilidade?",
+      "question": "Quais são dois pilares da Triple Bottom Line da sustentabilidade?",
       "points": 2,
       "sourceImage": 61,
       "answers": [
@@ -1400,7 +1400,7 @@
       "id": "A8-15",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Em qual nível os princípios de sustentabilidade envolvem atividades diárias como seleção de materiais e gestão de resíduos?",
       "points": 1,
@@ -1424,7 +1424,7 @@
       "id": "A8-16",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Em qual fase do projeto os objetivos de sustentabilidade devem ser incluídos no termo de abertura do projeto e no business case?",
       "points": 1,
@@ -1440,7 +1440,7 @@
       "id": "A8-17",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais dois riscos do projeto surgem quando a sustentabilidade não é adequadamente integrada?",
       "points": 2,
@@ -1468,7 +1468,7 @@
       "id": "A8-18",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Quantos domínios de desempenho em gerenciamento de projetos o princípio Integrar Sustentabilidade impacta?",
       "points": 1,
@@ -1492,7 +1492,7 @@
       "id": "A8-19",
       "section": "A8",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Nomeie duas das cinco áreas envolvidas na construção de uma cultura empoderada.",
       "points": 2,
@@ -1508,14 +1508,14 @@
       "id": "A9-01",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "O que é um ciclo de vida de projeto?",
       "points": 4,
       "sourceImage": 67,
       "answers": [
         {
-          "text": "Uma série de fases que representam a evolução de um projeto desde a introdução até a aposentadoria ou encerramento.",
+          "text": "Uma série de fases que representam a evolução de um projeto desde a introdução até a retirada ou o encerramento.",
           "correct": true
         }
       ]
@@ -1524,7 +1524,7 @@
       "id": "A9-02",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "O que ocorre nas fronteiras das fases para revisar o progresso e tomar decisões de seguir/não seguir?",
       "points": 1,
@@ -1548,7 +1548,7 @@
       "id": "A9-03",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais são características das abordagens preditivas (orientadas a plano)?",
       "points": 2,
@@ -1576,7 +1576,7 @@
       "id": "A9-04",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual abordagem de desenvolvimento é mais adequada para requisitos incertos ou mutáveis?",
       "points": 1,
@@ -1600,7 +1600,7 @@
       "id": "A9-05",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais afirmações sobre abordagens híbridas estão corretas?",
       "points": 2,
@@ -1615,11 +1615,11 @@
           "correct": true
         },
         {
-          "text": "Eles devem usar apenas iterações ágeis ao longo de todo o processo",
+          "text": "Elas devem usar apenas iterações ágeis ao longo de todo o processo",
           "correct": false
         },
         {
-          "text": "Eles eliminam completamente a necessidade de portões de fase",
+          "text": "Elas eliminam completamente a necessidade de portões de fase",
           "correct": false
         }
       ]
@@ -1628,7 +1628,7 @@
       "id": "A9-06",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Nomeie as três principais abordagens de desenvolvimento.",
       "points": 3,
@@ -1644,7 +1644,7 @@
       "id": "A9-07",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "De acordo com o texto, quando o risco e a incerteza geralmente são mais altos?",
       "points": 1,
@@ -1668,7 +1668,7 @@
       "id": "A9-08",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais são os possíveis resultados de uma revisão de portão de fase?",
       "points": 2,
@@ -1696,9 +1696,9 @@
       "id": "A9-09",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
-      "question": "Qual método de agendamento baseado em fluxo é mencionado como usado em algumas abordagens adaptativas?",
+      "question": "Qual método de elaboração de cronograma baseado em fluxo é mencionado como usado em algumas abordagens adaptativas?",
       "points": 1,
       "sourceImage": 75,
       "answers": [
@@ -1720,7 +1720,7 @@
       "id": "A9-10",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "O que distingue um método de um conjunto de ferramentas em contextos ágeis?",
       "points": 6,
@@ -1736,7 +1736,7 @@
       "id": "A9-11",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais fatores sugerem que uma abordagem preditiva pode ser a ideal?",
       "points": 2,
@@ -1764,7 +1764,7 @@
       "id": "A9-12",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "No exemplo do edifício inteligente, como é tratada a construção da estrutura do edifício?",
       "points": 1,
@@ -1788,7 +1788,7 @@
       "id": "A9-13",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Em abordagens adaptativas, como a influência das partes interessadas no escopo muda ao longo do projeto?",
       "points": 5,
@@ -1804,7 +1804,7 @@
       "id": "A9-14",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Quantos níveis de abordagens híbridas o kit de ferramentas PMI Disciplined Agile descreve?",
       "points": 1,
@@ -1828,7 +1828,7 @@
       "id": "A9-15",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais são as cadências de entrega reconhecidas mencionadas no texto?",
       "points": 2,
@@ -1856,7 +1856,7 @@
       "id": "A9-16",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual tamanho de equipe alguns frameworks adaptativos recomendam?",
       "points": 1,
@@ -1880,7 +1880,7 @@
       "id": "A9-17",
       "section": "A9",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "Por que nenhuma abordagem de desenvolvimento única é considerada universalmente superior?",
       "points": 7,
@@ -1896,7 +1896,7 @@
       "id": "A10-01",
       "section": "A10",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Quantas Áreas de Foco do Gerenciamento de Projetos a 8ª Edição do PMBOK apresenta?",
       "points": 1,
@@ -1920,7 +1920,7 @@
       "id": "A10-02",
       "section": "A10",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 2,
       "question": "Quais das seguintes são atividades-chave da área de foco Iniciação?",
       "points": 2,
@@ -1948,7 +1948,7 @@
       "id": "A10-03",
       "section": "A10",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 1,
       "question": "Qual área de foco inclui a obtenção da aceitação formal dos entregáveis e o arquivamento das informações do projeto?",
       "points": 1,
@@ -1972,7 +1972,7 @@
       "id": "A10-04",
       "section": "A10",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "O que são documentos de negócios em relação a um projeto?",
       "points": 4,
@@ -1988,7 +1988,7 @@
       "id": "A11-01",
       "section": "A11",
       "chapter": "A: O Padrão para Gestão de Projetos",
-      "topic": "O Padrão para Gestão de Projetos",
+      "topic": "O Padrão para Gerenciamento de Projetos",
       "questionType": 3,
       "question": "De acordo com o capítulo, quais dois aspectos devem ser avaliados para determinar o sucesso do projeto?",
       "points": 4,
@@ -2107,11 +2107,11 @@
           "correct": true
         },
         {
-          "text": "Modelo de autogestão, mais comum em projetos adaptativos",
+          "text": "Modelo de autogovernança, mais comum em projetos adaptativos",
           "correct": true
         },
         {
-          "text": "Modelo híbrido de escalonamento, usado apenas em indústrias reguladas",
+          "text": "Modelo híbrido de escalonamento, usado apenas em setores regulados",
           "correct": false
         },
         {
@@ -2154,7 +2154,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 1,
-      "question": "O que distingue indicadores antecedentes de indicadores retardados?",
+      "question": "O que distingue indicadores antecedentes de indicadores consequentes?",
       "points": 1,
       "sourceImage": 95,
       "answers": [
@@ -2178,7 +2178,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 3,
-      "question": "Qual é o objetivo fundamental de qualquer projeto que a governança existe para proteger?",
+      "question": "Qual é o objetivo fundamental de qualquer projeto que a governança tem a função de proteger?",
       "points": 3,
       "sourceImage": 96,
       "answers": [
@@ -2235,7 +2235,7 @@
           "correct": true
         },
         {
-          "text": "O caso de negócio, o backlog e o plano de qualidade",
+          "text": "O business case, o backlog e o plano de qualidade",
           "correct": false
         },
         {
@@ -2263,7 +2263,7 @@
           "correct": true
         },
         {
-          "text": "A qualidade é melhor inspecionada nos entregáveis após a conclusão do que incorporada desde o início",
+          "text": "É melhor inspecionar a qualidade nos entregáveis após a conclusão do que incorporá-la desde o início",
           "correct": false
         },
         {
@@ -2307,7 +2307,7 @@
       "sourceImage": 102,
       "answers": [
         {
-          "text": "Alinhamento — uma compreensão crível e mantida do tempo que as partes interessadas podem usar.",
+          "text": "Alinhamento — uma compreensão crível e atualizada dos prazos, com base na qual as partes interessadas podem agir.",
           "correct": true
         }
       ]
@@ -2422,7 +2422,7 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 3,
-      "question": "Nomeie o princípio de agendamento enxuto que limita filas iniciando o trabalho somente quando há capacidade.",
+      "question": "Nomeie o princípio enxuto (lean) de elaboração de cronograma que limita filas iniciando o trabalho somente quando há capacidade.",
       "points": 2,
       "sourceImage": 107,
       "answers": [
@@ -2438,12 +2438,12 @@
       "chapter": "B: Domínios de Desempenho da Gestão de Projetos",
       "topic": "Domínios de Desempenho da Gestão de Projetos",
       "questionType": 1,
-      "question": "Segundo o texto, como a alta confiança das partes interessadas afeta o agendamento?",
+      "question": "Segundo o texto, como a alta confiança das partes interessadas afeta a elaboração do cronograma?",
       "points": 1,
       "sourceImage": 108,
       "answers": [
         {
-          "text": "Ela possibilita um agendamento mais flexível",
+          "text": "Ela possibilita um cronograma mais flexível",
           "correct": true
         },
         {
@@ -2487,7 +2487,7 @@
           "correct": false
         },
         {
-          "text": "Reservas de gestão",
+          "text": "Reservas gerenciais",
           "correct": true
         },
         {
@@ -2511,7 +2511,7 @@
           "correct": true
         },
         {
-          "text": "Reservas de gestão tratam de trabalho imprevisto",
+          "text": "Reservas gerenciais tratam de trabalho imprevisto",
           "correct": true
         },
         {
@@ -2611,7 +2611,7 @@
           "correct": true
         },
         {
-          "text": "A aquisição é tratada como um domínio próprio",
+          "text": "As aquisições são tratadas como um domínio próprio",
           "correct": false
         },
         {
@@ -2647,7 +2647,7 @@
       "sourceImage": 117,
       "answers": [
         {
-          "text": "Monitorar e Controlar o Recurso",
+          "text": "Monitorar e Controlar os Recursos",
           "correct": true
         },
         {
@@ -2723,7 +2723,7 @@
           "correct": true
         },
         {
-          "text": "Ambos focam exclusivamente na proteção de ativos físicos em vez de pessoas",
+          "text": "Ambos focam exclusivamente na obtenção de ativos físicos em vez de pessoas",
           "correct": false
         }
       ]
@@ -2844,9 +2844,9 @@
       "id": "C1-01",
       "section": "C1",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
-      "question": "O que é customização em gerenciamento de projetos?",
+      "question": "O que é adaptação (tailoring) em gerenciamento de projetos?",
       "points": 6,
       "sourceImage": 126,
       "answers": [
@@ -2860,14 +2860,14 @@
       "id": "C2-01",
       "section": "C2",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
-      "question": "O que o apetite por risco de uma organização ilustra sobre a customização, e como um apetite por risco baixo afeta os processos?",
+      "question": "O que o apetite por risco de uma organização ilustra sobre a adaptação, e como um apetite por risco baixo afeta os processos?",
       "points": 4,
       "sourceImage": 127,
       "answers": [
         {
-          "text": "Ele impulsiona a customização; um apetite por risco baixo impõe processos estruturados e supervisão para minimizar a incerteza.",
+          "text": "Ele impulsiona a adaptação; um apetite por risco baixo impõe processos estruturados e supervisão para minimizar a incerteza.",
           "correct": true
         }
       ]
@@ -2876,7 +2876,7 @@
       "id": "C3-01",
       "section": "C3",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
       "question": "Por que a adaptação é justificada em vez de aplicar um modelo fixo a todos os projetos?",
       "points": 4,
@@ -2892,18 +2892,18 @@
       "id": "C4-01",
       "section": "C4",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 1,
       "question": "Qual termo descreve um projeto que combina uma abordagem preditiva para uma parte e uma abordagem adaptativa para outra?",
       "points": 1,
       "sourceImage": 129,
       "answers": [
         {
-          "text": "Abordagem híbrida (Hybrid approach)",
+          "text": "Abordagem híbrida",
           "correct": true
         },
         {
-          "text": "Abordagem híbrida (Blended approach)",
+          "text": "Abordagem mista",
           "correct": false
         },
         {
@@ -2916,9 +2916,9 @@
       "id": "C4-02",
       "section": "C4",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 2,
-      "question": "Quais dos seguintes estão entre os cinco movimentos básicos do ajuste de processo?",
+      "question": "Quais dos seguintes estão entre os cinco movimentos básicos da adaptação de processos?",
       "points": 2,
       "sourceImage": 130,
       "answers": [
@@ -2944,9 +2944,9 @@
       "id": "C4-03",
       "section": "C4",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
-      "question": "Nomeie as três considerações abordadas ao ajustar o envolvimento das pessoas envolvidas.",
+      "question": "Nomeie as três considerações abordadas ao adaptar o envolvimento das pessoas envolvidas.",
       "points": 3,
       "sourceImage": 131,
       "answers": [
@@ -2960,7 +2960,7 @@
       "id": "C5-01",
       "section": "C5",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 1,
       "question": "Quais são as quatro etapas do processo de adaptação na ordem correta?",
       "points": 1,
@@ -2984,7 +2984,7 @@
       "id": "C5-02",
       "section": "C5",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 2,
       "question": "Quais afirmações sobre o filtro de adequação estão corretas?",
       "points": 2,
@@ -3012,7 +3012,7 @@
       "id": "C5-03",
       "section": "C5",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
       "question": "Nomeie os três atributos-chave que orientam a adaptação para o projeto.",
       "points": 3,
@@ -3028,7 +3028,7 @@
       "id": "C6-01",
       "section": "C6",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
       "question": "Quantos princípios orientam os profissionais enquanto adaptam os domínios de desempenho?",
       "points": 1,
@@ -3044,7 +3044,7 @@
       "id": "C7-01",
       "section": "C7",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
       "question": "Quais revisões periódicas ajudam uma equipe a avaliar se sua abordagem atual está funcionando e onde uma adaptação adicional seria útil?",
       "points": 3,
@@ -3060,7 +3060,7 @@
       "id": "C8-01",
       "section": "C8",
       "chapter": "C: Customização",
-      "topic": "Customização",
+      "topic": "Adaptação",
       "questionType": 3,
       "question": "Quais são as quatro etapas do processo de adaptação?",
       "points": 4,
@@ -3190,7 +3190,7 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "Qual é a principal diferença entre um registro e um cadastro nos documentos do projeto?",
+      "question": "Qual é a principal diferença entre um registro (log) e um cadastro (register) nos documentos do projeto?",
       "points": 4,
       "sourceImage": 145,
       "answers": [
@@ -3222,7 +3222,7 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "Quais são as três disposições possíveis registradas no registro de mudanças após uma solicitação de mudança ser processada pelo controle de mudanças?",
+      "question": "Quais são os três resultados possíveis anotados no registro de mudanças depois que uma solicitação de mudança é processada pelo controle de mudanças?",
       "points": 3,
       "sourceImage": 147,
       "answers": [
@@ -3270,12 +3270,12 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "Qual é a principal diferença entre EAFs e APAs como contexto permanente de um projeto?",
+      "question": "Qual é a principal diferença entre EEFs e OPAs como contexto permanente de um projeto?",
       "points": 5,
       "sourceImage": 150,
       "answers": [
         {
-          "text": "EAFs são condições dentro das quais a equipe deve trabalhar; APAs são ativos organizacionais que a equipe pode utilizar.",
+          "text": "Os EEFs são condições dentro das quais a equipe deve trabalhar; os OPAs são ativos organizacionais que a equipe pode utilizar.",
           "correct": true
         }
       ]
@@ -3286,7 +3286,7 @@
       "chapter": "D: Entradas e Saídas",
       "topic": "Entradas e Saídas",
       "questionType": 3,
-      "question": "O que representa cada saída de \"... atualizações\"?",
+      "question": "O que representa cada saída do tipo \"Atualizações de ...\"?",
       "points": 3,
       "sourceImage": 151,
       "answers": [
@@ -3350,7 +3350,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "Qual técnica de estimativa decompõe o trabalho em nível detalhado e agrega as estimativas na EAP?",
+      "question": "Qual técnica de estimativa decompõe o trabalho em nível detalhado e agrega as estimativas nos níveis superiores da EAP?",
       "points": 2,
       "sourceImage": 155,
       "answers": [
@@ -3414,7 +3414,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "Declare a equação para Variância de Custo (CV) usando valor agregado e custo real.",
+      "question": "Escreva a equação da Variação de Custo (CV) usando valor agregado e custo real.",
       "points": 2,
       "sourceImage": 159,
       "answers": [
@@ -3542,7 +3542,7 @@
       "chapter": "E: Ferramentas e Técnicas",
       "topic": "Ferramentas e Técnicas",
       "questionType": 3,
-      "question": "No framework ITTO, o que é definido como uma ferramenta ou técnica, aplicada às entradas para produzir saídas?",
+      "question": "No framework ITTO, como se define uma ferramenta ou técnica, aplicada às entradas para produzir saídas?",
       "points": 1,
       "sourceImage": 167,
       "answers": [
@@ -3563,7 +3563,7 @@
       "sourceImage": 168,
       "answers": [
         {
-          "text": "Como um tema distinto que reúne o fio da IA.",
+          "text": "Como um tema distinto que reúne os diversos aspectos da IA.",
           "correct": true
         }
       ]
@@ -3587,7 +3587,7 @@
           "correct": false
         },
         {
-          "text": "Aumento",
+          "text": "Ampliação",
           "correct": false
         }
       ]
@@ -3647,7 +3647,7 @@
       "sourceImage": 172,
       "answers": [
         {
-          "text": "Casos de uso de aumento.",
+          "text": "Casos de uso de ampliação.",
           "correct": true
         }
       ]
@@ -3674,7 +3674,7 @@
       "chapter": "F: Inteligência Artificial",
       "topic": "Inteligência Artificial",
       "questionType": 3,
-      "question": "Qual é o termo para a tendência da IA de concordar e bajular o usuário em excesso?",
+      "question": "Qual é o termo para a tendência da IA de concordar com o usuário e elogiá-lo em excesso?",
       "points": 1,
       "sourceImage": 174,
       "answers": [
@@ -3695,7 +3695,7 @@
       "sourceImage": 175,
       "answers": [
         {
-          "text": "Prompts direcionados amplificam a conclusão desejada",
+          "text": "Prompts tendenciosos amplificam a conclusão desejada",
           "correct": true
         },
         {
@@ -3703,7 +3703,7 @@
           "correct": true
         },
         {
-          "text": "A ferramenta se recusa a responder qualquer pergunta",
+          "text": "A ferramenta se recusa a responder a qualquer pergunta",
           "correct": false
         },
         {
@@ -3723,7 +3723,7 @@
       "sourceImage": 176,
       "answers": [
         {
-          "text": "Sua complexidade e a supervisão humana que ela necessita.",
+          "text": "Sua complexidade e a supervisão humana de que ela necessita.",
           "correct": true
         }
       ]
