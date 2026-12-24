@@ -27,6 +27,8 @@ export const storage = {
     saveProgress(extra = {}) {
         const subject = document.getElementById('subject-select').value;
         if (!subject || store.filteredQuestions.length === 0) return;
+        // A finished quiz has nothing left to resume.
+        if (store.currentQuestionIndex >= store.filteredQuestions.length) return;
         
         const progress = {
             subject,

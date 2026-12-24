@@ -28,10 +28,11 @@ function renderTextFeedback(q) {
             <span class="override-hint">Self-check: Click to override if auto-grading is wrong</span>
         </div>
         <div>Similarity: <strong>${sim.toFixed(1)}%</strong></div><br>
-        <div><u>The correct answer is:</u><br>${correctAnswer}</div>
+        <div><u>The correct answer is:</u><br><span id="correct-answer-text"></span></div>
     `;
     
     resultArea.innerHTML = html;
+    document.getElementById('correct-answer-text').textContent = correctAnswer;
     
     const overrideBtn = document.getElementById('override-correctness-btn');
     overrideBtn.addEventListener('click', () => {
@@ -41,6 +42,7 @@ function renderTextFeedback(q) {
         const isNowCorrect = !wasCorrect;
         
         store.answeredQuestions[q.id].isCorrect = isNowCorrect;
+        store.answeredQuestions[q.id].earnedPoints = store.examMode && isNowCorrect ? getQuestionPoints(q) : 0;
         
         if (isNowCorrect) {
             store.correctCount++;
@@ -373,6 +375,7 @@ export function submitAnswer() {
     const subjectSelect = document.getElementById('subject-select');
     const subject = subjectSelect.value;
     let isCorrect = false;
+    let earnedPoints = 0;
 
     if (store.currentQuestionType === 1) {
         const selected = document.querySelector('input[name="quiz-option"]:checked');
@@ -407,7 +410,7 @@ export function submitAnswer() {
         isCorrect = selected.length === correctAnswers.length && selected.every(val => correctAnswers.includes(val));
     } else {
         const textAnswerEl = document.getElementById('text-answer');
-        const textVal = textAnswerEl.value;
+        const textVal = textAnswerEl.value.trim();
         const correctAnswer = q.answers[0].text;
         const sim = calculateSimilarity(textVal, correctAnswer);
         
@@ -417,7 +420,7 @@ export function submitAnswer() {
     if (isCorrect) {
         store.correctCount++;
         if (store.examMode) {
-            store.examEarnedPoints += getQuestionPoints(q);
+            earnedPoints = getQuestionPoints(q);
         }
         if (store.incorrectIdsBySubject[subject]) {
             store.incorrectIdsBySubject[subject] = store.incorrectIdsBySubject[subject].filter(id => id !== q.id);
@@ -430,10 +433,7 @@ export function submitAnswer() {
             const correctAnswers = q.answers.filter(a => a.correct).map(a => a.text);
             const correctSelected = selected.filter(val => correctAnswers.includes(val)).length;
             const incorrectSelected = selected.filter(val => !correctAnswers.includes(val)).length;
-            const earned = Math.min(getQuestionPoints(q), Math.max(0, correctSelected - incorrectSelected));
-            if (earned > 0) {
-                store.examEarnedPoints += earned;
-            }
+            earnedPoints = Math.min(getQuestionPoints(q), Math.max(0, correctSelected - incorrectSelected));
         }
 
         store.incorrectCount++;
@@ -449,12 +449,15 @@ export function submitAnswer() {
         }
     }
 
+    store.examEarnedPoints += earnedPoints;
+
     const selectedValues = store.currentQuestionType === 3
         ? document.getElementById('text-answer').value.trim()
         : Array.from(document.querySelectorAll('input[name="quiz-option"]:checked')).map(el => el.value);
 
     store.answeredQuestions[q.id] = {
         isCorrect,
+        earnedPoints,
         selected: selectedValues
     };
 
@@ -478,6 +481,27 @@ export function submitAnswer() {
     if (textAnswer) textAnswer.disabled = true;
 
     storage.saveProgress({ pendingAdvance: true });
+}
+
+// Takes back a given answer, so the question can be answered again.
+export function undoAnswer(q) {
+    const answer = store.answeredQuestions[q.id];
+    if (!answer) return;
+
+    if (answer.isCorrect) {
+        store.correctCount = Math.max(0, store.correctCount - 1);
+    } else {
+        store.incorrectCount = Math.max(0, store.incorrectCount - 1);
+        store.incorrectQuestions = store.incorrectQuestions.filter(iq => iq.id !== q.id);
+
+        const subject = document.getElementById('subject-select').value;
+        if (store.incorrectIdsBySubject[subject]) {
+            store.incorrectIdsBySubject[subject] = store.incorrectIdsBySubject[subject].filter(id => id !== q.id);
+            storage.saveIncorrect();
+        }
+    }
+    store.examEarnedPoints = Math.max(0, store.examEarnedPoints - (answer.earnedPoints || 0));
+    delete store.answeredQuestions[q.id];
 }
 
 export function startQuizFlow() {
@@ -569,7 +593,11 @@ export function startRepeatIncorrectFlow() {
     
     store.examMode = false;
     const examModeCb = document.getElementById('exam-mode');
-    examModeCb.checked = false;
+    if (examModeCb.checked) {
+        examModeCb.checked = false;
+        // Let the menu leave exam mode too (info box, disabled controls, button text).
+        examModeCb.dispatchEvent(new Event('change'));
+    }
     
     const shuffleQsCb = document.getElementById('shuffle-questions');
     if (shuffleQsCb.checked) {
@@ -659,7 +687,7 @@ export function resumeQuizFlow(progress) {
     store.currentQuestionIndex = Math.min((progress.currentQuestionIndex || 0) + resumeOffset, store.filteredQuestions.length - 1);
     store.correctCount = progress.correctCount || 0;
     store.incorrectCount = progress.incorrectCount || 0;
-    store.incorrectQuestions = [];
+    store.incorrectQuestions = store.filteredQuestions.filter(q => store.answeredQuestions[q.id] && !store.answeredQuestions[q.id].isCorrect);
 
     const setupContainer = document.getElementById('setup-container');
     const quizContainer = document.getElementById('quiz-container');

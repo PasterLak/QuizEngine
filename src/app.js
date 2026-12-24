@@ -1,6 +1,6 @@
 import { store, storage } from './store.js';
 import { setupCategories, updateQuestionCountDisplay, updateResumeButtonVisibility, getQuestionsByCategory } from './menu.js';
-import { startQuizFlow, resumeQuizFlow, showQuestion, submitAnswer, startRepeatIncorrectFlow } from './quiz.js';
+import { startQuizFlow, resumeQuizFlow, showQuestion, submitAnswer, undoAnswer, startRepeatIncorrectFlow } from './quiz.js';
 
 const themeBtn = document.getElementById('theme-toggle-btn');
 const savedTheme = localStorage.getItem('theme') || 'light';
@@ -39,7 +39,7 @@ document.getElementById('study-mode')?.addEventListener('change', (e) => {
         examModeInfo.style.display = 'none';
         infoStudy.style.display = 'block';
         
-        categorySelect.disabled = false;
+        categorySelect.disabled = store.allQuestions.length === 0;
         shuffleQuestions.disabled = false;
         shuffleOptions.disabled = false;
         startBtn.textContent = 'Start New Quiz';
@@ -87,7 +87,7 @@ document.getElementById('exam-mode')?.addEventListener('change', (e) => {
         practiceBtn.style.display = 'none';
     } else {
         info.style.display = 'none';
-        categorySelect.disabled = false;
+        categorySelect.disabled = store.allQuestions.length === 0;
         shuffleQs.disabled = false;
         shuffleOpts.disabled = false;
         startBtn.textContent = 'Start New Quiz';
@@ -270,7 +270,10 @@ document.getElementById('subject-select')?.addEventListener('change', (event) =>
     loadSubject(subject, lang);
 });
 
+let loadRequestId = 0;
+
 async function loadSubject(subject, lang) {
+    const requestId = ++loadRequestId;
     const practiceBtn = document.getElementById('practice-incorrect-btn');
     const categorySelect = document.getElementById('category-select');
     const startBtn = document.getElementById('start-btn');
@@ -279,8 +282,11 @@ async function loadSubject(subject, lang) {
     const setupError = document.getElementById('setup-error');
     
     practiceBtn.style.display = 'none';
+    store.allQuestions = [];
+    store.currentQuestionsJson = null;
 
     if (!subject) {
+        setupError.textContent = '';
         categorySelect.disabled = true;
         startBtn.disabled = true;
         openEditorBtn.disabled = true;
@@ -295,17 +301,20 @@ async function loadSubject(subject, lang) {
     startBtn.disabled = true;
     openEditorBtn.disabled = true;
     countDisplay.textContent = '';
-    store.allQuestions = [];
     
     try {
         const path = getQuestionsPath(subject, lang);
         const res = await fetch(path);
-        if (res.ok) {
-            const data = await res.json();
+        const data = res.ok ? await res.json() : null;
+        // Another subject or language was picked while this one was loading.
+        if (requestId !== loadRequestId) return;
+        if (data) {
             store.currentQuestionsJson = JSON.stringify(data, null, 2);
             store.allQuestions = data.questions || [];
         }
-    } catch (e) {}
+    } catch (e) {
+        if (requestId !== loadRequestId) return;
+    }
 
     if (store.allQuestions.length === 0) {
         setupError.textContent = `No questions found in ${getQuestionsPath(subject, lang)}`;
@@ -420,9 +429,10 @@ document.getElementById('resume-progress-btn')?.addEventListener('click', () => 
 });
 
 document.getElementById('clear-stats-btn')?.addEventListener('click', () => {
-    store.incorrectIdsBySubject = {};
+    const subject = document.getElementById('subject-select').value;
+    delete store.incorrectIdsBySubject[subject];
     storage.saveIncorrect();
-    storage.clearProgress();
+    if (store.quizProgress && store.quizProgress.subject === subject) storage.clearProgress();
     const practiceBtn = document.getElementById('practice-incorrect-btn');
     practiceBtn.style.display = 'none';
     practiceBtn.textContent = 'Practice Incorrect [0]';
@@ -472,6 +482,11 @@ document.getElementById('prev-btn')?.addEventListener('click', () => {
     }
 });
 
+// In study mode the submit button is always hidden, so it says nothing about the question being answered.
+function isAdvancePending() {
+    return !store.studyMode && document.getElementById('submit-btn').style.display === 'none';
+}
+
 document.getElementById('exit-btn')?.addEventListener('click', () => {
     document.getElementById('quiz-container').style.display = 'none';
     document.getElementById('setup-container').style.display = 'block';
@@ -486,8 +501,9 @@ document.getElementById('exit-btn')?.addEventListener('click', () => {
         practiceBtn.style.display = 'none';
     }
 
-    storage.saveProgress({ pendingAdvance: document.getElementById('submit-btn').style.display === 'none' });
-    setupCategories(); 
+    storage.saveProgress({ pendingAdvance: isAdvancePending() });
+    setupCategories();
+    updateQuestionCountDisplay();
     updateResumeButtonVisibility();
     
     if (document.getElementById('exam-mode').checked) {
@@ -497,11 +513,17 @@ document.getElementById('exit-btn')?.addEventListener('click', () => {
     }
 });
 
-window.updateQuizData = function(jsonString) {
-    try {
-        store.currentQuestionsJson = jsonString;
+// The editor stays open while another subject or language can be picked here.
+function isCurrentFile(subject, lang) {
+    return document.getElementById('subject-select').value === subject && getSelectedLanguage() === lang;
+}
 
+// Returns whether the data was applied.
+window.updateQuizData = function(jsonString, subject, lang) {
+    if (!isCurrentFile(subject, lang)) return false;
+    try {
         const data = JSON.parse(jsonString);
+        store.currentQuestionsJson = jsonString;
         store.allQuestions = data.questions || [];
         
         if (document.getElementById('setup-container').style.display !== 'none') {
@@ -525,34 +547,24 @@ window.updateQuizData = function(jsonString) {
             if (store.currentQuestionIndex < store.filteredQuestions.length) {
                 const q = store.filteredQuestions[store.currentQuestionIndex];
                 
-                if (document.getElementById('submit-btn').style.display === 'none' && document.getElementById('next-btn').style.display !== 'none') {
-                    const resultHTML = document.getElementById('result-area').innerHTML;
-                    if (resultHTML.includes('correct">Correct!')) {
-                        store.correctCount = Math.max(0, store.correctCount - 1);
-                    } else {
-                        store.incorrectCount = Math.max(0, store.incorrectCount - 1);
-                        store.incorrectQuestions = store.incorrectQuestions.filter((iq) => iq.id !== q.id);
-                        
-                        const subject = document.getElementById('subject-select').value;
-                        if (store.incorrectIdsBySubject[subject]) {
-                            store.incorrectIdsBySubject[subject] = store.incorrectIdsBySubject[subject].filter((id) => id !== q.id);
-                            storage.saveIncorrect();
-                        }
-                    }
-                }
+                // The answer may have changed, so an already answered question is asked again.
+                undoAnswer(q);
                 showQuestion();
             }
         }
-    } catch (e) {}
+        return true;
+    } catch (e) {
+        return false;
+    }
 };
 
-window.getCurrentQuestionsJson = function () {
-    return store.currentQuestionsJson;
+window.getCurrentQuestionsJson = function (subject, lang) {
+    return isCurrentFile(subject, lang) ? store.currentQuestionsJson : null;
 };
 
 window.addEventListener('beforeunload', () => {
     if (document.getElementById('quiz-container').style.display !== 'none') {
-        storage.saveProgress({ pendingAdvance: document.getElementById('submit-btn').style.display === 'none' });
+        storage.saveProgress({ pendingAdvance: isAdvancePending() });
     }
 });
 

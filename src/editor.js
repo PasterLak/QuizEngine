@@ -42,7 +42,7 @@ async function initFileName() {
 async function loadJsonFile() {
     try {
         if (window.opener && !window.opener.closed && typeof window.opener.getCurrentQuestionsJson === 'function') {
-            const text = window.opener.getCurrentQuestionsJson();
+            const text = window.opener.getCurrentQuestionsJson(currentSubject, currentLang);
             if (text) {
                 document.getElementById('json-textarea').value = text;
                 updateHighlighting();
@@ -114,7 +114,7 @@ function syntaxHighlight(json) {
     return json.replace(/("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^"])*"(\s*:\s*)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g, function (match) {
         let cls = 'number';
         if (/^"/.test(match)) {
-            if (/:$/.test(match)) {
+            if (/:\s*$/.test(match)) {
                 cls = 'property';
             } else {
                 cls = 'string';
@@ -139,10 +139,12 @@ document.getElementById('save-btn').addEventListener('click', () => {
     }
 
     try {
-        if (window.opener && !window.opener.closed && typeof window.opener.updateQuizData === 'function') {
-            window.opener.updateQuizData(text);
+        const quiz = window.opener && !window.opener.closed ? window.opener : null;
+        if (!quiz || typeof quiz.updateQuizData !== 'function' || !quiz.updateQuizData(text, currentSubject, currentLang)) {
+            alert(`Not saved: the quiz window is closed or no longer shows questions/${currentSubject}/${currentFile}. Use Download to keep your changes.`);
+            return;
         }
-        
+
         isDirty = false;
         alert('Data updated live in the quiz!');
     } catch (err) {
@@ -181,6 +183,8 @@ document.getElementById('close-btn').addEventListener('click', () => {
     if (isDirty) {
         if (confirm('You have unsaved changes. Do you want to save before closing?')) {
             document.getElementById('save-btn').click();
+            // Saving failed: keep the editor open so nothing is lost.
+            if (isDirty) return;
         }
     }
     if (window.opener && !window.opener.closed) {
